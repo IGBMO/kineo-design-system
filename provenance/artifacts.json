@@ -1,0 +1,77 @@
+{
+  "format": 1,
+  "timezone": "America/Chicago",
+  "milestones": [
+    {
+      "number": 1,
+      "message": "feat(brand): establish Kineo tokens and vector identity",
+      "date": "2026-09-22T16:56:54-05:00",
+      "anchor": "outputs/brand-assets/kineo-mark-ink.svg"
+    }
+  ],
+  "artifacts": [
+    {
+      "commit": 1,
+      "source": "outputs/KineoTokens.swift",
+      "destination": "brand/KineoTokens.swift",
+      "bytes": 1341,
+      "modifiedAt": "2026-09-22T16:51:19.624054-05:00",
+      "mtimeNs": "1790113879624054289",
+      "sha256": "6e778cdf4376ebd6b90dcbed9db8ba2e809931dc8b2225fdc2e9ea169a108ab4"
+    },
+    {
+      "commit": 1,
+      "source": "outputs/kineo-design-tokens.json",
+      "destination": "brand/kineo-design-tokens.json",
+      "bytes": 4219,
+      "modifiedAt": "2026-09-22T16:54:20.881392-05:00",
+      "mtimeNs": "1790114060881392356",
+      "sha256": "516d923577438858b50b31904bcd469a7e95a9f0988eea353d5210b635d90f78"
+    },
+    {
+      "commit": 1,
+      "source": "outputs/Kineo_Brand_Kit_Setup.md",
+      "destination": "brand/Kineo_Brand_Kit_Setup.md",
+      "bytes": 3399,
+      "modifiedAt": "2026-09-22T16:54:20.978994-05:00",
+      "mtimeNs": "1790114060978994255",
+      "sha256": "6bf0bd2dee062a181adde0af93cd04b35450fe65429947063b92ab9bb240c85c"
+    },
+    {
+      "commit": 1,
+      "source": "outputs/brand-assets/kineo-mark-ink.svg",
+      "destination": "brand/brand-assets/kineo-mark-ink.svg",
+      "bytes": 487,
+      "modifiedAt": "2026-09-22T16:56:54.789576-05:00",
+      "mtimeNs": "1790114214789575809",
+      "sha256": "187a23290b151c629aa2d735c935a5854777bc93164a3dc54657f49089bbb031"
+    },
+    {
+      "commit": 1,
+      "source": "outputs/brand-assets/kineo-mark-teal.svg",
+      "destination": "brand/brand-assets/kineo-mark-teal.svg",
+      "bytes": 483,
+      "modifiedAt": "2026-09-22T16:56:54.739404-05:00",
+      "mtimeNs": "1790114214739404419",
+      "sha256": "8ebb0dc832d342d3d5529a8b77bba955c801dacc2be0dff1530a0ed343beac90"
+    },
+    {
+      "commit": 1,
+      "source": "outputs/brand-assets/kineo-wordmark-dark.svg",
+      "destination": "brand/brand-assets/kineo-wordmark-dark.svg",
+      "bytes": 678,
+      "modifiedAt": "2026-09-22T16:56:54.638201-05:00",
+      "mtimeNs": "1790114214638201223",
+      "sha256": "bf612f890242bf972394bb75bd95c87227619b2135d490e0941dbecc1c8cf2e1"
+    },
+    {
+      "commit": 1,
+      "source": "outputs/brand-assets/kineo-wordmark-white.svg",
+      "destination": "brand/brand-assets/kineo-wordmark-white.svg",
+      "bytes": 690,
+      "modifiedAt": "2026-09-22T16:56:54.689017-05:00",
+      "mtimeNs": "1790114214689017238",
+      "sha256": "03a28ad8a3497b8602526bb9e6b87b7d1dcf72c819c239ed10222a811c86d071"
+    }
+  ]
+}

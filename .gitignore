@@ -1,0 +1,15 @@
+# Operating-system and dependency files
+.DS_Store
+**/.DS_Store
+node_modules/
+*.zip
+
+# Generated output and large raw browser audit streams
+.cache/
+raw-browser/
+**/kineo-pass5-browser-results.json
+**/*raw-browser*.json
+**/browser-dumps/
+
+# Local preview logs
+*.log

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "meta": {
+    "name": "Kineo Brand System",
+    "version": "1.0.0",
+    "updated": "2026-09-22",
+    "principle": "Calm clinical confidence"
+  },
+  "color": {
+    "brand": {
+      "ink": { "$type": "color", "$value": "#0B1720" },
+      "teal": { "$type": "color", "$value": "#007A78" },
+      "mint": { "$type": "color", "$value": "#42D6C4" },
+      "cyan": { "$type": "color", "$value": "#BDF2F7" },
+      "mist": { "$type": "color", "$value": "#EAF5FF" },
+      "white": { "$type": "color", "$value": "#FFFFFF" }
+    },
+    "neutral": {
+      "900": { "$type": "color", "$value": "#0B1720" },
+      "700": { "$type": "color", "$value": "#34454F" },
+      "500": { "$type": "color", "$value": "#647681" },
+      "300": { "$type": "color", "$value": "#CBD7DD" },
+      "100": { "$type": "color", "$value": "#EDF4F6" },
+      "050": { "$type": "color", "$value": "#F7FAFB" },
+      "000": { "$type": "color", "$value": "#FFFFFF" }
+    },
+    "semantic": {
+      "protect": { "$type": "color", "$value": "#F2C56B" },
+      "standard": { "$type": "color", "$value": "#2A6FD6" },
+      "progress": { "$type": "color", "$value": "#1D7049" },
+      "stability": { "$type": "color", "$value": "#6B5DD3" },
+      "critical": { "$type": "color", "$value": "#C63D4F" }
+    },
+    "surface": {
+      "canvas": { "$type": "color", "$value": "{color.neutral.050}" },
+      "primary": { "$type": "color", "$value": "{color.neutral.000}" },
+      "subtle": { "$type": "color", "$value": "{color.brand.mist}" },
+      "inverse": { "$type": "color", "$value": "{color.brand.ink}" }
+    },
+    "text": {
+      "primary": { "$type": "color", "$value": "{color.brand.ink}" },
+      "secondary": { "$type": "color", "$value": "{color.neutral.700}" },
+      "muted": { "$type": "color", "$value": "{color.neutral.500}" },
+      "inverse": { "$type": "color", "$value": "{color.brand.white}" },
+      "link": { "$type": "color", "$value": "{color.brand.teal}" }
+    }
+  },
+  "typography": {
+    "family": {
+      "brand": { "$type": "fontFamily", "$value": "Rubik" },
+      "product": { "$type": "fontFamily", "$value": "SF Pro Text" },
+      "webFallback": { "$type": "fontFamily", "$value": "Inter" }
+    },
+    "weight": {
+      "regular": { "$type": "fontWeight", "$value": 400 },
+      "medium": { "$type": "fontWeight", "$value": 500 },
+      "semibold": { "$type": "fontWeight", "$value": 600 },
+      "bold": { "$type": "fontWeight", "$value": 700 }
+    },
+    "size": {
+      "caption": { "$type": "dimension", "$value": "12px" },
+      "bodySmall": { "$type": "dimension", "$value": "14px" },
+      "body": { "$type": "dimension", "$value": "16px" },
+      "title3": { "$type": "dimension", "$value": "20px" },
+      "title2": { "$type": "dimension", "$value": "24px" },
+      "title1": { "$type": "dimension", "$value": "32px" },
+      "display": { "$type": "dimension", "$value": "48px" }
+    }
+  },
+  "space": {
+    "1": { "$type": "dimension", "$value": "4px" },
+    "2": { "$type": "dimension", "$value": "8px" },
+    "3": { "$type": "dimension", "$value": "12px" },
+    "4": { "$type": "dimension", "$value": "16px" },
+    "5": { "$type": "dimension", "$value": "24px" },
+    "6": { "$type": "dimension", "$value": "32px" },
+    "7": { "$type": "dimension", "$value": "48px" },
+    "8": { "$type": "dimension", "$value": "64px" }
+  },
+  "radius": {
+    "small": { "$type": "dimension", "$value": "8px" },
+    "medium": { "$type": "dimension", "$value": "16px" },
+    "large": { "$type": "dimension", "$value": "24px" },
+    "pill": { "$type": "dimension", "$value": "999px" }
+  },
+  "elevation": {
+    "card": { "$type": "shadow", "$value": { "color": "#0B172014", "offsetX": "0px", "offsetY": "8px", "blur": "24px", "spread": "0px" } },
+    "floating": { "$type": "shadow", "$value": { "color": "#0B17201F", "offsetX": "0px", "offsetY": "16px", "blur": "40px", "spread": "0px" } }
+  },
+  "motion": {
+    "fast": { "$type": "duration", "$value": "150ms" },
+    "standard": { "$type": "duration", "$value": "250ms" },
+    "slow": { "$type": "duration", "$value": "400ms" },
+    "easing": { "$type": "cubicBezier", "$value": [0.2, 0.8, 0.2, 1] }
+  }
+}
