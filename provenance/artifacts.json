@@ -7,6 +7,12 @@
       "message": "feat(brand): establish Kineo tokens and vector identity",
       "date": "2026-09-22T16:56:54-05:00",
       "anchor": "outputs/brand-assets/kineo-mark-ink.svg"
+    },
+    {
+      "number": 2,
+      "message": "build(brand): add system deck generator and presentation",
+      "date": "2026-09-22T16:57:32-05:00",
+      "anchor": "outputs/Kineo_Brand_System_v1.pdf"
     }
   ],
   "artifacts": [
@@ -72,6 +78,33 @@
       "modifiedAt": "2026-09-22T16:56:54.689017-05:00",
       "mtimeNs": "1790114214689017238",
       "sha256": "03a28ad8a3497b8602526bb9e6b87b7d1dcf72c819c239ed10222a811c86d071"
+    },
+    {
+      "commit": 2,
+      "source": "work/build_kineo_brand.mjs",
+      "destination": "brand/build_kineo_brand.mjs",
+      "bytes": 27666,
+      "modifiedAt": "2026-09-22T16:57:00.788946-05:00",
+      "mtimeNs": "1790114220788946287",
+      "sha256": "48ab290c4975da9b5f1a207aff4b999ba446e708df42d45953528382199c8f8e"
+    },
+    {
+      "commit": 2,
+      "source": "outputs/Kineo_Brand_System_v1.pdf",
+      "destination": "brand/Kineo_Brand_System_v1.pdf",
+      "bytes": 468750,
+      "modifiedAt": "2026-09-22T16:57:32.354123-05:00",
+      "mtimeNs": "1790114252354122657",
+      "sha256": "3eb3644a044f892938274cb505d8f8f03c2797ddffd492903e9067e209882257"
+    },
+    {
+      "commit": 2,
+      "source": "work/kineo_brand_contact.jpg",
+      "destination": "brand/kineo_brand_contact.jpg",
+      "bytes": 210098,
+      "modifiedAt": "2026-09-22T16:53:13.518485-05:00",
+      "mtimeNs": "1790113993518484549",
+      "sha256": "077a64621f0ec1840b432f5b6e796d18d259b0b7fd91a7c94c3b43605c478d96"
     }
   ]
 }
