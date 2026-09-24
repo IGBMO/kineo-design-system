@@ -13,6 +13,12 @@
       "message": "build(brand): add system deck generator and presentation",
       "date": "2026-09-22T16:57:32-05:00",
       "anchor": "outputs/Kineo_Brand_System_v1.pdf"
+    },
+    {
+      "number": 3,
+      "message": "fix(tooling): support CocoaPods on Ruby 2.6",
+      "date": "2026-09-24T12:09:49-05:00",
+      "anchor": "work/ruby26_compat.rb"
     }
   ],
   "artifacts": [
@@ -105,6 +111,15 @@
       "modifiedAt": "2026-09-22T16:53:13.518485-05:00",
       "mtimeNs": "1790113993518484549",
       "sha256": "077a64621f0ec1840b432f5b6e796d18d259b0b7fd91a7c94c3b43605c478d96"
+    },
+    {
+      "commit": 3,
+      "source": "work/ruby26_compat.rb",
+      "destination": "scripts/ruby26_compat.rb",
+      "bytes": 272,
+      "modifiedAt": "2026-09-24T12:09:49.056489-05:00",
+      "mtimeNs": "1790269789056488396",
+      "sha256": "955d5b2147f3d9d6887cad68bb192ca55d1c0728a611f9ca180ca6ff7175e2da"
     }
   ]
 }
