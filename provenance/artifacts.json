@@ -19,6 +19,12 @@
       "message": "fix(tooling): support CocoaPods on Ruby 2.6",
       "date": "2026-09-24T12:09:49-05:00",
       "anchor": "work/ruby26_compat.rb"
+    },
+    {
+      "number": 4,
+      "message": "feat(research): add Mobbin inventory and extraction pipeline",
+      "date": "2026-10-13T18:13:53-05:00",
+      "anchor": "work/mobbin_sequences.py"
     }
   ],
   "artifacts": [
@@ -120,6 +126,51 @@
       "modifiedAt": "2026-09-24T12:09:49.056489-05:00",
       "mtimeNs": "1790269789056488396",
       "sha256": "955d5b2147f3d9d6887cad68bb192ca55d1c0728a611f9ca180ca6ff7175e2da"
+    },
+    {
+      "commit": 4,
+      "source": "work/mobbin_inventory.py",
+      "destination": "research/mobbin_inventory.py",
+      "bytes": 1225,
+      "modifiedAt": "2026-10-13T12:50:31.318037-05:00",
+      "mtimeNs": "1791913831318036461",
+      "sha256": "d72f869b3d7657fb183d859b38dd3f240dcc43e470f11b3f2898e73e911e3815"
+    },
+    {
+      "commit": 4,
+      "source": "work/mobbin_focus.py",
+      "destination": "research/mobbin_focus.py",
+      "bytes": 1695,
+      "modifiedAt": "2026-10-13T12:59:48.960777-05:00",
+      "mtimeNs": "1791914388960777038",
+      "sha256": "2d2aa98638f94b207019d10ce5fc757a7c546298f2efd5fc9c032d7193213c04"
+    },
+    {
+      "commit": 4,
+      "source": "work/mobbin_sequences.py",
+      "destination": "research/mobbin_sequences.py",
+      "bytes": 2183,
+      "modifiedAt": "2026-10-13T18:13:53.793814-05:00",
+      "mtimeNs": "1791933233793814054",
+      "sha256": "ebb1c0da8c19baddfa46ee12fbc01f3c4a36d0da0ab21cc6c7742c6c313a35c0"
+    },
+    {
+      "commit": 4,
+      "source": "work/mobbin_ocr.swift",
+      "destination": "research/mobbin_ocr.swift",
+      "bytes": 1250,
+      "modifiedAt": "2026-10-13T12:51:47.463875-05:00",
+      "mtimeNs": "1791913907463875340",
+      "sha256": "ff99c2495f856ff9458b6643a740d0e10f283b1f4606c778b95861f197d4aabd"
+    },
+    {
+      "commit": 4,
+      "source": "work/kineo_report_assets.py",
+      "destination": "research/kineo_report_assets.py",
+      "bytes": 1347,
+      "modifiedAt": "2026-10-13T13:01:29.236588-05:00",
+      "mtimeNs": "1791914489236588469",
+      "sha256": "98b5c153919fb4b21072dbaef41167d5a613618d6146852819e02eccb52dc337"
     }
   ]
 }
