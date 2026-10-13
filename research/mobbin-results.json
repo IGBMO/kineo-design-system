@@ -1,0 +1,910 @@
+[
+  {
+    "queryKey": "mobbin_oura",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"3e8ee58d-6206-4422-971e-1a82f3710e73\",\"name\":\"Completing account setup\",\"actions\":[\"Enabling & Disabling\",\"Searching & Finding\",\"Starting & Completing\"],\"screen_count\":23,\"mobbin_url\":\"https://mobbin.com/flows/3e8ee58d-6206-4422-971e-1a82f3710e73\",\"app_name\":\"Oura\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"7383d9d4-ccf5-4a78-8459-1fcfda0d55a5\",\"image_url\":\"https://mobbin.com/api/mcp/short/1XdUH4En\",\"position\":1},{\"screen_id\":\"6b8646ec-a417-4b2a-899e-1e24e8dd6ba3\",\"image_url\":\"https://mobbin.com/api/mcp/short/RU4kogQt\",\"position\":2},{\"screen_id\":\"a2b2d537-fba1-424b-b3b4-7a031b907f2f\",\"image_url\":\"https://mobbin.com/api/mcp/short/9xDU5hjk\",\"position\":3},{\"screen_id\":\"effb9325-fdde-485f-8e3b-85bb744e8df3\",\"image_url\":\"https://mobbin.com/api/mcp/short/L5b1zNTF\",\"position\":4},{\"screen_id\":\"d983ee07-efe9-497a-ad94-5c42bd8c47c2\",\"image_url\":\"https://mobbin.com/api/mcp/short/vGf9FwWI\",\"position\":5},{\"screen_id\":\"b4862b3f-7f92-4d6c-a6c8-41c7da315d65\",\"image_url\":\"https://mobbin.com/api/mcp/short/5kjJj9oi\",\"position\":6},{\"screen_id\":\"69f41876-c91b-41f3-888a-03087fe5c9f5\",\"image_url\":\"https://mobbin.com/api/mcp/short/7sZBopm4\",\"position\":7},{\"screen_id\":\"996079cd-7db8-4cf2-8591-4c6dcfd0a84c\",\"image_url\":\"https://mobbin.com/api/mcp/short/K0HsLQcG\",\"position\":8},{\"screen_id\":\"a6339d8d-f551-41b5-b06d-786dc6abf08a\",\"image_url\":\"https://mobbin.com/api/mcp/short/fv7a2sfg\",\"position\":9},{\"screen_id\":\"dd347d16-2cf0-41d8-80a6-361dce378c6b\",\"image_url\":\"https://mobbin.com/api/mcp/short/WdYQOLxa\",\"position\":10},{\"screen_id\":\"ab6c9af6-c898-4d99-a3a1-8905a5158719\",\"image_url\":\"https://mobbin.com/api/mcp/short/bGerBBLP\",\"position\":11},{\"screen_id\":\"d1c03e40-08c5-486b-8e9e-c40d8270330c\",\"image_url\":\"https://mobbin.com/api/mcp/short/8w1qyJsD\",\"position\":12},{\"screen_id\":\"3f29d971-9e5a-4edb-ac64-fc9f4a5b4d34\",\"image_url\":\"https://mobbin.com/api/mcp/short/sA2RGOI7\",\"position\":13},{\"screen_id\":\"b452fd31-8e5e-44f4-a44a-bc5cac324cbe\",\"image_url\":\"https://mobbin.com/api/mcp/short/WlhNNHuw\",\"position\":14},{\"screen_id\":\"cdee8fe4-f62d-472b-a7cf-7178f54ef829\",\"image_url\":\"https://mobbin.com/api/mcp/short/aUjR3Tr3\",\"position\":15},{\"screen_id\":\"ca80a1fc-2069-47cc-aed0-9edde69af31b\",\"image_url\":\"https://mobbin.com/api/mcp/short/h3SkbQQU\",\"position\":16},{\"screen_id\":\"19a1c2d1-b6c5-4e0b-88b7-1350984d7264\",\"image_url\":\"https://mobbin.com/api/mcp/short/BqFFjUe6\",\"position\":17},{\"screen_id\":\"c3f4f4ca-bae3-4b92-aa1e-3c4b430b995c\",\"image_url\":\"https://mobbin.com/api/mcp/short/HK8b5UGC\",\"position\":18},{\"screen_id\":\"c035c269-6ad5-4035-b4f6-e91dde6a0bb1\",\"image_url\":\"https://mobbin.com/api/mcp/short/pp9Nelwb\",\"position\":19},{\"screen_id\":\"8688e9ab-2545-40f3-9e22-13a830ea804d\",\"image_url\":\"https://mobbin.com/api/mcp/short/WAxxxwbG\",\"position\":20},{\"screen_id\":\"01bb2862-6d50-451e-be26-8b2b958b86ef\",\"image_url\":\"https://mobbin.com/api/mcp/short/8BxNI92c\",\"position\":21},{\"screen_id\":\"a54e0b06-bbe6-4baf-8bbb-7dd44e8e9439\",\"image_url\":\"https://mobbin.com/api/mcp/short/mITzWpGV\",\"position\":22},{\"screen_id\":\"6ca3227c-20db-4e5b-b6c6-a55d8092401b\",\"image_url\":\"https://mobbin.com/api/mcp/short/0KOV0m4y\",\"position\":23}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/23"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 7/23"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 12/23"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 18/23"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 23/23"
+      }
+    ],
+    "structuredContent": {
+      "query": "Oura onboarding with personalization",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "3e8ee58d-6206-4422-971e-1a82f3710e73",
+          "name": "Completing account setup",
+          "actions": [
+            "Enabling & Disabling",
+            "Searching & Finding",
+            "Starting & Completing"
+          ],
+          "mobbin_url": "https://mobbin.com/flows/3e8ee58d-6206-4422-971e-1a82f3710e73",
+          "app_name": "Oura",
+          "platform": "ios",
+          "screen_count": 23,
+          "screens": [
+            {
+              "screen_id": "7383d9d4-ccf5-4a78-8459-1fcfda0d55a5",
+              "image_url": "https://mobbin.com/api/mcp/short/1XdUH4En",
+              "position": 1
+            },
+            {
+              "screen_id": "6b8646ec-a417-4b2a-899e-1e24e8dd6ba3",
+              "image_url": "https://mobbin.com/api/mcp/short/RU4kogQt",
+              "position": 2
+            },
+            {
+              "screen_id": "a2b2d537-fba1-424b-b3b4-7a031b907f2f",
+              "image_url": "https://mobbin.com/api/mcp/short/9xDU5hjk",
+              "position": 3
+            },
+            {
+              "screen_id": "effb9325-fdde-485f-8e3b-85bb744e8df3",
+              "image_url": "https://mobbin.com/api/mcp/short/L5b1zNTF",
+              "position": 4
+            },
+            {
+              "screen_id": "d983ee07-efe9-497a-ad94-5c42bd8c47c2",
+              "image_url": "https://mobbin.com/api/mcp/short/vGf9FwWI",
+              "position": 5
+            },
+            {
+              "screen_id": "b4862b3f-7f92-4d6c-a6c8-41c7da315d65",
+              "image_url": "https://mobbin.com/api/mcp/short/5kjJj9oi",
+              "position": 6
+            },
+            {
+              "screen_id": "69f41876-c91b-41f3-888a-03087fe5c9f5",
+              "image_url": "https://mobbin.com/api/mcp/short/7sZBopm4",
+              "position": 7
+            },
+            {
+              "screen_id": "996079cd-7db8-4cf2-8591-4c6dcfd0a84c",
+              "image_url": "https://mobbin.com/api/mcp/short/K0HsLQcG",
+              "position": 8
+            },
+            {
+              "screen_id": "a6339d8d-f551-41b5-b06d-786dc6abf08a",
+              "image_url": "https://mobbin.com/api/mcp/short/fv7a2sfg",
+              "position": 9
+            },
+            {
+              "screen_id": "dd347d16-2cf0-41d8-80a6-361dce378c6b",
+              "image_url": "https://mobbin.com/api/mcp/short/WdYQOLxa",
+              "position": 10
+            },
+            {
+              "screen_id": "ab6c9af6-c898-4d99-a3a1-8905a5158719",
+              "image_url": "https://mobbin.com/api/mcp/short/bGerBBLP",
+              "position": 11
+            },
+            {
+              "screen_id": "d1c03e40-08c5-486b-8e9e-c40d8270330c",
+              "image_url": "https://mobbin.com/api/mcp/short/8w1qyJsD",
+              "position": 12
+            },
+            {
+              "screen_id": "3f29d971-9e5a-4edb-ac64-fc9f4a5b4d34",
+              "image_url": "https://mobbin.com/api/mcp/short/sA2RGOI7",
+              "position": 13
+            },
+            {
+              "screen_id": "b452fd31-8e5e-44f4-a44a-bc5cac324cbe",
+              "image_url": "https://mobbin.com/api/mcp/short/WlhNNHuw",
+              "position": 14
+            },
+            {
+              "screen_id": "cdee8fe4-f62d-472b-a7cf-7178f54ef829",
+              "image_url": "https://mobbin.com/api/mcp/short/aUjR3Tr3",
+              "position": 15
+            },
+            {
+              "screen_id": "ca80a1fc-2069-47cc-aed0-9edde69af31b",
+              "image_url": "https://mobbin.com/api/mcp/short/h3SkbQQU",
+              "position": 16
+            },
+            {
+              "screen_id": "19a1c2d1-b6c5-4e0b-88b7-1350984d7264",
+              "image_url": "https://mobbin.com/api/mcp/short/BqFFjUe6",
+              "position": 17
+            },
+            {
+              "screen_id": "c3f4f4ca-bae3-4b92-aa1e-3c4b430b995c",
+              "image_url": "https://mobbin.com/api/mcp/short/HK8b5UGC",
+              "position": 18
+            },
+            {
+              "screen_id": "c035c269-6ad5-4035-b4f6-e91dde6a0bb1",
+              "image_url": "https://mobbin.com/api/mcp/short/pp9Nelwb",
+              "position": 19
+            },
+            {
+              "screen_id": "8688e9ab-2545-40f3-9e22-13a830ea804d",
+              "image_url": "https://mobbin.com/api/mcp/short/WAxxxwbG",
+              "position": 20
+            },
+            {
+              "screen_id": "01bb2862-6d50-451e-be26-8b2b958b86ef",
+              "image_url": "https://mobbin.com/api/mcp/short/8BxNI92c",
+              "position": 21
+            },
+            {
+              "screen_id": "a54e0b06-bbe6-4baf-8bbb-7dd44e8e9439",
+              "image_url": "https://mobbin.com/api/mcp/short/mITzWpGV",
+              "position": 22
+            },
+            {
+              "screen_id": "6ca3227c-20db-4e5b-b6c6-a55d8092401b",
+              "image_url": "https://mobbin.com/api/mcp/short/0KOV0m4y",
+              "position": 23
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Bevel daily health insights",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"6ca9f8c5-9491-4230-91da-5a7c894ad0a6\",\"name\":\"Journal\",\"actions\":[],\"screen_count\":5,\"mobbin_url\":\"https://mobbin.com/flows/6ca9f8c5-9491-4230-91da-5a7c894ad0a6\",\"app_name\":\"Bevel\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"25b9fe4f-75e9-4341-b9cd-4905f17fda56\",\"image_url\":\"https://mobbin.com/api/mcp/short/7eHRiZTT\",\"position\":1},{\"screen_id\":\"c51aa82f-5197-4acc-a2a7-fa84a1ab0e99\",\"image_url\":\"https://mobbin.com/api/mcp/short/5k2ut65v\",\"position\":2},{\"screen_id\":\"f52a263a-b830-4983-8a14-8951e5388cce\",\"image_url\":\"https://mobbin.com/api/mcp/short/Ur2wDhoz\",\"position\":3},{\"screen_id\":\"ef31943c-df1d-405b-8436-0ba766143ffc\",\"image_url\":\"https://mobbin.com/api/mcp/short/w2Zk6Hy9\",\"position\":4},{\"screen_id\":\"f86b9179-90db-4978-9740-b5218f6419a1\",\"image_url\":\"https://mobbin.com/api/mcp/short/OtGXWWri\",\"position\":5}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/5"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 3/5"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 5/5"
+      }
+    ],
+    "structuredContent": {
+      "query": "Bevel daily health insights",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "6ca9f8c5-9491-4230-91da-5a7c894ad0a6",
+          "name": "Journal",
+          "actions": [],
+          "mobbin_url": "https://mobbin.com/flows/6ca9f8c5-9491-4230-91da-5a7c894ad0a6",
+          "app_name": "Bevel",
+          "platform": "ios",
+          "screen_count": 5,
+          "screens": [
+            {
+              "screen_id": "25b9fe4f-75e9-4341-b9cd-4905f17fda56",
+              "image_url": "https://mobbin.com/api/mcp/short/7eHRiZTT",
+              "position": 1
+            },
+            {
+              "screen_id": "c51aa82f-5197-4acc-a2a7-fa84a1ab0e99",
+              "image_url": "https://mobbin.com/api/mcp/short/5k2ut65v",
+              "position": 2
+            },
+            {
+              "screen_id": "f52a263a-b830-4983-8a14-8951e5388cce",
+              "image_url": "https://mobbin.com/api/mcp/short/Ur2wDhoz",
+              "position": 3
+            },
+            {
+              "screen_id": "ef31943c-df1d-405b-8436-0ba766143ffc",
+              "image_url": "https://mobbin.com/api/mcp/short/w2Zk6Hy9",
+              "position": 4
+            },
+            {
+              "screen_id": "f86b9179-90db-4978-9740-b5218f6419a1",
+              "image_url": "https://mobbin.com/api/mcp/short/OtGXWWri",
+              "position": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Withings Health Mate viewing health trends",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"8a2adddf-43b7-442d-b9d4-d8f56e1b51da\",\"name\":\"Health scores\",\"actions\":[],\"screen_count\":11,\"mobbin_url\":\"https://mobbin.com/flows/8a2adddf-43b7-442d-b9d4-d8f56e1b51da\",\"app_name\":\"Withings Health Mate\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"a168eb87-20a4-420b-a134-f6d3208f996d\",\"image_url\":\"https://mobbin.com/api/mcp/short/8fDaFiwZ\",\"position\":1},{\"screen_id\":\"d7096b0a-5482-41c7-bc6d-bc3da75f0323\",\"image_url\":\"https://mobbin.com/api/mcp/short/4MmWxWGV\",\"position\":2},{\"screen_id\":\"1d196837-3d67-4b03-a1b4-52424684b244\",\"image_url\":\"https://mobbin.com/api/mcp/short/G3aNqd5p\",\"position\":3},{\"screen_id\":\"161d32d3-8243-481f-8974-c0c163287c95\",\"image_url\":\"https://mobbin.com/api/mcp/short/7pdN78nF\",\"position\":4},{\"screen_id\":\"b942b2ea-6f01-4105-a011-35670244dbc0\",\"image_url\":\"https://mobbin.com/api/mcp/short/VqTL0oAA\",\"position\":5},{\"screen_id\":\"b52b7b86-83f2-4cdc-9a03-bd66585ea812\",\"image_url\":\"https://mobbin.com/api/mcp/short/zmNLyh1V\",\"position\":6},{\"screen_id\":\"b4ef5e26-77ce-4602-8c8f-deaca46442c1\",\"image_url\":\"https://mobbin.com/api/mcp/short/dlxSRiFr\",\"position\":7},{\"screen_id\":\"18a9b106-3393-49ff-ae82-80a12a34bf26\",\"image_url\":\"https://mobbin.com/api/mcp/short/0eHZUJVz\",\"position\":8},{\"screen_id\":\"261e5aea-b4dc-43a0-b76d-a119e8d37bc5\",\"image_url\":\"https://mobbin.com/api/mcp/short/wzosh3DS\",\"position\":9},{\"screen_id\":\"2f02e2bd-4a81-4f20-a097-390ac87a5cf8\",\"image_url\":\"https://mobbin.com/api/mcp/short/0Nr6vp0Y\",\"position\":10},{\"screen_id\":\"c2bb840a-1bbc-4f6d-abbf-d62e8c2c9e43\",\"image_url\":\"https://mobbin.com/api/mcp/short/f9vITwEY\",\"position\":11}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/11"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 4/11"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 8/11"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 11/11"
+      }
+    ],
+    "structuredContent": {
+      "query": "Withings Health Mate viewing health trends",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "8a2adddf-43b7-442d-b9d4-d8f56e1b51da",
+          "name": "Health scores",
+          "actions": [],
+          "mobbin_url": "https://mobbin.com/flows/8a2adddf-43b7-442d-b9d4-d8f56e1b51da",
+          "app_name": "Withings Health Mate",
+          "platform": "ios",
+          "screen_count": 11,
+          "screens": [
+            {
+              "screen_id": "a168eb87-20a4-420b-a134-f6d3208f996d",
+              "image_url": "https://mobbin.com/api/mcp/short/8fDaFiwZ",
+              "position": 1
+            },
+            {
+              "screen_id": "d7096b0a-5482-41c7-bc6d-bc3da75f0323",
+              "image_url": "https://mobbin.com/api/mcp/short/4MmWxWGV",
+              "position": 2
+            },
+            {
+              "screen_id": "1d196837-3d67-4b03-a1b4-52424684b244",
+              "image_url": "https://mobbin.com/api/mcp/short/G3aNqd5p",
+              "position": 3
+            },
+            {
+              "screen_id": "161d32d3-8243-481f-8974-c0c163287c95",
+              "image_url": "https://mobbin.com/api/mcp/short/7pdN78nF",
+              "position": 4
+            },
+            {
+              "screen_id": "b942b2ea-6f01-4105-a011-35670244dbc0",
+              "image_url": "https://mobbin.com/api/mcp/short/VqTL0oAA",
+              "position": 5
+            },
+            {
+              "screen_id": "b52b7b86-83f2-4cdc-9a03-bd66585ea812",
+              "image_url": "https://mobbin.com/api/mcp/short/zmNLyh1V",
+              "position": 6
+            },
+            {
+              "screen_id": "b4ef5e26-77ce-4602-8c8f-deaca46442c1",
+              "image_url": "https://mobbin.com/api/mcp/short/dlxSRiFr",
+              "position": 7
+            },
+            {
+              "screen_id": "18a9b106-3393-49ff-ae82-80a12a34bf26",
+              "image_url": "https://mobbin.com/api/mcp/short/0eHZUJVz",
+              "position": 8
+            },
+            {
+              "screen_id": "261e5aea-b4dc-43a0-b76d-a119e8d37bc5",
+              "image_url": "https://mobbin.com/api/mcp/short/wzosh3DS",
+              "position": 9
+            },
+            {
+              "screen_id": "2f02e2bd-4a81-4f20-a097-390ac87a5cf8",
+              "image_url": "https://mobbin.com/api/mcp/short/0Nr6vp0Y",
+              "position": 10
+            },
+            {
+              "screen_id": "c2bb840a-1bbc-4f6d-abbf-d62e8c2c9e43",
+              "image_url": "https://mobbin.com/api/mcp/short/f9vITwEY",
+              "position": 11
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Future Pro starting and completing a workout",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"6729580f-83c5-4374-a43f-36a9946bab06\",\"name\":\"Completing a workout\",\"actions\":[\"Starting & Completing\",\"Watching Video\"],\"screen_count\":12,\"mobbin_url\":\"https://mobbin.com/flows/6729580f-83c5-4374-a43f-36a9946bab06\",\"app_name\":\"Future Pro\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"55f80729-19a2-4731-a824-96e5ab605ff8\",\"image_url\":\"https://mobbin.com/api/mcp/short/AiCa3cDc\",\"position\":1},{\"screen_id\":\"28954bc7-b5cf-4aa4-b580-8ceef2b91715\",\"image_url\":\"https://mobbin.com/api/mcp/short/Hw8RwHzy\",\"position\":2},{\"screen_id\":\"9196ed39-dd17-466a-b182-47e71bc27816\",\"image_url\":\"https://mobbin.com/api/mcp/short/im2v2iw9\",\"position\":3},{\"screen_id\":\"72efd39a-7519-4765-8b86-eb7494d029ef\",\"image_url\":\"https://mobbin.com/api/mcp/short/iefA2Lw2\",\"position\":4},{\"screen_id\":\"726b0126-ef7b-417d-9e31-451344db66a1\",\"image_url\":\"https://mobbin.com/api/mcp/short/ufm05okS\",\"position\":5},{\"screen_id\":\"07ff4e2b-cb88-454c-884c-591045ca99e4\",\"image_url\":\"https://mobbin.com/api/mcp/short/ie96J45g\",\"position\":6},{\"screen_id\":\"3aaac5bd-b4af-4995-b025-212e193aa015\",\"image_url\":\"https://mobbin.com/api/mcp/short/efnWRlkW\",\"position\":7},{\"screen_id\":\"25709339-3c26-4049-81cf-e0f9ceeae349\",\"image_url\":\"https://mobbin.com/api/mcp/short/fmy4CyWO\",\"position\":8},{\"screen_id\":\"a4f3b6eb-6959-43d8-a2ad-d85646459890\",\"image_url\":\"https://mobbin.com/api/mcp/short/qRbUpymr\",\"position\":9},{\"screen_id\":\"a250047e-a953-4db1-97c1-aa5872881776\",\"image_url\":\"https://mobbin.com/api/mcp/short/QtVH2t3b\",\"position\":10},{\"screen_id\":\"d341e055-5b2e-4403-b246-5a9257dafd03\",\"image_url\":\"https://mobbin.com/api/mcp/short/r74nK4sC\",\"position\":11},{\"screen_id\":\"7381582a-b1e7-4598-a33c-d167466de0c2\",\"image_url\":\"https://mobbin.com/api/mcp/short/5ySjBaH4\",\"position\":12}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/12"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 5/12"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 8/12"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 12/12"
+      }
+    ],
+    "structuredContent": {
+      "query": "Future Pro starting and completing a workout",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "6729580f-83c5-4374-a43f-36a9946bab06",
+          "name": "Completing a workout",
+          "actions": [
+            "Starting & Completing",
+            "Watching Video"
+          ],
+          "mobbin_url": "https://mobbin.com/flows/6729580f-83c5-4374-a43f-36a9946bab06",
+          "app_name": "Future Pro",
+          "platform": "ios",
+          "screen_count": 12,
+          "screens": [
+            {
+              "screen_id": "55f80729-19a2-4731-a824-96e5ab605ff8",
+              "image_url": "https://mobbin.com/api/mcp/short/AiCa3cDc",
+              "position": 1
+            },
+            {
+              "screen_id": "28954bc7-b5cf-4aa4-b580-8ceef2b91715",
+              "image_url": "https://mobbin.com/api/mcp/short/Hw8RwHzy",
+              "position": 2
+            },
+            {
+              "screen_id": "9196ed39-dd17-466a-b182-47e71bc27816",
+              "image_url": "https://mobbin.com/api/mcp/short/im2v2iw9",
+              "position": 3
+            },
+            {
+              "screen_id": "72efd39a-7519-4765-8b86-eb7494d029ef",
+              "image_url": "https://mobbin.com/api/mcp/short/iefA2Lw2",
+              "position": 4
+            },
+            {
+              "screen_id": "726b0126-ef7b-417d-9e31-451344db66a1",
+              "image_url": "https://mobbin.com/api/mcp/short/ufm05okS",
+              "position": 5
+            },
+            {
+              "screen_id": "07ff4e2b-cb88-454c-884c-591045ca99e4",
+              "image_url": "https://mobbin.com/api/mcp/short/ie96J45g",
+              "position": 6
+            },
+            {
+              "screen_id": "3aaac5bd-b4af-4995-b025-212e193aa015",
+              "image_url": "https://mobbin.com/api/mcp/short/efnWRlkW",
+              "position": 7
+            },
+            {
+              "screen_id": "25709339-3c26-4049-81cf-e0f9ceeae349",
+              "image_url": "https://mobbin.com/api/mcp/short/fmy4CyWO",
+              "position": 8
+            },
+            {
+              "screen_id": "a4f3b6eb-6959-43d8-a2ad-d85646459890",
+              "image_url": "https://mobbin.com/api/mcp/short/qRbUpymr",
+              "position": 9
+            },
+            {
+              "screen_id": "a250047e-a953-4db1-97c1-aa5872881776",
+              "image_url": "https://mobbin.com/api/mcp/short/QtVH2t3b",
+              "position": 10
+            },
+            {
+              "screen_id": "d341e055-5b2e-4403-b246-5a9257dafd03",
+              "image_url": "https://mobbin.com/api/mcp/short/r74nK4sC",
+              "position": 11
+            },
+            {
+              "screen_id": "7381582a-b1e7-4598-a33c-d167466de0c2",
+              "image_url": "https://mobbin.com/api/mcp/short/5ySjBaH4",
+              "position": 12
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Alan chatting with health assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"61e19c16-d9d9-47f1-bc67-a6fb0ddf3604\",\"name\":\"Conversations\",\"actions\":[],\"screen_count\":2,\"mobbin_url\":\"https://mobbin.com/flows/61e19c16-d9d9-47f1-bc67-a6fb0ddf3604\",\"app_name\":\"Noom\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"b9a6be0b-3959-4fef-aa1f-9bdd949d2e67\",\"image_url\":\"https://mobbin.com/api/mcp/short/oewma5Zy\",\"position\":1},{\"screen_id\":\"dd9fd21b-be9c-4a3a-82ac-686693b37557\",\"image_url\":\"https://mobbin.com/api/mcp/short/bawfbtay\",\"position\":2}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/2"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 2/2"
+      }
+    ],
+    "structuredContent": {
+      "query": "Alan chatting with health assistant",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "61e19c16-d9d9-47f1-bc67-a6fb0ddf3604",
+          "name": "Conversations",
+          "actions": [],
+          "mobbin_url": "https://mobbin.com/flows/61e19c16-d9d9-47f1-bc67-a6fb0ddf3604",
+          "app_name": "Noom",
+          "platform": "ios",
+          "screen_count": 2,
+          "screens": [
+            {
+              "screen_id": "b9a6be0b-3959-4fef-aa1f-9bdd949d2e67",
+              "image_url": "https://mobbin.com/api/mcp/short/oewma5Zy",
+              "position": 1
+            },
+            {
+              "screen_id": "dd9fd21b-be9c-4a3a-82ac-686693b37557",
+              "image_url": "https://mobbin.com/api/mcp/short/bawfbtay",
+              "position": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Google Health personalized coaching",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"cd36ada8-b844-477a-986e-15662081beb8\",\"name\":\"Edit focus\",\"actions\":[],\"screen_count\":4,\"mobbin_url\":\"https://mobbin.com/flows/cd36ada8-b844-477a-986e-15662081beb8\",\"app_name\":\"Google Health (Fitbit)\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"5c761a21-21d4-4ebd-a88b-27d5a41202a0\",\"image_url\":\"https://mobbin.com/api/mcp/short/dIdevTAt\",\"position\":1},{\"screen_id\":\"e8c8fa3a-8dda-4022-a86a-4af0eb6bcf7c\",\"image_url\":\"https://mobbin.com/api/mcp/short/Uhm5tLRF\",\"position\":2},{\"screen_id\":\"1a6e4d43-eb79-4ef9-ae1b-f9db5a561840\",\"image_url\":\"https://mobbin.com/api/mcp/short/quPQocGj\",\"position\":3},{\"screen_id\":\"59bc2882-bb6b-4964-aaa7-00defb0b42a4\",\"image_url\":\"https://mobbin.com/api/mcp/short/qBZu8d2E\",\"position\":4}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/4"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 3/4"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 4/4"
+      }
+    ],
+    "structuredContent": {
+      "query": "Google Health personalized coaching",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "cd36ada8-b844-477a-986e-15662081beb8",
+          "name": "Edit focus",
+          "actions": [],
+          "mobbin_url": "https://mobbin.com/flows/cd36ada8-b844-477a-986e-15662081beb8",
+          "app_name": "Google Health (Fitbit)",
+          "platform": "ios",
+          "screen_count": 4,
+          "screens": [
+            {
+              "screen_id": "5c761a21-21d4-4ebd-a88b-27d5a41202a0",
+              "image_url": "https://mobbin.com/api/mcp/short/dIdevTAt",
+              "position": 1
+            },
+            {
+              "screen_id": "e8c8fa3a-8dda-4022-a86a-4af0eb6bcf7c",
+              "image_url": "https://mobbin.com/api/mcp/short/Uhm5tLRF",
+              "position": 2
+            },
+            {
+              "screen_id": "1a6e4d43-eb79-4ef9-ae1b-f9db5a561840",
+              "image_url": "https://mobbin.com/api/mcp/short/quPQocGj",
+              "position": 3
+            },
+            {
+              "screen_id": "59bc2882-bb6b-4964-aaa7-00defb0b42a4",
+              "image_url": "https://mobbin.com/api/mcp/short/qBZu8d2E",
+              "position": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Ultrahuman viewing recovery insights",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"f0231534-ab16-49e4-a14b-dddf820e4487\",\"name\":\"Dynamic recovery\",\"actions\":[],\"screen_count\":4,\"mobbin_url\":\"https://mobbin.com/flows/f0231534-ab16-49e4-a14b-dddf820e4487\",\"app_name\":\"Ultrahuman\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"36e5a755-9c0d-4afb-ba4e-dff42cd39a47\",\"image_url\":\"https://mobbin.com/api/mcp/short/8emZY6ha\",\"position\":1},{\"screen_id\":\"f7f46f35-bed5-4de8-8729-a2f2685c9366\",\"image_url\":\"https://mobbin.com/api/mcp/short/IlbaG0Nt\",\"position\":2},{\"screen_id\":\"b9a11036-827a-4e10-84ba-442f51045344\",\"image_url\":\"https://mobbin.com/api/mcp/short/0eey7ZdR\",\"position\":3},{\"screen_id\":\"8e7fedb4-8b6a-4723-b84f-ab33aa2d16eb\",\"image_url\":\"https://mobbin.com/api/mcp/short/eYd0FVzH\",\"position\":4}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/4"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 3/4"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 4/4"
+      }
+    ],
+    "structuredContent": {
+      "query": "Ultrahuman viewing recovery insights",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "f0231534-ab16-49e4-a14b-dddf820e4487",
+          "name": "Dynamic recovery",
+          "actions": [],
+          "mobbin_url": "https://mobbin.com/flows/f0231534-ab16-49e4-a14b-dddf820e4487",
+          "app_name": "Ultrahuman",
+          "platform": "ios",
+          "screen_count": 4,
+          "screens": [
+            {
+              "screen_id": "36e5a755-9c0d-4afb-ba4e-dff42cd39a47",
+              "image_url": "https://mobbin.com/api/mcp/short/8emZY6ha",
+              "position": 1
+            },
+            {
+              "screen_id": "f7f46f35-bed5-4de8-8729-a2f2685c9366",
+              "image_url": "https://mobbin.com/api/mcp/short/IlbaG0Nt",
+              "position": 2
+            },
+            {
+              "screen_id": "b9a11036-827a-4e10-84ba-442f51045344",
+              "image_url": "https://mobbin.com/api/mcp/short/0eey7ZdR",
+              "position": 3
+            },
+            {
+              "screen_id": "8e7fedb4-8b6a-4723-b84f-ab33aa2d16eb",
+              "image_url": "https://mobbin.com/api/mcp/short/eYd0FVzH",
+              "position": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Jomo setting a screen time goal",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"72d84f09-ce52-4acc-ba89-ac97539cc5ac\",\"name\":\"Screen time settings\",\"actions\":[],\"screen_count\":2,\"mobbin_url\":\"https://mobbin.com/flows/72d84f09-ce52-4acc-ba89-ac97539cc5ac\",\"app_name\":\"Jomo\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"489f1028-efa5-4e59-a832-d02a12350d77\",\"image_url\":\"https://mobbin.com/api/mcp/short/gLiLPMWW\",\"position\":1},{\"screen_id\":\"d09bd032-5213-422a-889d-bf89aa5faa8e\",\"image_url\":\"https://mobbin.com/api/mcp/short/diPN1cv9\",\"position\":2}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/2"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 2/2"
+      }
+    ],
+    "structuredContent": {
+      "query": "Jomo setting a screen time goal",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "72d84f09-ce52-4acc-ba89-ac97539cc5ac",
+          "name": "Screen time settings",
+          "actions": [],
+          "mobbin_url": "https://mobbin.com/flows/72d84f09-ce52-4acc-ba89-ac97539cc5ac",
+          "app_name": "Jomo",
+          "platform": "ios",
+          "screen_count": 2,
+          "screens": [
+            {
+              "screen_id": "489f1028-efa5-4e59-a832-d02a12350d77",
+              "image_url": "https://mobbin.com/api/mcp/short/gLiLPMWW",
+              "position": 1
+            },
+            {
+              "screen_id": "d09bd032-5213-422a-889d-bf89aa5faa8e",
+              "image_url": "https://mobbin.com/api/mcp/short/diPN1cv9",
+              "position": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Alan",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"d9064d80-e088-45d4-8e88-7cecf8f6e254\",\"name\":\"Searching Alan\",\"actions\":[\"Searching & Finding\"],\"screen_count\":4,\"mobbin_url\":\"https://mobbin.com/flows/d9064d80-e088-45d4-8e88-7cecf8f6e254\",\"app_name\":\"Alan\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"fde621eb-94c5-4c7e-88c1-7a32ea845bd7\",\"image_url\":\"https://mobbin.com/api/mcp/short/Jclx1Zrq\",\"position\":1},{\"screen_id\":\"ae45ab05-92eb-4983-bfda-9331680c5149\",\"image_url\":\"https://mobbin.com/api/mcp/short/AWVeAeYK\",\"position\":2},{\"screen_id\":\"47064f0f-f4f5-4690-bcd8-ad2b4d0499e0\",\"image_url\":\"https://mobbin.com/api/mcp/short/twLCQ1jO\",\"position\":3},{\"screen_id\":\"a8530fe7-b810-4ea5-b15f-b6a68e398a25\",\"image_url\":\"https://mobbin.com/api/mcp/short/0H8MfFr5\",\"position\":4}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/4"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 3/4"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 4/4"
+      }
+    ],
+    "structuredContent": {
+      "query": "Alan",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "d9064d80-e088-45d4-8e88-7cecf8f6e254",
+          "name": "Searching Alan",
+          "actions": [
+            "Searching & Finding"
+          ],
+          "mobbin_url": "https://mobbin.com/flows/d9064d80-e088-45d4-8e88-7cecf8f6e254",
+          "app_name": "Alan",
+          "platform": "ios",
+          "screen_count": 4,
+          "screens": [
+            {
+              "screen_id": "fde621eb-94c5-4c7e-88c1-7a32ea845bd7",
+              "image_url": "https://mobbin.com/api/mcp/short/Jclx1Zrq",
+              "position": 1
+            },
+            {
+              "screen_id": "ae45ab05-92eb-4983-bfda-9331680c5149",
+              "image_url": "https://mobbin.com/api/mcp/short/AWVeAeYK",
+              "position": 2
+            },
+            {
+              "screen_id": "47064f0f-f4f5-4690-bcd8-ad2b4d0499e0",
+              "image_url": "https://mobbin.com/api/mcp/short/twLCQ1jO",
+              "position": 3
+            },
+            {
+              "screen_id": "a8530fe7-b810-4ea5-b15f-b6a68e398a25",
+              "image_url": "https://mobbin.com/api/mcp/short/0H8MfFr5",
+              "position": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Alan completing an exercise",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"57869dd3-2f32-4143-a474-829e20d95e48\",\"name\":\"Completing an exercise\",\"actions\":[\"Starting & Completing\"],\"screen_count\":5,\"mobbin_url\":\"https://mobbin.com/flows/57869dd3-2f32-4143-a474-829e20d95e48\",\"app_name\":\"Life Reset\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"5c60afee-7f33-49c7-a75d-9abcd25457e4\",\"image_url\":\"https://mobbin.com/api/mcp/short/LwvWyrzE\",\"position\":1},{\"screen_id\":\"a18b0262-6597-4cc7-b517-85a1fadf7ab8\",\"image_url\":\"https://mobbin.com/api/mcp/short/oTjW5kcj\",\"position\":2},{\"screen_id\":\"348ba3da-0db3-499f-9355-95a9eb1b5ca6\",\"image_url\":\"https://mobbin.com/api/mcp/short/5xFj1fQi\",\"position\":3},{\"screen_id\":\"e8d668b7-9380-4edf-b72f-70fc8cbd76c4\",\"image_url\":\"https://mobbin.com/api/mcp/short/i0qYA0eI\",\"position\":4},{\"screen_id\":\"e81251d4-b4d9-48d2-8a82-8cac01c8e2f8\",\"image_url\":\"https://mobbin.com/api/mcp/short/yJhU2v6g\",\"position\":5}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/5"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 3/5"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 5/5"
+      }
+    ],
+    "structuredContent": {
+      "query": "Alan completing an exercise",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "57869dd3-2f32-4143-a474-829e20d95e48",
+          "name": "Completing an exercise",
+          "actions": [
+            "Starting & Completing"
+          ],
+          "mobbin_url": "https://mobbin.com/flows/57869dd3-2f32-4143-a474-829e20d95e48",
+          "app_name": "Life Reset",
+          "platform": "ios",
+          "screen_count": 5,
+          "screens": [
+            {
+              "screen_id": "5c60afee-7f33-49c7-a75d-9abcd25457e4",
+              "image_url": "https://mobbin.com/api/mcp/short/LwvWyrzE",
+              "position": 1
+            },
+            {
+              "screen_id": "a18b0262-6597-4cc7-b517-85a1fadf7ab8",
+              "image_url": "https://mobbin.com/api/mcp/short/oTjW5kcj",
+              "position": 2
+            },
+            {
+              "screen_id": "348ba3da-0db3-499f-9355-95a9eb1b5ca6",
+              "image_url": "https://mobbin.com/api/mcp/short/5xFj1fQi",
+              "position": 3
+            },
+            {
+              "screen_id": "e8d668b7-9380-4edf-b72f-70fc8cbd76c4",
+              "image_url": "https://mobbin.com/api/mcp/short/i0qYA0eI",
+              "position": 4
+            },
+            {
+              "screen_id": "e81251d4-b4d9-48d2-8a82-8cac01c8e2f8",
+              "image_url": "https://mobbin.com/api/mcp/short/yJhU2v6g",
+              "position": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Oura viewing readiness contributors",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"7f154414-508e-4e87-b6f0-b0f32670744b\",\"name\":\"Contributor detail\",\"actions\":[],\"screen_count\":2,\"mobbin_url\":\"https://mobbin.com/flows/7f154414-508e-4e87-b6f0-b0f32670744b\",\"app_name\":\"Oura\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"aba0560d-220a-4b2c-9700-d603272c67f7\",\"image_url\":\"https://mobbin.com/api/mcp/short/Y0FFnQIa\",\"position\":1},{\"screen_id\":\"f86f38f5-a750-4359-90bb-071b7988e61d\",\"image_url\":\"https://mobbin.com/api/mcp/short/b6ElD4gW\",\"position\":2}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/2"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 2/2"
+      }
+    ],
+    "structuredContent": {
+      "query": "Oura viewing readiness contributors",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "7f154414-508e-4e87-b6f0-b0f32670744b",
+          "name": "Contributor detail",
+          "actions": [],
+          "mobbin_url": "https://mobbin.com/flows/7f154414-508e-4e87-b6f0-b0f32670744b",
+          "app_name": "Oura",
+          "platform": "ios",
+          "screen_count": 2,
+          "screens": [
+            {
+              "screen_id": "aba0560d-220a-4b2c-9700-d603272c67f7",
+              "image_url": "https://mobbin.com/api/mcp/short/Y0FFnQIa",
+              "position": 1
+            },
+            {
+              "screen_id": "f86f38f5-a750-4359-90bb-071b7988e61d",
+              "image_url": "https://mobbin.com/api/mcp/short/b6ElD4gW",
+              "position": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Bevel appearance settings",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"flows\":[{\"index\":0,\"id\":\"b42656f5-a323-46e0-97f4-1bf4fe7e8c74\",\"name\":\"Settings\",\"actions\":[],\"screen_count\":4,\"mobbin_url\":\"https://mobbin.com/flows/b42656f5-a323-46e0-97f4-1bf4fe7e8c74\",\"app_name\":\"Tide Guide\",\"platform\":\"ios\",\"screens\":[{\"screen_id\":\"926d0a49-f062-4f89-9d6b-e10e822fc044\",\"image_url\":\"https://mobbin.com/api/mcp/short/GxQ9yaKr\",\"position\":1},{\"screen_id\":\"02ad1061-36fb-4f9e-8fae-6467ccf86759\",\"image_url\":\"https://mobbin.com/api/mcp/short/h9BbhF2W\",\"position\":2},{\"screen_id\":\"cce4ab10-6d4a-4f25-a0a4-1b70483ca75c\",\"image_url\":\"https://mobbin.com/api/mcp/short/cfJx3Nob\",\"position\":3},{\"screen_id\":\"1dfafd8f-88c4-46bf-a16f-898a204eed60\",\"image_url\":\"https://mobbin.com/api/mcp/short/sJOWabe2\",\"position\":4}]}],\"page\":1,\"has_next_page\":true}"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 1/4"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 3/4"
+      },
+      {
+        "type": "text",
+        "text": "Flow 0: screen 4/4"
+      }
+    ],
+    "structuredContent": {
+      "query": "Bevel appearance settings",
+      "page": 1,
+      "has_next_page": true,
+      "flows": [
+        {
+          "id": "b42656f5-a323-46e0-97f4-1bf4fe7e8c74",
+          "name": "Settings",
+          "actions": [],
+          "mobbin_url": "https://mobbin.com/flows/b42656f5-a323-46e0-97f4-1bf4fe7e8c74",
+          "app_name": "Tide Guide",
+          "platform": "ios",
+          "screen_count": 4,
+          "screens": [
+            {
+              "screen_id": "926d0a49-f062-4f89-9d6b-e10e822fc044",
+              "image_url": "https://mobbin.com/api/mcp/short/GxQ9yaKr",
+              "position": 1
+            },
+            {
+              "screen_id": "02ad1061-36fb-4f9e-8fae-6467ccf86759",
+              "image_url": "https://mobbin.com/api/mcp/short/h9BbhF2W",
+              "position": 2
+            },
+            {
+              "screen_id": "cce4ab10-6d4a-4f25-a0a4-1b70483ca75c",
+              "image_url": "https://mobbin.com/api/mcp/short/cfJx3Nob",
+              "position": 3
+            },
+            {
+              "screen_id": "1dfafd8f-88c4-46bf-a16f-898a204eed60",
+              "image_url": "https://mobbin.com/api/mcp/short/sJOWabe2",
+              "position": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "queryKey": "Alan screens",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"screens\":[{\"index\":0,\"id\":\"5797f3df-4426-4dc2-90fe-b3fd4e60b500\",\"image_url\":\"https://mobbin.com/api/mcp/short/evAdwv9K\",\"mobbin_url\":\"https://mobbin.com/screens/5797f3df-4426-4dc2-90fe-b3fd4e60b500\",\"app_name\":\"Google Health (Fitbit)\",\"platform\":\"ios\"},{\"index\":1,\"id\":\"286512e8-4b70-48a0-91e0-31f74e277b88\",\"image_url\":\"https://mobbin.com/api/mcp/short/MMD3GiEc\",\"mobbin_url\":\"https://mobbin.com/screens/286512e8-4b70-48a0-91e0-31f74e277b88\",\"app_name\":\"Future Pro\",\"platform\":\"ios\"},{\"index\":2,\"id\":\"f90eb796-3982-4813-8b2a-2088f989dabb\",\"image_url\":\"https://mobbin.com/api/mcp/short/uqmHeO8D\",\"mobbin_url\":\"https://mobbin.com/screens/f90eb796-3982-4813-8b2a-2088f989dabb\",\"app_name\":\"Garmin Connect\",\"platform\":\"ios\"}]}"
+      }
+    ],
+    "structuredContent": {
+      "query": "Alan exercise instructions",
+      "screens": [
+        {
+          "id": "5797f3df-4426-4dc2-90fe-b3fd4e60b500",
+          "image_url": "https://mobbin.com/api/mcp/short/evAdwv9K",
+          "mobbin_url": "https://mobbin.com/screens/5797f3df-4426-4dc2-90fe-b3fd4e60b500",
+          "app_name": "Google Health (Fitbit)",
+          "platform": "ios"
+        },
+        {
+          "id": "286512e8-4b70-48a0-91e0-31f74e277b88",
+          "image_url": "https://mobbin.com/api/mcp/short/MMD3GiEc",
+          "mobbin_url": "https://mobbin.com/screens/286512e8-4b70-48a0-91e0-31f74e277b88",
+          "app_name": "Future Pro",
+          "platform": "ios"
+        },
+        {
+          "id": "f90eb796-3982-4813-8b2a-2088f989dabb",
+          "image_url": "https://mobbin.com/api/mcp/short/uqmHeO8D",
+          "mobbin_url": "https://mobbin.com/screens/f90eb796-3982-4813-8b2a-2088f989dabb",
+          "app_name": "Garmin Connect",
+          "platform": "ios"
+        }
+      ]
+    }
+  }
+]

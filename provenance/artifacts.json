@@ -25,6 +25,12 @@
       "message": "feat(research): add Mobbin inventory and extraction pipeline",
       "date": "2026-10-13T18:13:53-05:00",
       "anchor": "work/mobbin_sequences.py"
+    },
+    {
+      "number": 5,
+      "message": "docs(research): publish UX synthesis and pattern inventory",
+      "date": "2026-10-13T18:16:22-05:00",
+      "anchor": "outputs/kineo-research/index.html"
     }
   ],
   "artifacts": [
@@ -171,6 +177,861 @@
       "modifiedAt": "2026-10-13T13:01:29.236588-05:00",
       "mtimeNs": "1791914489236588469",
       "sha256": "98b5c153919fb4b21072dbaef41167d5a613618d6146852819e02eccb52dc337"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/index.html",
+      "destination": "research/index.html",
+      "bytes": 47760,
+      "modifiedAt": "2026-10-13T18:16:22.208835-05:00",
+      "mtimeNs": "1791933382208835077",
+      "sha256": "860a6c33f5bfa26129cf849acda9a1b7cd82752f1f3ab62bf5ec13188ac0be8a"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence.json",
+      "destination": "research/evidence.json",
+      "bytes": 15411,
+      "modifiedAt": "2026-10-13T12:59:51.983277-05:00",
+      "mtimeNs": "1791914391983277244",
+      "sha256": "ad83e63d68c6f4ab901d5707f35123e08a7491f5a38231764cfa13b95a70d747"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/mobbin-results.json",
+      "destination": "research/mobbin-results.json",
+      "bytes": 42510,
+      "modifiedAt": "2026-10-13T12:59:50.148842-05:00",
+      "mtimeNs": "1791914390148842302",
+      "sha256": "f0249d05ce4089f8b69aba5ca44cae230dbd82816c48c9804a98c86fcc0d25d1"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/alan-185.jpg",
+      "destination": "research/evidence/alan-185.jpg",
+      "bytes": 122980,
+      "modifiedAt": "2026-10-13T12:59:49.114516-05:00",
+      "mtimeNs": "1791914389114515961",
+      "sha256": "ce5b79e81a1077f51efd90c04301279dbdc56c75ed35905014312dd17e610ec0"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/alan-195.jpg",
+      "destination": "research/evidence/alan-195.jpg",
+      "bytes": 66717,
+      "modifiedAt": "2026-10-13T12:59:49.138513-05:00",
+      "mtimeNs": "1791914389138512648",
+      "sha256": "e3d070de770017150442bfb10c975833c03d46bf3b189f5c9be5a0367c656f0a"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/alan-200.jpg",
+      "destination": "research/evidence/alan-200.jpg",
+      "bytes": 86883,
+      "modifiedAt": "2026-10-13T12:59:49.161485-05:00",
+      "mtimeNs": "1791914389161484709",
+      "sha256": "0e4e839cc77f6ee923e22fbb04cdf38bc80ee6d05286c9257e76220cd7cfca9d"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/alan-207.jpg",
+      "destination": "research/evidence/alan-207.jpg",
+      "bytes": 74129,
+      "modifiedAt": "2026-10-13T12:59:49.182877-05:00",
+      "mtimeNs": "1791914389182877394",
+      "sha256": "eee0a3d1b0239625c7a73f8a353f281e026efd5d0dae99236b7520f33773fe60"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/alan-229.jpg",
+      "destination": "research/evidence/alan-229.jpg",
+      "bytes": 107255,
+      "modifiedAt": "2026-10-13T12:59:49.206079-05:00",
+      "mtimeNs": "1791914389206078705",
+      "sha256": "d787f5611581adc077ce5cb1e7492f74b53872697deb6e4874bca3223d3a34ad"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/alan-237.jpg",
+      "destination": "research/evidence/alan-237.jpg",
+      "bytes": 79314,
+      "modifiedAt": "2026-10-13T12:59:49.228576-05:00",
+      "mtimeNs": "1791914389228575933",
+      "sha256": "247cb8e77365019e4c549e5cb681d5e0acdc46ac3d51a55917b10cc56cae46e5"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/alan-493.jpg",
+      "destination": "research/evidence/alan-493.jpg",
+      "bytes": 81520,
+      "modifiedAt": "2026-10-13T12:59:49.249919-05:00",
+      "mtimeNs": "1791914389249919451",
+      "sha256": "2735c9215abd5397f314fff4f26859b38310412bdd50f27ad0f3c604ebbf1b9f"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/alan-651.jpg",
+      "destination": "research/evidence/alan-651.jpg",
+      "bytes": 53514,
+      "modifiedAt": "2026-10-13T12:59:49.268913-05:00",
+      "mtimeNs": "1791914389268913051",
+      "sha256": "6cedf723a0e4a19d80159b5858526007db357920772643bef562f2f52344f7ea"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/bevel-118.jpg",
+      "destination": "research/evidence/bevel-118.jpg",
+      "bytes": 78964,
+      "modifiedAt": "2026-10-13T12:59:49.536868-05:00",
+      "mtimeNs": "1791914389536867655",
+      "sha256": "1ace3401e8216204b763dd3cf884186e6fbe34671955762c7fb94193923c4f4a"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/bevel-24.jpg",
+      "destination": "research/evidence/bevel-24.jpg",
+      "bytes": 62386,
+      "modifiedAt": "2026-10-13T12:59:49.469790-05:00",
+      "mtimeNs": "1791914389469790556",
+      "sha256": "ec8b37555eb90a57914e6fc0aef89a4a0a04135ed201d29930f31ba7ee8f441f"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/bevel-260.jpg",
+      "destination": "research/evidence/bevel-260.jpg",
+      "bytes": 140962,
+      "modifiedAt": "2026-10-13T12:59:49.561061-05:00",
+      "mtimeNs": "1791914389561061300",
+      "sha256": "e285fde922145fa51a2a574191e684a7de7d33f6b51441decbe868b2c9061c18"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/bevel-307.jpg",
+      "destination": "research/evidence/bevel-307.jpg",
+      "bytes": 123415,
+      "modifiedAt": "2026-10-13T12:59:49.586788-05:00",
+      "mtimeNs": "1791914389586787655",
+      "sha256": "8fa40b8f0399490d433f1c6b67d2cf1fa53857207fd34bda6d357ac00037b291"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/bevel-449.jpg",
+      "destination": "research/evidence/bevel-449.jpg",
+      "bytes": 102919,
+      "modifiedAt": "2026-10-13T12:59:49.608989-05:00",
+      "mtimeNs": "1791914389608989466",
+      "sha256": "57daf610de349f0584ef99ed9d27dfdd72889bd0c9551fc3526ef87c7bd93565"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/bevel-47.jpg",
+      "destination": "research/evidence/bevel-47.jpg",
+      "bytes": 91551,
+      "modifiedAt": "2026-10-13T12:59:49.491405-05:00",
+      "mtimeNs": "1791914389491405532",
+      "sha256": "389d513d6fc595b0ec8fcf1dc4761abc6e1349e584bab8bbc6e41b635cd5518d"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/bevel-496.jpg",
+      "destination": "research/evidence/bevel-496.jpg",
+      "bytes": 89482,
+      "modifiedAt": "2026-10-13T12:59:49.630104-05:00",
+      "mtimeNs": "1791914389630103942",
+      "sha256": "9bc611e0bcdeff1ba659480b002aa5984f32e7ade95b2d8792bd857e05f0cd9e"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/bevel-94.jpg",
+      "destination": "research/evidence/bevel-94.jpg",
+      "bytes": 117820,
+      "modifiedAt": "2026-10-13T12:59:49.516921-05:00",
+      "mtimeNs": "1791914389516921346",
+      "sha256": "8d517b5163d1abc09d65a55dba3643ea21309d7a199362cc85dccb7757500b2b"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/current-history.jpg",
+      "destination": "research/evidence/current-history.jpg",
+      "bytes": 92209,
+      "modifiedAt": "2026-10-13T13:01:29.466161-05:00",
+      "mtimeNs": "1791914489466160915",
+      "sha256": "8db365d9e1eea4e801c336bb887e059c4a423bc8517730ac09fe3bf251afc650"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/current-plan.jpg",
+      "destination": "research/evidence/current-plan.jpg",
+      "bytes": 101810,
+      "modifiedAt": "2026-10-13T13:01:29.411152-05:00",
+      "mtimeNs": "1791914489411151826",
+      "sha256": "be503234b006be6dfd946459d972ca98ab6f3b7c81738fc90b4e42a1af41630c"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/current-player.jpg",
+      "destination": "research/evidence/current-player.jpg",
+      "bytes": 101216,
+      "modifiedAt": "2026-10-13T13:01:29.444436-05:00",
+      "mtimeNs": "1791914489444435480",
+      "sha256": "7937fc93ef7579c4a602c57df05007bdda94b7073d3a830b542cfb913bd03a8a"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/current-today.jpg",
+      "destination": "research/evidence/current-today.jpg",
+      "bytes": 77530,
+      "modifiedAt": "2026-10-13T13:01:29.386713-05:00",
+      "mtimeNs": "1791914489386712930",
+      "sha256": "00ea68e103bbcdf7af3cc71c267b38de32380bb43521feedd42be08263d1eecb"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/future-pro-105.jpg",
+      "destination": "research/evidence/future-pro-105.jpg",
+      "bytes": 103815,
+      "modifiedAt": "2026-10-13T12:59:49.961071-05:00",
+      "mtimeNs": "1791914389961070475",
+      "sha256": "cdfdd0576c86759dfa3fb3fbfc66ddf4d2c3579a00639abbaeca5c61a426350b"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/future-pro-12.jpg",
+      "destination": "research/evidence/future-pro-12.jpg",
+      "bytes": 85980,
+      "modifiedAt": "2026-10-13T12:59:49.829230-05:00",
+      "mtimeNs": "1791914389829229988",
+      "sha256": "15b5bcdd8f018bc54928c9f07ec07a1df225f15a246cae2854cd3fee2314cc4c"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/future-pro-257.jpg",
+      "destination": "research/evidence/future-pro-257.jpg",
+      "bytes": 121529,
+      "modifiedAt": "2026-10-13T12:59:49.985470-05:00",
+      "mtimeNs": "1791914389985469663",
+      "sha256": "dbe2b7827e1d212b4243b72d9311fe326d128bb29ec23c6ae97f7c840a53ac81"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/future-pro-35.jpg",
+      "destination": "research/evidence/future-pro-35.jpg",
+      "bytes": 61413,
+      "modifiedAt": "2026-10-13T12:59:49.847885-05:00",
+      "mtimeNs": "1791914389847884837",
+      "sha256": "ff8ebd1d00944c463fd211843a4034c3c1caca92da2e1f2e4b4d226033a2cf10"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/future-pro-47.jpg",
+      "destination": "research/evidence/future-pro-47.jpg",
+      "bytes": 110521,
+      "modifiedAt": "2026-10-13T12:59:49.872492-05:00",
+      "mtimeNs": "1791914389872492274",
+      "sha256": "1999e335b30a57f6c58b4e04d18bee194a1f5e87109cb21414dbeaf0caf6ad4f"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/future-pro-54.jpg",
+      "destination": "research/evidence/future-pro-54.jpg",
+      "bytes": 83641,
+      "modifiedAt": "2026-10-13T12:59:49.893741-05:00",
+      "mtimeNs": "1791914389893741293",
+      "sha256": "703d8980c36212a4e0c78ee3de73f2e615535f5234ce53a48bd5a6cb22e37b67"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/future-pro-58.jpg",
+      "destination": "research/evidence/future-pro-58.jpg",
+      "bytes": 87581,
+      "modifiedAt": "2026-10-13T12:59:49.919330-05:00",
+      "mtimeNs": "1791914389919329898",
+      "sha256": "7d98d64b02ca0d1aa011ed3121559f59e57b88bcac77f9c79442facc4bceb6bd"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/future-pro-70.jpg",
+      "destination": "research/evidence/future-pro-70.jpg",
+      "bytes": 78517,
+      "modifiedAt": "2026-10-13T12:59:49.939002-05:00",
+      "mtimeNs": "1791914389939001873",
+      "sha256": "aef71ff800548c4aef6f36d5dc15c9e23c80ec835d5bd486633e6bd8bb5b2299"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/google-health-fitbit-125.jpg",
+      "destination": "research/evidence/google-health-fitbit-125.jpg",
+      "bytes": 53682,
+      "modifiedAt": "2026-10-13T12:59:50.325576-05:00",
+      "mtimeNs": "1791914390325576328",
+      "sha256": "e1d200f7443e260efcc9035af12bae46019b0361d1a4c6e87027fc869cf8af04"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/google-health-fitbit-209.jpg",
+      "destination": "research/evidence/google-health-fitbit-209.jpg",
+      "bytes": 74679,
+      "modifiedAt": "2026-10-13T12:59:50.346793-05:00",
+      "mtimeNs": "1791914390346793180",
+      "sha256": "fda5aba3f66f66abecad235d1d1ba5dc4eb93b09e1446eea9e14a09a02fa9cef"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/google-health-fitbit-230.jpg",
+      "destination": "research/evidence/google-health-fitbit-230.jpg",
+      "bytes": 41321,
+      "modifiedAt": "2026-10-13T12:59:50.364781-05:00",
+      "mtimeNs": "1791914390364781070",
+      "sha256": "7db7dae3c86f84790c4f3d646421186e1c9cef7ff6eca3583e55c5e4ddd56e9f"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/google-health-fitbit-40.jpg",
+      "destination": "research/evidence/google-health-fitbit-40.jpg",
+      "bytes": 49756,
+      "modifiedAt": "2026-10-13T12:59:50.212635-05:00",
+      "mtimeNs": "1791914390212634648",
+      "sha256": "d3d992abc217516a2f8a1457ed19a29ec7dd9090c4ac1c3b8acfa7da74216e3f"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/google-health-fitbit-42.jpg",
+      "destination": "research/evidence/google-health-fitbit-42.jpg",
+      "bytes": 113517,
+      "modifiedAt": "2026-10-13T12:59:50.240083-05:00",
+      "mtimeNs": "1791914390240082422",
+      "sha256": "ac3870d715c2c352be7bb26a437b89463b044a12cf6e4dea3c6401fdf21dade1"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/google-health-fitbit-73.jpg",
+      "destination": "research/evidence/google-health-fitbit-73.jpg",
+      "bytes": 150513,
+      "modifiedAt": "2026-10-13T12:59:50.265887-05:00",
+      "mtimeNs": "1791914390265887569",
+      "sha256": "29360bcf6c0c2477086ef603283fe1ccab5f65b8f28b5636a788f24e9f888f20"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/google-health-fitbit-76.jpg",
+      "destination": "research/evidence/google-health-fitbit-76.jpg",
+      "bytes": 34612,
+      "modifiedAt": "2026-10-13T12:59:50.285372-05:00",
+      "mtimeNs": "1791914390285372210",
+      "sha256": "8a31b5c4ddadfbdfa60e3f895f51ce1f47023988997b5f963efbd4b9a0374009"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/google-health-fitbit-83.jpg",
+      "destination": "research/evidence/google-health-fitbit-83.jpg",
+      "bytes": 82488,
+      "modifiedAt": "2026-10-13T12:59:50.306394-05:00",
+      "mtimeNs": "1791914390306393728",
+      "sha256": "606911b684ae89e0d96d44c3624785682a72b15726ef6357e10207ffbacf4502"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/jomo-1.jpg",
+      "destination": "research/evidence/jomo-1.jpg",
+      "bytes": 90861,
+      "modifiedAt": "2026-10-13T12:59:50.549173-05:00",
+      "mtimeNs": "1791914390549172977",
+      "sha256": "08732df92dfff372b73ec97cb2ffdb1651402c8b7a66a7f15bdd1d632bd18acd"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/jomo-136.jpg",
+      "destination": "research/evidence/jomo-136.jpg",
+      "bytes": 83484,
+      "modifiedAt": "2026-10-13T12:59:50.662129-05:00",
+      "mtimeNs": "1791914390662129407",
+      "sha256": "60fe1b1bf8c26c45047b6abafb4d3c73f46a1bad8978428c7fc5afabf4ea5805"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/jomo-15.jpg",
+      "destination": "research/evidence/jomo-15.jpg",
+      "bytes": 88673,
+      "modifiedAt": "2026-10-13T12:59:50.570450-05:00",
+      "mtimeNs": "1791914390570449496",
+      "sha256": "670ad97eb3e97c6872bb6cf9a32499f855b92047bc04282bd9e8dbafc02354e9"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/jomo-254.jpg",
+      "destination": "research/evidence/jomo-254.jpg",
+      "bytes": 102052,
+      "modifiedAt": "2026-10-13T12:59:50.682977-05:00",
+      "mtimeNs": "1791914390682976633",
+      "sha256": "d34e6af469ee355b6cc3c561d6eda478c0569787cf385967b412af9c0b620d9b"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/jomo-30.jpg",
+      "destination": "research/evidence/jomo-30.jpg",
+      "bytes": 71128,
+      "modifiedAt": "2026-10-13T12:59:50.589979-05:00",
+      "mtimeNs": "1791914390589979471",
+      "sha256": "bdf221269581dad31cc394617369c97c49aae20cdf58e32cfa55ee79aed8ee19"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/jomo-314.jpg",
+      "destination": "research/evidence/jomo-314.jpg",
+      "bytes": 72438,
+      "modifiedAt": "2026-10-13T12:59:50.703514-05:00",
+      "mtimeNs": "1791914390703513526",
+      "sha256": "8368d49184b050734fe8daccfd316eac6c8d11b8154e064325c54908534c8a41"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/jomo-45.jpg",
+      "destination": "research/evidence/jomo-45.jpg",
+      "bytes": 122982,
+      "modifiedAt": "2026-10-13T12:59:50.618624-05:00",
+      "mtimeNs": "1791914390618624162",
+      "sha256": "c895b0800d3f57349555fce97f2457bc1f918fc5bc37d7c25c8612ced922a0f5"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/jomo-75.jpg",
+      "destination": "research/evidence/jomo-75.jpg",
+      "bytes": 76280,
+      "modifiedAt": "2026-10-13T12:59:50.640047-05:00",
+      "mtimeNs": "1791914390640047430",
+      "sha256": "30e5637d6c017c79373c99cecc82b60584a002a7d9afb16eb5eb7c39e5e7fd83"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/oura-177.jpg",
+      "destination": "research/evidence/oura-177.jpg",
+      "bytes": 95933,
+      "modifiedAt": "2026-10-13T12:59:50.947708-05:00",
+      "mtimeNs": "1791914390947708151",
+      "sha256": "e051d3e9b9db36b69ba0ae7616d72e18bee96c9560e62c8767ae3b5d6737f127"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/oura-206.jpg",
+      "destination": "research/evidence/oura-206.jpg",
+      "bytes": 117846,
+      "modifiedAt": "2026-10-13T12:59:50.972272-05:00",
+      "mtimeNs": "1791914390972271756",
+      "sha256": "cc64018ab686f814225afdd4639451218ee186f4fb7b8c48c70824139491d8b9"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/oura-236.jpg",
+      "destination": "research/evidence/oura-236.jpg",
+      "bytes": 154079,
+      "modifiedAt": "2026-10-13T12:59:50.997303-05:00",
+      "mtimeNs": "1791914390997303360",
+      "sha256": "50661084bef6b505e57ee1a616b74ad5086ab9c3cf17adf861e49724bd58c0c2"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/oura-29.jpg",
+      "destination": "research/evidence/oura-29.jpg",
+      "bytes": 69368,
+      "modifiedAt": "2026-10-13T12:59:50.901703-05:00",
+      "mtimeNs": "1791914390901702695",
+      "sha256": "9c334a79d6f80062dbe135cb2ef9f4dec0d36112aa41cd71c117303913d58cdf"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/oura-383.jpg",
+      "destination": "research/evidence/oura-383.jpg",
+      "bytes": 89943,
+      "modifiedAt": "2026-10-13T12:59:51.019240-05:00",
+      "mtimeNs": "1791914391019240170",
+      "sha256": "775e9f4b50d3104185a79371c82c4059400877efda6f0215b9d5fdc6e8357db4"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/oura-413.jpg",
+      "destination": "research/evidence/oura-413.jpg",
+      "bytes": 114638,
+      "modifiedAt": "2026-10-13T12:59:51.045498-05:00",
+      "mtimeNs": "1791914391045497693",
+      "sha256": "091969f5b4cb9c80eddaab64dc8295e248f2075ba63e08887883f46523e0b0d5"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/oura-59.jpg",
+      "destination": "research/evidence/oura-59.jpg",
+      "bytes": 98439,
+      "modifiedAt": "2026-10-13T12:59:50.923018-05:00",
+      "mtimeNs": "1791914390923018297",
+      "sha256": "a7a9cfeaa462c00dd3a48fcd3866491d20e5bca4c8c573b9719311f67ddb15b7"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/oura-590.jpg",
+      "destination": "research/evidence/oura-590.jpg",
+      "bytes": 71959,
+      "modifiedAt": "2026-10-13T12:59:51.066068-05:00",
+      "mtimeNs": "1791914391066068002",
+      "sha256": "5fcb86068edbf57faf66a9c474a1a660edec056acde66ddf12da70ad2b646403"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/ultrahuman-108.jpg",
+      "destination": "research/evidence/ultrahuman-108.jpg",
+      "bytes": 104532,
+      "modifiedAt": "2026-10-13T12:59:51.351222-05:00",
+      "mtimeNs": "1791914391351222121",
+      "sha256": "61f2a179a6526628de018dd1b08ccc9c9814981360dba0e9b5cd3ca7b93905ba"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/ultrahuman-117.jpg",
+      "destination": "research/evidence/ultrahuman-117.jpg",
+      "bytes": 103818,
+      "modifiedAt": "2026-10-13T12:59:51.371785-05:00",
+      "mtimeNs": "1791914391371785138",
+      "sha256": "91d3d5f4f1d65d7eb933e93daae2d812345421485d250f6ccb33caf25907cb55"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/ultrahuman-157.jpg",
+      "destination": "research/evidence/ultrahuman-157.jpg",
+      "bytes": 127598,
+      "modifiedAt": "2026-10-13T12:59:51.398962-05:00",
+      "mtimeNs": "1791914391398961578",
+      "sha256": "e50908304902d6c0373e6cce7dd95cec0195442ee216ad5f8cd0db914a294002"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/ultrahuman-176.jpg",
+      "destination": "research/evidence/ultrahuman-176.jpg",
+      "bytes": 129807,
+      "modifiedAt": "2026-10-13T12:59:51.427774-05:00",
+      "mtimeNs": "1791914391427774519",
+      "sha256": "63730a4d7d9520bd8322cfe8e5817846fe24ce4f675909b0dd36a64fe37a671f"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/ultrahuman-20.jpg",
+      "destination": "research/evidence/ultrahuman-20.jpg",
+      "bytes": 91494,
+      "modifiedAt": "2026-10-13T12:59:51.267587-05:00",
+      "mtimeNs": "1791914391267587216",
+      "sha256": "c19f9bd94c54f2b660e43b4a2d8012cd2ec60ad4bcffc00a34752012605c9f0b"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/ultrahuman-29.jpg",
+      "destination": "research/evidence/ultrahuman-29.jpg",
+      "bytes": 92728,
+      "modifiedAt": "2026-10-13T12:59:51.287215-05:00",
+      "mtimeNs": "1791914391287214899",
+      "sha256": "3d56544cf5642acebc418b1193eab34f4f2ff05916f74c01c2bbcbe8de2ffd8a"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/ultrahuman-88.jpg",
+      "destination": "research/evidence/ultrahuman-88.jpg",
+      "bytes": 103394,
+      "modifiedAt": "2026-10-13T12:59:51.308935-05:00",
+      "mtimeNs": "1791914391308934793",
+      "sha256": "b145001afc9bc90f69b4cedcfea7104be2b82cc78cdbf28f2068fc02620759dd"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/ultrahuman-98.jpg",
+      "destination": "research/evidence/ultrahuman-98.jpg",
+      "bytes": 121090,
+      "modifiedAt": "2026-10-13T12:59:51.329918-05:00",
+      "mtimeNs": "1791914391329918353",
+      "sha256": "3c545202b754c8b2bee0fc0be5049a0c459ec3dfb8c2bbc8559a128a2ffc74f1"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/withings-health-mate-1.jpg",
+      "destination": "research/evidence/withings-health-mate-1.jpg",
+      "bytes": 116475,
+      "modifiedAt": "2026-10-13T12:59:51.638512-05:00",
+      "mtimeNs": "1791914391638512033",
+      "sha256": "4ba8b99f533223d6229d2f1427607c1557f92bc3074d1cebc374116238b170b9"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/withings-health-mate-105.jpg",
+      "destination": "research/evidence/withings-health-mate-105.jpg",
+      "bytes": 91940,
+      "modifiedAt": "2026-10-13T12:59:51.689462-05:00",
+      "mtimeNs": "1791914391689462451",
+      "sha256": "faeb8e7c7538ecd5c557a23b1e020ec40ae13ae33a9790f466bddb8e1033535a"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/withings-health-mate-123.jpg",
+      "destination": "research/evidence/withings-health-mate-123.jpg",
+      "bytes": 60366,
+      "modifiedAt": "2026-10-13T12:59:51.707812-05:00",
+      "mtimeNs": "1791914391707812342",
+      "sha256": "168be5e0aae28de7ca518dc1731d6c0eee5b27ca0eaf99fa67822ced0d38f282"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/withings-health-mate-193.jpg",
+      "destination": "research/evidence/withings-health-mate-193.jpg",
+      "bytes": 71217,
+      "modifiedAt": "2026-10-13T12:59:51.726749-05:00",
+      "mtimeNs": "1791914391726748858",
+      "sha256": "c38a5475986e25191ffd75dc97a11354c4ba3acdd4cf1fa17d43264055dd6302"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/withings-health-mate-228.jpg",
+      "destination": "research/evidence/withings-health-mate-228.jpg",
+      "bytes": 94528,
+      "modifiedAt": "2026-10-13T12:59:51.747353-05:00",
+      "mtimeNs": "1791914391747352751",
+      "sha256": "e44603224ef2c602df1d00d84a0da0faec99b3f309d63dcc85580ac928f19545"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/withings-health-mate-263.jpg",
+      "destination": "research/evidence/withings-health-mate-263.jpg",
+      "bytes": 147645,
+      "modifiedAt": "2026-10-13T12:59:51.776416-05:00",
+      "mtimeNs": "1791914391776416359",
+      "sha256": "d84ddb448e815376a59789cc9396135c9eef2f7c294751d8f1364776dad68d67"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/withings-health-mate-350.jpg",
+      "destination": "research/evidence/withings-health-mate-350.jpg",
+      "bytes": 75919,
+      "modifiedAt": "2026-10-13T12:59:51.795200-05:00",
+      "mtimeNs": "1791914391795200292",
+      "sha256": "e645037a3eeea02fd9b86bf3f8ad73d7586dfbed037e6572d7759dd6c270e469"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/evidence/withings-health-mate-88.jpg",
+      "destination": "research/evidence/withings-health-mate-88.jpg",
+      "bytes": 168557,
+      "modifiedAt": "2026-10-13T12:59:51.669181-05:00",
+      "mtimeNs": "1791914391669180684",
+      "sha256": "3f0028ac7826e7b94ec2b39d3ee5e49f3dea34a7e56736aa37ed8ca139433803"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/Alan.jpg",
+      "destination": "research/survey/Alan.jpg",
+      "bytes": 473640,
+      "modifiedAt": "2026-10-13T12:50:32.248119-05:00",
+      "mtimeNs": "1791913832248118899",
+      "sha256": "250c7550307f11f82bdbcd0ef7bcfd37e6cdf9d6f32875908e1b9f881c2a89db"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/Bevel.jpg",
+      "destination": "research/survey/Bevel.jpg",
+      "bytes": 520493,
+      "modifiedAt": "2026-10-13T12:50:32.597965-05:00",
+      "mtimeNs": "1791913832597965300",
+      "sha256": "2e6cbf0f6a3f88988800cc56b9100e8a1efa0f4d95ee9ade185a6ebc2151c1f4"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/Future Pro.jpg",
+      "destination": "research/survey/Future Pro.jpg",
+      "bytes": 523524,
+      "modifiedAt": "2026-10-13T12:50:32.957276-05:00",
+      "mtimeNs": "1791913832957276086",
+      "sha256": "272c1048e34eebd6cc4c36ebf6edae7a1b651fe3d3b227e9f1ee5bda4fc3f89b"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/Google Health (Fitbit).jpg",
+      "destination": "research/survey/Google Health (Fitbit).jpg",
+      "bytes": 503235,
+      "modifiedAt": "2026-10-13T12:50:33.269852-05:00",
+      "mtimeNs": "1791913833269851985",
+      "sha256": "6d96684b01845242a30986ae0a25ca40b9bdf65ba0c26f3c160ea9fcd211ad29"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/Jomo.jpg",
+      "destination": "research/survey/Jomo.jpg",
+      "bytes": 517420,
+      "modifiedAt": "2026-10-13T12:50:33.617479-05:00",
+      "mtimeNs": "1791913833617479341",
+      "sha256": "336accfa0934c66eeb184de507b8a76b1df80de15a4942736d0876a079373daa"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/Oura.jpg",
+      "destination": "research/survey/Oura.jpg",
+      "bytes": 549047,
+      "modifiedAt": "2026-10-13T12:50:33.977076-05:00",
+      "mtimeNs": "1791913833977075919",
+      "sha256": "bd1b58f20887ee5f0aec2cc4174a924f1db43e774d24c295415de17915382ea0"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/Ultrahuman.jpg",
+      "destination": "research/survey/Ultrahuman.jpg",
+      "bytes": 498633,
+      "modifiedAt": "2026-10-13T12:50:34.310671-05:00",
+      "mtimeNs": "1791913834310670675",
+      "sha256": "06b5b51a61bfd7f3a4b0df91e33b7699bdec28cf542398a84ad6c2a04cec7c77"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/Withings Health Mate.jpg",
+      "destination": "research/survey/Withings Health Mate.jpg",
+      "bytes": 514961,
+      "modifiedAt": "2026-10-13T12:50:34.641317-05:00",
+      "mtimeNs": "1791913834641316720",
+      "sha256": "dc78a4c9ae229c01618977a932970d7e69fe6b3d15472ae8c97920c49578850c"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/alan-focus-1.jpg",
+      "destination": "research/survey/alan-focus-1.jpg",
+      "bytes": 334775,
+      "modifiedAt": "2026-10-13T12:59:49.362490-05:00",
+      "mtimeNs": "1791914389362490506",
+      "sha256": "4043dccda839b4bf138c755a26aa3ecfaa95224942dd2f976cae5b3f775ce2f8"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/alan-focus-2.jpg",
+      "destination": "research/survey/alan-focus-2.jpg",
+      "bytes": 325276,
+      "modifiedAt": "2026-10-13T12:59:49.447477-05:00",
+      "mtimeNs": "1791914389447476661",
+      "sha256": "6942ba7f789e7505c3c8af4cedbad1b0301509d9c6cc4ebc9335635ae63d55ab"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/bevel-focus-1.jpg",
+      "destination": "research/survey/bevel-focus-1.jpg",
+      "bytes": 337402,
+      "modifiedAt": "2026-10-13T12:59:49.713655-05:00",
+      "mtimeNs": "1791914389713654764",
+      "sha256": "de20facd1c8924f2bc88fb71c97da080aaadf1fe1d84fbead27523bc504d975a"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/bevel-focus-2.jpg",
+      "destination": "research/survey/bevel-focus-2.jpg",
+      "bytes": 437809,
+      "modifiedAt": "2026-10-13T12:59:49.803943-05:00",
+      "mtimeNs": "1791914389803942924",
+      "sha256": "f26fefebe67c3bb156000bc22c1a50f6ab42f73dc0289365fb21bd127224c2fe"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/future-pro-focus-1.jpg",
+      "destination": "research/survey/future-pro-focus-1.jpg",
+      "bytes": 331539,
+      "modifiedAt": "2026-10-13T12:59:50.070004-05:00",
+      "mtimeNs": "1791914390070003735",
+      "sha256": "49fee4f5c59115bd73ddf61291e312f148890348037a18098eb79354d99b3606"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/future-pro-focus-2.jpg",
+      "destination": "research/survey/future-pro-focus-2.jpg",
+      "bytes": 379112,
+      "modifiedAt": "2026-10-13T12:59:50.164580-05:00",
+      "mtimeNs": "1791914390164579732",
+      "sha256": "2d6267755108af9dcee975c0237506318781cf73800db297a07b851e1798d9a1"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/google-health-fitbit-focus-1.jpg",
+      "destination": "research/survey/google-health-fitbit-focus-1.jpg",
+      "bytes": 347652,
+      "modifiedAt": "2026-10-13T12:59:50.447435-05:00",
+      "mtimeNs": "1791914390447435432",
+      "sha256": "0ef2957f45599d2e1d98e22662ca888b41f492bf680c76ddc35fa70147fa786c"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/google-health-fitbit-focus-2.jpg",
+      "destination": "research/survey/google-health-fitbit-focus-2.jpg",
+      "bytes": 259923,
+      "modifiedAt": "2026-10-13T12:59:50.524821-05:00",
+      "mtimeNs": "1791914390524820540",
+      "sha256": "22348685298cb712b78c2108299d17fe82041f6da26d7dea154ad4619cefc22b"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/jomo-focus-1.jpg",
+      "destination": "research/survey/jomo-focus-1.jpg",
+      "bytes": 362850,
+      "modifiedAt": "2026-10-13T12:59:50.794599-05:00",
+      "mtimeNs": "1791914390794599229",
+      "sha256": "1e0fd8f68b502df72ba9faa240c643015d275c20ce688ce38f45e43a408a3959"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/jomo-focus-2.jpg",
+      "destination": "research/survey/jomo-focus-2.jpg",
+      "bytes": 327323,
+      "modifiedAt": "2026-10-13T12:59:50.877182-05:00",
+      "mtimeNs": "1791914390877181799",
+      "sha256": "bcec1e401e899def4bb05f36695f5f6ab1890fe31d2ec9116161e021b2869375"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/oura-focus-1.jpg",
+      "destination": "research/survey/oura-focus-1.jpg",
+      "bytes": 376032,
+      "modifiedAt": "2026-10-13T12:59:51.153102-05:00",
+      "mtimeNs": "1791914391153102077",
+      "sha256": "4f98e5f7e7623a5283f662ce429ebf577a12eb5a1cb5ae185f8064c4746db1ac"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/oura-focus-2.jpg",
+      "destination": "research/survey/oura-focus-2.jpg",
+      "bytes": 415177,
+      "modifiedAt": "2026-10-13T12:59:51.246464-05:00",
+      "mtimeNs": "1791914391246463740",
+      "sha256": "90f160a05901e7eeab5f14a21e2d501c094fecc97fae3544c6cea0e149ad694c"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/ultrahuman-focus-1.jpg",
+      "destination": "research/survey/ultrahuman-focus-1.jpg",
+      "bytes": 406777,
+      "modifiedAt": "2026-10-13T12:59:51.513075-05:00",
+      "mtimeNs": "1791914391513074926",
+      "sha256": "5202061427bab12d2da9a4b53b4516124fd17c979055f53ff0c796d82ca36733"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/ultrahuman-focus-2.jpg",
+      "destination": "research/survey/ultrahuman-focus-2.jpg",
+      "bytes": 451163,
+      "modifiedAt": "2026-10-13T12:59:51.610511-05:00",
+      "mtimeNs": "1791914391610511092",
+      "sha256": "099d1a575e8fd6f3c9b16189910e77b6a8a39d542256c86b83fe28a616c763b9"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/withings-health-mate-focus-1.jpg",
+      "destination": "research/survey/withings-health-mate-focus-1.jpg",
+      "bytes": 421430,
+      "modifiedAt": "2026-10-13T12:59:51.890604-05:00",
+      "mtimeNs": "1791914391890604081",
+      "sha256": "90711c1628c436d1459bb55782f8c674f8402a8d54f92068fc1946a486288298"
+    },
+    {
+      "commit": 5,
+      "source": "outputs/kineo-research/survey/withings-health-mate-focus-2.jpg",
+      "destination": "research/survey/withings-health-mate-focus-2.jpg",
+      "bytes": 379972,
+      "modifiedAt": "2026-10-13T12:59:51.980119-05:00",
+      "mtimeNs": "1791914391980118908",
+      "sha256": "c9f39b084345f0bdbb9f9b6aea6e2cac956d70a40d9e8cf279b0d7071d4bdd3f"
     }
   ]
 }
