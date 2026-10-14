@@ -31,6 +31,12 @@
       "message": "docs(research): publish UX synthesis and pattern inventory",
       "date": "2026-10-13T18:16:22-05:00",
       "anchor": "outputs/kineo-research/index.html"
+    },
+    {
+      "number": 6,
+      "message": "feat(canvas): introduce interactive v1 design preview",
+      "date": "2026-10-14T18:21:03-05:00",
+      "anchor": "outputs/lucide.js"
     }
   ],
   "artifacts": [
@@ -1032,6 +1038,24 @@
       "modifiedAt": "2026-10-13T12:59:51.980119-05:00",
       "mtimeNs": "1791914391980118908",
       "sha256": "c9f39b084345f0bdbb9f9b6aea6e2cac956d70a40d9e8cf279b0d7071d4bdd3f"
+    },
+    {
+      "commit": 6,
+      "source": "outputs/kineo-canvas-preview.html",
+      "destination": "canvas/kineo-canvas-preview.html",
+      "bytes": 150835,
+      "modifiedAt": "2026-10-14T14:57:45.938290-05:00",
+      "mtimeNs": "1792007865938289560",
+      "sha256": "856e24ca2371e7d2c453dd1cc3592fd0e6d3922eda6a0fa435910bca5c3a7b50"
+    },
+    {
+      "commit": 6,
+      "source": "outputs/lucide.js",
+      "destination": "canvas/lucide.js",
+      "bytes": 601680,
+      "modifiedAt": "2026-10-14T18:21:03.162694-05:00",
+      "mtimeNs": "1792020063162694095",
+      "sha256": "fde878a4f7aebe548b071eaaf343d898f66d275e93970abe95d8ca5fda290b51"
     }
   ]
 }

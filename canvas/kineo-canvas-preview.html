@@ -1,0 +1,2394 @@
+<!doctype html>
+<html lang="en" data-visualize-standalone>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Kineo Design Canvas</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+</head>
+<body>
+<iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="Kineo Design Canvas" data-srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;Kineo Design Canvas&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --card: color-mix(in oklab, var(--foreground) 5%, var(--background));
+  --card-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(26 28 31 / 49.4%), rgb(255 255 255 / 49.8%))
+  );
+  --accent: var(
+    --color-background-info,
+    light-dark(rgb(229 242 255), rgb(13 39 63))
+  );
+  --accent-foreground: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --destructive: var(
+    --color-text-warning,
+    light-dark(rgb(226 85 7), rgb(255 133 73))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 14px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --orange: light-dark(rgb(226 85 7), rgb(251 106 34));
+  --green: light-dark(rgb(0 162 64), rgb(64 201 119));
+  --red: light-dark(rgb(224 46 42), rgb(255 103 100));
+  --purple: light-dark(rgb(146 79 247), rgb(173 123 249));
+  --yellow: light-dark(rgb(255 195 0), rgb(255 210 64));
+  --viz-series-1: var(--primary);
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans: -apple-system, system-ui, &quot;Segoe UI&quot;, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 430;
+  --font-weight-medium: 500;
+  --icon-size: 16px;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius: var(--border-radius-lg, 10px);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 1.6);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html &gt; body {
+  /* Preserve MCP aliases for older inline renderers without creating :root cycles. */
+  --color-background-primary: var(
+    --background,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --color-text-primary: var(
+    --foreground,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --color-border-secondary: var(
+    --border,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+
+  margin: 0;
+  padding: var(--visualize-paint-gutter, 0px);
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  font-size: var(--font-size-normal);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-normal);
+}
+
+.cursor-interaction {
+  cursor: var(--cursor-interaction, pointer);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: var(--cursor-interaction, pointer);
+  font-weight: var(--font-weight-medium, 500);
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.3;
+}
+
+b,
+strong,
+th {
+  font-weight: var(--font-weight-medium);
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--foreground);
+  font: inherit;
+  text-align: start;
+}
+
+.table :is(th, td) {
+  padding-block: 10px;
+  padding-inline: 0 24px;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+}
+
+.table-responsive &gt; .table :is(th, td) {
+  overflow-wrap: break-word;
+}
+
+.table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+.table :is(caption, thead th) {
+  font-weight: 600;
+}
+
+.table thead th {
+  padding-block: 8px;
+  border-bottom-color: color-mix(in srgb, var(--foreground) 16%, transparent);
+}
+
+.table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+
+.table.table-sm :is(th, td) {
+  padding-block: 6px;
+}
+
+.table.table-sm :is(th, td):not(:last-child) {
+  padding-inline-end: 16px;
+}
+
+.table :is(.text-end, [align=&quot;right&quot;]) {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(.text-center, [align=&quot;center&quot;]) {
+  text-align: center;
+}
+
+.table .text-nowrap {
+  white-space: nowrap;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: var(--corner-shape);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+.widget {
+  min-width: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  box-shadow: 0 0 0 0.5px var(--border-strong, var(--border));
+  color: var(--foreground);
+  background: var(--background);
+}
+
+#widget &gt; :not(.card, .widget, .progress) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--popover-foreground);
+  background: var(--popover);
+  box-shadow: none;
+  font-size: var(--font-size-tooltip);
+  line-height: var(--line-height-tooltip);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+  height: 1px;
+  margin-block: 6px;
+  border: 0;
+  background: var(--border);
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  margin-block: calc((var(--line-height-normal, 1.5em) - 8px) / 2);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+}
+
+.progress-bar:only-child {
+  border-radius: var(--radius-full);
+}
+
+.progress-bar {
+  height: 100%;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--viz-series-1);
+}
+
+.viz-badge {
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  color: var(--accent-foreground);
+  background: var(--accent);
+  font-weight: var(--font-weight-medium);
+}
+
+small,
+.text-small,
+.viz-badge {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+.btn,
+.nav-link {
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  min-height: 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover,
+.nav-link:not(:disabled):not([aria-disabled=&quot;true&quot;]):hover {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.btn-primary {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: padding-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: padding-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.nav-pills .nav-link {
+  min-width: 0;
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.nav-justified .nav-link {
+  flex: 1 1 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+/* Shared preview chrome; product styles stay inside each variant. */
+.viz-dotted-background {
+  background-image: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--foreground) 14%, transparent) 0.8px,
+    transparent 0.8px
+  );
+  background-position: center;
+  background-size: 16px 16px;
+}
+
+.viz-carousel {
+  position: relative;
+  min-width: 0;
+}
+
+.viz-carousel:has(&gt; .viz-carousel-controls) {
+  min-height: calc(60px + var(--viz-carousel-picker-height, 0px));
+  padding-bottom: 60px;
+}
+
+.viz-carousel &gt; [data-variant][hidden] {
+  display: none !important;
+}
+
+.viz-carousel &gt; [data-variant] {
+  isolation: isolate;
+}
+
+.viz-carousel-controls {
+  --viz-carousel-hover: light-dark(
+    color-mix(in srgb, var(--foreground) 5.4%, transparent),
+    color-mix(in srgb, var(--foreground) 7.8%, transparent)
+  );
+  position: absolute;
+  z-index: 2;
+  bottom: 8px;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  /* Leave room for the host&#x27;s design-controls launcher at the trailing edge. */
+  max-width: calc(100% - 96px);
+  align-items: center;
+  gap: 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+  /* Match the settings dropdown chrome independently of the content font size. */
+  font-size: 13px;
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+  transform: translateX(-50%);
+  user-select: none;
+}
+
+.viz-carousel-controls button,
+.viz-carousel-picker &gt; summary {
+  display: flex;
+  min-height: 30px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0 6px;
+  -webkit-app-region: no-drag;
+  border: 0;
+  border-radius: 14px;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-picker &gt; summary {
+  position: relative;
+  isolation: isolate;
+}
+
+.viz-carousel-controls &gt; button {
+  --icon-size: 16px;
+  width: 30px;
+  padding: 0;
+}
+
+.viz-carousel-picker &gt; summary {
+  padding-inline: 12px;
+}
+
+.viz-carousel-controls .viz-carousel-caret {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  margin: 0;
+  color: inherit;
+  transform: rotate(180deg);
+}
+
+.viz-carousel-controls &gt; button &gt; svg,
+.viz-carousel-controls .viz-carousel-caret,
+.viz-carousel-count {
+  opacity: 0.5;
+}
+
+.viz-carousel-controls &gt; button::before,
+.viz-carousel-picker &gt; summary::before {
+  position: absolute;
+  z-index: -1;
+  inset: 3px;
+  border-radius: 12px;
+  content: &quot;&quot;;
+  pointer-events: none;
+}
+
+.viz-carousel-controls &gt; button:hover::before,
+.viz-carousel-picker &gt; summary:hover::before {
+  background: var(--viz-carousel-hover);
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-controls [data-lucide],
+.viz-carousel-controls .lucide {
+  flex-shrink: 0;
+}
+
+.viz-carousel-picker {
+  min-width: 0;
+}
+
+.viz-carousel-picker &gt; summary {
+  min-width: 0;
+  list-style: none;
+}
+
+.viz-carousel-picker &gt; summary::-webkit-details-marker {
+  display: none;
+}
+
+.viz-carousel-count {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.viz-carousel-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.viz-carousel-options {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 4px);
+  left: 0;
+  display: flex;
+  max-height: 240px;
+  flex-direction: column;
+  gap: 2px;
+  overflow: auto;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--background);
+  box-shadow: 0 4px 12px light-dark(rgb(0 0 0 / 6%), rgb(0 0 0 / 25%));
+}
+
+.viz-carousel-options &gt; button {
+  width: 100%;
+  min-height: 28px;
+  justify-content: flex-start;
+  padding: 4px 8px;
+  font-size: var(--font-size-small);
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.viz-carousel-options &gt; [aria-current=&quot;true&quot;],
+.viz-carousel-options &gt; button:hover {
+  background: var(--viz-carousel-hover);
+}
+
+.btn:disabled,
+.nav-link:disabled,
+.nav-link[aria-disabled=&quot;true&quot;] {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background: var(--secondary);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  padding: 0;
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  min-height: 26px;
+  margin-right: 8px;
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: 28px;
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: var(--corner-shape);
+}
+
+textarea.form-control {
+  height: auto;
+  min-height: 72px;
+  padding: 8px 10px;
+  resize: vertical;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  margin: 0;
+  padding: 0 32px 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted-foreground) 50%),
+    linear-gradient(135deg, var(--muted-foreground) 50%, transparent 50%);
+  background-position:
+    calc(100% - 14px) 50%,
+    calc(100% - 10px) 50%;
+  background-repeat: no-repeat;
+  background-size: 4px 4px;
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-select:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-check {
+  display: flex;
+  min-height: 20px;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  border-color: var(--input);
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background-color: var(--secondary);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:checked {
+  border-color: var(--primary);
+  background-color: var(--primary);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-full);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 2px solid var(--primary);
+  background:
+    radial-gradient(circle, var(--primary-foreground) 0 2.5px, transparent 3px),
+    var(--primary);
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--primary);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 28px;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: 0;
+  accent-color: var(--primary);
+  background: linear-gradient(
+      color-mix(in srgb, var(--foreground) 7%, transparent),
+      color-mix(in srgb, var(--foreground) 7%, transparent)
+    )
+    center / 100% 2px no-repeat;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-webkit-slider-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range::-moz-range-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed=&quot;true&quot;],
+  [aria-selected=&quot;true&quot;],
+  .is-selected
+) {
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+  background: var(--primary);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible,
+.viz-carousel-controls :is(button, summary):focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  .viz-carousel:has(&gt; .viz-carousel-controls) {
+    min-height: calc(76px + var(--viz-carousel-picker-height, 0px));
+    padding-bottom: 76px;
+  }
+
+  .btn,
+  .nav-link,
+  .viz-carousel-controls button,
+  .viz-carousel-picker &gt; summary,
+  .form-control,
+  .form-select {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, var(--font-size-normal));
+  }
+
+  .form-control[type=&quot;file&quot;]::file-selector-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .form-control-color[type=&quot;color&quot;] {
+    width: 44px;
+    height: 44px;
+  }
+
+  .form-control:is(
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;week&quot;]
+  ) {
+    min-width: 0;
+    max-width: 100%;
+    padding-block: 8px;
+  }
+
+  .form-check {
+    min-height: 44px;
+    padding-inline: 15px;
+  }
+
+  .form-check-input {
+    position: relative;
+  }
+
+  .form-check-input::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    content: &quot;&quot;;
+    transform: translate(-50%, -50%);
+  }
+
+  .form-check-label {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .form-range {
+    height: 44px;
+    touch-action: pan-y;
+  }
+
+  .form-range::-webkit-slider-runnable-track {
+    height: 44px;
+  }
+
+  .form-range::-moz-range-track {
+    height: 44px;
+  }
+
+  .form-range::-webkit-slider-thumb {
+    margin-top: 12px;
+  }
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+/* Model-authored chart rules can otherwise stretch icons after these styles load. */
+svg.lucide {
+  display: block;
+  width: var(--icon-size) !important;
+  height: var(--icon-size) !important;
+  flex: none;
+  margin: 0 !important;
+  stroke-width: 1.6;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;script type=&quot;application/json&quot; id=&quot;codex-visualization-widget-state&quot;&gt;__CODEX_VISUALIZATION_WIDGET_STATE__&lt;/script&gt;
+&lt;script&gt;(() =&gt; {
+  const root = document.documentElement;
+  const mediaQuery = globalThis.matchMedia(&quot;(prefers-color-scheme: dark)&quot;);
+  const apply = Reflect.apply;
+  const isArray = Array.isArray;
+  const hasOwn = Object.hasOwn;
+  const parentWindow = globalThis.parent;
+  const stringify = JSON.stringify;
+  const parse = JSON.parse;
+  const encode = TextEncoder.prototype.encode.bind(new TextEncoder());
+  const initialStateElement = document.getElementById(
+    &quot;codex-visualization-widget-state&quot;,
+  );
+  const initialGlobals = parse(initialStateElement?.textContent ?? &quot;{}&quot;);
+  initialStateElement?.remove();
+  /** @type {Record&lt;string, unknown&gt; | null} */
+  let state = initialGlobals.widgetState ?? null;
+  const statePersistence = initialGlobals.statePersistence ?? &quot;none&quot;;
+  let nextStateRequestId = 0;
+  /** @type {Map&lt;number, { resolve: () =&gt; void; reject: (error: Error) =&gt; void; timeout: ReturnType&lt;typeof globalThis.setTimeout&gt;; serializedState: string }&gt;} */
+  const pendingStateWrites = new Map();
+  const persistenceError = () =&gt;
+    Object.assign(
+      new Error(&quot;The host could not persist the widget state update&quot;),
+      {
+        code: -32000,
+        data: { code: &quot;widget_state_persistence_failed&quot;, retryable: false },
+      },
+    );
+  /**
+   * @param {object} prototype
+   * @param {string} property
+   */
+  const getPrototypeGetter = (prototype, property) =&gt; {
+    // oxlint-disable-next-line typescript/unbound-method -- invoked through captured Reflect.apply
+    const getter = Object.getOwnPropertyDescriptor(prototype, property)?.get;
+    if (getter == null) {
+      throw new Error(`Missing ${property} getter`);
+    }
+    return getter;
+  };
+  const getMessageData = getPrototypeGetter(MessageEvent.prototype, &quot;data&quot;);
+  const getMessagePorts = getPrototypeGetter(MessageEvent.prototype, &quot;ports&quot;);
+  const getMessageSource = getPrototypeGetter(MessageEvent.prototype, &quot;source&quot;);
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const addHostMessageListener = MessagePort.prototype.addEventListener;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const postHostMessage = MessagePort.prototype.postMessage;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const startHostPort = MessagePort.prototype.start;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const stopMessagePropagation = Event.prototype.stopImmediatePropagation;
+  /** @type {MessagePort | null} */
+  let hostPort = null;
+  const postToHost = (type, payload) =&gt; {
+    if (hostPort != null) {
+      apply(postHostMessage, hostPort, [{ type, ...payload }]);
+    }
+  };
+  const openExternal = ({ href }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;open-external&quot;, { href });
+    }
+  };
+  const sendFollowUpMessage = ({ context, prompt, title }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;follow-up&quot;, { context, prompt, title });
+    }
+    return Promise.resolve();
+  };
+  /**
+   * @param {Record&lt;string, unknown&gt; | ((previous: Record&lt;string, unknown&gt; | null) =&gt; Record&lt;string, unknown&gt;)} next
+   * @returns {Promise&lt;void&gt;}
+   */
+  const setWidgetState = async (next) =&gt; {
+    const nextState = typeof next === &quot;function&quot; ? next(state) : next;
+    if (
+      nextState == null ||
+      typeof nextState !== &quot;object&quot; ||
+      isArray(nextState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const inputState = stringify(
+      nextState,
+      (_key, /** @type {unknown} */ value) =&gt; {
+        if (
+          typeof value === &quot;undefined&quot; ||
+          typeof value === &quot;function&quot; ||
+          typeof value === &quot;symbol&quot; ||
+          (typeof value === &quot;number&quot; &amp;&amp; !Number.isFinite(value))
+        ) {
+          throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+        }
+        return value;
+      },
+    );
+    const parsedState = parse(inputState);
+    if (
+      parsedState == null ||
+      typeof parsedState !== &quot;object&quot; ||
+      isArray(parsedState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const storedState = {
+      modelContent: null,
+      privateContent: null,
+      ...parsedState,
+    };
+    const serializedState = stringify(storedState);
+    if (encode(serializedState).length &gt; 16 * 1024) {
+      throw new TypeError(
+        &quot;Widget state must be a JSON object of at most 16 KiB&quot;,
+      );
+    }
+    if (
+      hasOwn(storedState, &quot;imageIds&quot;) &amp;&amp;
+      (!isArray(storedState.imageIds) ||
+        storedState.imageIds.some(
+          (/** @type {unknown} */ id) =&gt; typeof id !== &quot;string&quot;,
+        ))
+    ) {
+      throw new TypeError(&quot;Widget state imageIds must be an array of strings&quot;);
+    }
+    if (storedState.imageIds?.length &gt; 0) {
+      throw Object.assign(
+        new TypeError(&quot;Visualization state does not support image attachments&quot;),
+        { code: -32602, data: { code: &quot;images_unsupported&quot; } },
+      );
+    }
+    state = storedState;
+    globalThis.openai.widgetState = state;
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: { widgetState: state } },
+      }),
+    );
+    if (statePersistence === &quot;none&quot;) {
+      throw persistenceError();
+    }
+    const id = ++nextStateRequestId;
+    return new Promise((resolve, reject) =&gt; {
+      const timeout = globalThis.setTimeout(() =&gt; {
+        pendingStateWrites.delete(id);
+        reject(persistenceError());
+      }, 30_000);
+      pendingStateWrites.set(id, { resolve, reject, timeout, serializedState });
+      postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+    });
+  };
+  const syncTheme = () =&gt; {
+    const theme = mediaQuery.matches ? &quot;dark&quot; : &quot;light&quot;;
+    root.dataset.theme = theme;
+    globalThis.openai = {
+      ...globalThis.openai,
+      openExternal,
+      sendFollowUpMessage,
+      setWidgetState,
+      theme,
+      visualizationStyleVariables: {},
+      visualizationTheme: theme,
+      widgetState: state,
+      statePersistence,
+      stateModelContext: &quot;none&quot;,
+    };
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: globalThis.openai },
+      }),
+    );
+  };
+  const sendHeight = () =&gt; {
+    postToHost(&quot;height&quot;, {
+      height: Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          document.body.getBoundingClientRect().height,
+        ),
+      ),
+    });
+  };
+
+  globalThis.addEventListener(
+    &quot;message&quot;,
+    (event) =&gt; {
+      const data = apply(getMessageData, event, []);
+      const ports = apply(getMessagePorts, event, []);
+      const source = apply(getMessageSource, event, []);
+      if (
+        hostPort != null ||
+        source !== parentWindow ||
+        typeof data !== &quot;object&quot; ||
+        data?.type !== &quot;codex-visualization-initialize&quot; ||
+        !isArray(ports) ||
+        ports.length !== 1
+      ) {
+        return;
+      }
+      apply(stopMessagePropagation, event, []);
+      const nextHostPort = ports[0];
+      try {
+        apply(addHostMessageListener, nextHostPort, [
+          &quot;message&quot;,
+          (event) =&gt; {
+            const data = apply(getMessageData, event, []);
+            if (typeof data === &quot;object&quot; &amp;&amp; data?.type === &quot;measure&quot;) {
+              sendHeight();
+            } else if (
+              typeof data === &quot;object&quot; &amp;&amp;
+              data?.type === &quot;widget-state-result&quot;
+            ) {
+              /** @type {unknown} */
+              const id = data.id;
+              if (typeof id !== &quot;number&quot;) {
+                return;
+              }
+              const pending = pendingStateWrites.get(id);
+              if (pending != null) {
+                pendingStateWrites.delete(id);
+                globalThis.clearTimeout(pending.timeout);
+                if (data.ok === true) {
+                  pending.resolve();
+                } else {
+                  pending.reject(persistenceError());
+                }
+              }
+            }
+          },
+        ]);
+        apply(startHostPort, nextHostPort, []);
+      } catch {
+        return;
+      }
+      hostPort = nextHostPort;
+      for (const [id, { serializedState }] of pendingStateWrites) {
+        postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+      }
+      sendHeight();
+    },
+    { capture: true },
+  );
+  document.currentScript?.remove();
+  mediaQuery.addEventListener(&quot;change&quot;, syncTheme);
+  globalThis.addEventListener(&quot;click&quot;, (event) =&gt; {
+    if (event.defaultPrevented) {
+      return;
+    }
+    let element = null;
+    if (event.target instanceof globalThis.Element) {
+      element = event.target;
+    } else if (event.target instanceof globalThis.Node) {
+      element = event.target.parentElement;
+    }
+    const link = element?.closest(&quot;a[href]&quot;);
+    const href = link?.getAttribute(&quot;href&quot;);
+    if (href == null) {
+      return;
+    }
+    if (href.startsWith(&quot;#&quot;)) {
+      let id;
+      try {
+        id = decodeURIComponent(href.slice(1));
+      } catch {
+        return;
+      }
+      const target = id.length === 0 ? root : document.getElementById(id);
+      if (
+        target == null ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      event.preventDefault();
+      postToHost(&quot;scroll-to&quot;, {
+        top: target.getBoundingClientRect().top + globalThis.scrollY,
+      });
+      return;
+    }
+    event.preventDefault();
+    openExternal({ href });
+  });
+  new ResizeObserver(sendHeight).observe(document.body);
+  syncTheme();
+})();
+&lt;/script&gt;
+&lt;div id=&quot;kineo-studio&quot; aria-label=&quot;Kineo redesign review canvas&quot;&gt;
+  &lt;div class=&quot;ks-bar&quot;&gt;&lt;div&gt;&lt;b&gt;Kineo&lt;/b&gt;&lt;span&gt;Design canvas / 01&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;ks-version&quot;&gt;Calm precision&lt;/span&gt;&lt;/div&gt;
+  &lt;div class=&quot;ks-tools&quot;&gt;&lt;label&gt;Collection&lt;select id=&quot;ks-group&quot;&gt;&lt;/select&gt;&lt;/label&gt;&lt;label&gt;Screen&lt;select id=&quot;ks-screen&quot;&gt;&lt;/select&gt;&lt;/label&gt;&lt;label&gt;Appearance&lt;select id=&quot;ks-theme&quot;&gt;&lt;option value=&quot;system&quot;&gt;System&lt;/option&gt;&lt;option value=&quot;light&quot;&gt;Light&lt;/option&gt;&lt;option value=&quot;dark&quot;&gt;Dark&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;&lt;button id=&quot;ks-board&quot; type=&quot;button&quot; aria-pressed=&quot;false&quot;&gt;View flow board&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;ks-meta&quot;&gt;&lt;span id=&quot;ks-position&quot;&gt;&lt;/span&gt;&lt;span&gt;Design sample · not medical guidance · no account actions&lt;/span&gt;&lt;/div&gt;
+  &lt;div id=&quot;ks-stage&quot; class=&quot;viz-dotted-background&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;ks-bottom&quot;&gt;&lt;button id=&quot;ks-prev&quot; type=&quot;button&quot;&gt;← Previous&lt;/button&gt;&lt;span id=&quot;ks-label&quot; aria-live=&quot;polite&quot;&gt;&lt;/span&gt;&lt;button id=&quot;ks-next&quot; type=&quot;button&quot;&gt;Next →&lt;/button&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+#kineo-studio{--ks-bg:light-dark(#f7f7f2,#101915);--ks-surface:light-dark(#fff,#1a2821);--ks-ink:light-dark(#172923,#f1f5ee);--ks-muted:light-dark(#56675f,#b8c5bb);--ks-line:light-dark(#dce2da,#3c4e43);--ks-soft:light-dark(#ecf0e7,#24362c);--ks-action:light-dark(#234e43,#c7ef75);--ks-on:light-dark(#fff,#172923);--ks-warn:light-dark(#fff1d9,#34291b);--ks-warnink:light-dark(#754410,#f4cc93);--ks-red:light-dark(#a2403b,#f2aaa4);--ks-radius:20px;color:var(--ks-ink);font:400 14px/1.5 -apple-system,BlinkMacSystemFont,&#x27;Segoe UI&#x27;,sans-serif;max-width:100%;color-scheme:light dark}
+#kineo-studio *{box-sizing:border-box}#kineo-studio button,#kineo-studio select,#kineo-studio input{font:inherit}#kineo-studio button{cursor:pointer}#kineo-studio button:disabled{cursor:default}#kineo-studio button:focus-visible,#kineo-studio select:focus-visible,#kineo-studio input:focus-visible{outline:3px solid var(--ks-action);outline-offset:3px}#kineo-studio .ks-bar{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--ks-line);gap:16px}#kineo-studio .ks-bar b{font-size:24px;letter-spacing:-1px}#kineo-studio .ks-bar span{margin-left:15px;color:var(--ks-muted);font-size:12px}#kineo-studio .ks-tools{display:flex;flex-wrap:wrap;gap:12px;padding:18px 0;align-items:end}#kineo-studio .ks-tools label{display:grid;gap:5px;font-size:11px;color:var(--ks-muted);flex:1;min-width:130px}#kineo-studio select,#kineo-studio .ks-tools button,#kineo-studio .ks-bottom button{padding:10px 12px;border:1px solid var(--ks-line);border-radius:9px;background:var(--ks-surface);color:var(--ks-ink);min-height:42px;max-width:100%}#kineo-studio .ks-tools button[aria-pressed=true]{background:var(--ks-action);color:var(--ks-on)}#kineo-studio .ks-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--ks-muted);margin:0 0 16px}#kineo-studio #ks-stage{padding:28px 16px;display:grid;grid-template-columns:minmax(0,390px);justify-content:center;gap:32px;min-width:0}#kineo-studio #ks-stage.board{grid-template-columns:repeat(2,minmax(0,390px))}#kineo-studio .ks-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0}#kineo-studio .ks-bottom span{font-size:12px;color:var(--ks-muted);text-align:center}#kineo-studio .artboard{min-width:0}#kineo-studio .art-label{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:12px;color:var(--ks-muted)}#kineo-studio .art-label b{color:var(--ks-ink);font-weight:500}#kineo-studio .phone{background:var(--ks-bg);border:1px solid var(--ks-line);border-radius:30px;overflow:hidden;min-height:810px;display:flex;flex-direction:column;box-shadow:0 14px 45px light-dark(#1729230b,#00000022);position:relative}#kineo-studio .status{padding:16px 25px 8px;display:flex;justify-content:space-between;font-size:12px;font-weight:600;letter-spacing:.1px}#kineo-studio .status&gt;span:last-child{display:flex;gap:5px;align-items:center}#kineo-studio .status svg{width:13px;height:13px}#kineo-studio .content{padding:18px 23px 24px;flex:1;min-width:0}#kineo-studio .topline{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;gap:8px}#kineo-studio .brand{font-weight:650;font-size:22px;letter-spacing:-.8px;display:flex;align-items:center;gap:8px}#kineo-studio .seed{width:9px;height:17px;border-radius:10px 2px;background:var(--ks-action);transform:rotate(28deg);display:inline-block}#kineo-studio .micro{font-size:11px;color:var(--ks-muted);letter-spacing:.05em;text-transform:uppercase;font-weight:600}#kineo-studio .eyebrow{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ks-muted);margin:4px 0 12px;font-weight:600}#kineo-studio h1{font-size:34px;line-height:1.12;letter-spacing:-1.3px;font-weight:600;margin:0 0 15px}#kineo-studio h2{font-size:23px;line-height:1.2;letter-spacing:-.7px;font-weight:600;margin:0 0 12px}#kineo-studio h3{font-size:17px;line-height:1.3;font-weight:600;margin:0 0 6px;letter-spacing:-.2px}#kineo-studio p{font-size:15px;line-height:1.5;margin:0 0 18px;color:var(--ks-muted)}#kineo-studio .small{font-size:12px;line-height:1.5;color:var(--ks-muted)}#kineo-studio .fine{font-size:11px;color:var(--ks-muted);margin-top:13px;line-height:1.5}#kineo-studio .btn{display:flex;justify-content:center;align-items:center;gap:9px;width:100%;min-height:50px;padding:13px 16px;border:0;border-radius:14px;background:var(--ks-action);color:var(--ks-on);font-size:15px;font-weight:600;margin-top:12px;text-decoration:none}#kineo-studio .btn.secondary{background:var(--ks-surface);border:1px solid var(--ks-line);color:var(--ks-ink)}#kineo-studio .btn.quiet{background:transparent;color:var(--ks-action);min-height:44px}#kineo-studio .btn.danger{background:var(--ks-red);color:light-dark(#fff,#172923)}#kineo-studio .btn:disabled{background:var(--ks-soft);color:var(--ks-muted)}#kineo-studio .btn svg{width:18px;height:18px}#kineo-studio .iconbutton{width:42px;height:42px;display:inline-flex;justify-content:center;align-items:center;border-radius:50%;border:1px solid var(--ks-line);background:var(--ks-surface);color:var(--ks-ink);flex-shrink:0}#kineo-studio svg{width:20px;height:20px;stroke-width:1.7}#kineo-studio .panel{padding:19px;border-radius:var(--ks-radius);background:var(--ks-surface);margin:18px 0;border:1px solid var(--ks-line)}#kineo-studio .soft{background:var(--ks-soft);border-color:transparent}#kineo-studio .panel p:last-child{margin-bottom:0}#kineo-studio .notice{padding:17px 18px;border-radius:14px;background:var(--ks-warn);color:var(--ks-warnink);margin:18px 0}#kineo-studio .notice p{color:inherit;font-size:13px;margin:7px 0 0}#kineo-studio .notice h3{font-size:15px;color:inherit}#kineo-studio .row{display:flex;align-items:center;gap:13px;padding:16px 0;border-bottom:1px solid var(--ks-line);width:100%;color:var(--ks-ink);text-align:left;background:transparent;border-top:0;border-left:0;border-right:0;font-size:14px;min-height:58px}#kineo-studio .row:last-child{border-bottom:0}#kineo-studio .row .grow{flex:1;min-width:0}#kineo-studio .row .grow&gt;b{display:block;font-weight:550;font-size:15px}#kineo-studio .row .grow&gt;small{display:block;font-size:12px;color:var(--ks-muted);margin-top:3px}#kineo-studio .row&gt;svg{width:18px;flex-shrink:0;color:var(--ks-muted)}#kineo-studio .row .end{font-size:12px;color:var(--ks-muted)}#kineo-studio .pill{display:inline-flex;gap:6px;align-items:center;font-size:11px;padding:5px 9px;border-radius:30px;background:var(--ks-soft);color:var(--ks-ink);font-weight:550}#kineo-studio .pill svg{width:13px;height:13px}#kineo-studio .spread{display:flex;align-items:center;justify-content:space-between;gap:10px}#kineo-studio .section{margin-top:26px}#kineo-studio .sectiontitle{display:flex;align-items:center;justify-content:space-between;margin:23px 0 5px}#kineo-studio .sectiontitle h3{margin:0}#kineo-studio .textlink{border:0;background:none;padding:6px 0;color:var(--ks-action);font-size:12px;font-weight:600}#kineo-studio .tabs{display:flex;justify-content:space-around;background:var(--ks-bg);border-top:1px solid var(--ks-line);padding:12px 12px 22px;gap:8px}#kineo-studio .tabs button{display:grid;justify-items:center;gap:5px;min-width:65px;border:0;background:transparent;color:var(--ks-muted);font-size:10px;padding:5px}#kineo-studio .tabs button.active{color:var(--ks-action);font-weight:700}#kineo-studio .tabs button.active:before{content:&#x27;&#x27;;position:absolute;width:30px;height:3px;border-radius:9px;background:var(--ks-action);margin-top:-13px}#kineo-studio .homebar{width:110px;height:4px;border-radius:8px;background:var(--ks-ink);opacity:.65;margin:4px auto 9px}#kineo-studio .choice{display:flex;gap:12px;align-items:center;padding:18px 16px;border:1px solid var(--ks-line);background:var(--ks-surface);border-radius:15px;width:100%;color:var(--ks-ink);text-align:left;margin:10px 0;min-height:72px}#kineo-studio .choice strong{font-size:16px;font-weight:550;display:block}#kineo-studio .choice small{display:block;color:var(--ks-muted);font-size:12px;margin-top:4px}#kineo-studio .choice&gt;span{flex:1}#kineo-studio .choice.selected{border:2px solid var(--ks-action);background:var(--ks-soft)}#kineo-studio .choice .circle{width:19px;height:19px;border-radius:50%;border:1px solid var(--ks-line);flex:0 0 auto}#kineo-studio .choice.selected .circle{background:var(--ks-action);border-color:var(--ks-action)}#kineo-studio .field{display:grid;gap:7px;font-size:12px;margin:17px 0;color:var(--ks-muted)}#kineo-studio .field input{border:1px solid var(--ks-line);border-radius:12px;padding:14px;background:var(--ks-surface);color:var(--ks-ink);min-width:0;width:100%;font-size:16px}#kineo-studio .steps{display:flex;gap:5px;margin:0 0 28px}#kineo-studio .steps i{height:3px;flex:1;background:var(--ks-soft);border-radius:3px}#kineo-studio .steps i.on{background:var(--ks-action)}#kineo-studio .hero{padding:22px;background:light-dark(#234e43,#c7ef75);color:light-dark(#f6f8ef,#172923);border-radius:24px;margin:21px 0;position:relative;overflow:hidden}#kineo-studio .hero p,#kineo-studio .hero .small{color:inherit;opacity:.8}#kineo-studio .hero h2{font-size:29px;max-width:230px;position:relative;letter-spacing:-.9px;margin:18px 0}#kineo-studio .hero .pill{background:light-dark(#ffffff19,#17292312);color:inherit}#kineo-studio .hero .btn{background:light-dark(#c7ef75,#234e43);color:light-dark(#172923,#fff)}#kineo-studio .hero .curve{position:absolute;width:190px;height:190px;right:-92px;top:0;border:1px solid currentColor;opacity:.15;border-radius:50%}#kineo-studio .hero .curve:after{content:&#x27;&#x27;;position:absolute;inset:20px;border:1px solid currentColor;border-radius:50%}#kineo-studio .hero .curve:before{content:&#x27;&#x27;;position:absolute;inset:40px;border:1px solid currentColor;border-radius:50%}#kineo-studio .week{display:flex;justify-content:space-between;gap:7px;margin:16px 0}#kineo-studio .day{display:grid;gap:8px;justify-items:center;font-size:10px;color:var(--ks-muted)}#kineo-studio .day b{width:30px;height:30px;border-radius:50%;background:var(--ks-soft);display:grid;place-items:center;font-size:12px;font-weight:500;color:var(--ks-ink)}#kineo-studio .day.done b{background:var(--ks-action);color:var(--ks-on)}#kineo-studio .day.now b{outline:1px solid var(--ks-action);outline-offset:3px}#kineo-studio .large{font-size:47px;letter-spacing:-2px;font-weight:500;line-height:1.1;font-variant-numeric:tabular-nums}#kineo-studio .large small{font-size:15px;letter-spacing:0;color:var(--ks-muted)}#kineo-studio .number{height:30px;width:30px;border-radius:9px;background:var(--ks-soft);font-size:12px;display:grid;place-items:center;flex-shrink:0}#kineo-studio .seg{display:flex;padding:4px;background:var(--ks-soft);border-radius:13px;gap:3px;margin:18px 0}#kineo-studio .seg button{flex:1;border:0;background:none;padding:11px 7px;border-radius:10px;color:var(--ks-muted);font-size:13px}#kineo-studio .seg .active{background:var(--ks-surface);color:var(--ks-ink);box-shadow:0 2px 5px #00000009;font-weight:600}#kineo-studio .media{height:238px;background:linear-gradient(150deg,light-dark(#dce6d5,#294234),light-dark(#eef0e8,#1d2a22));border-radius:22px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;margin:16px 0;color:var(--ks-action)}#kineo-studio .media .orb{width:150px;height:150px;border-radius:50%;background:light-dark(#c7ef7566,#c7ef7522);display:grid;place-items:center;border:1px solid light-dark(#234e4315,#c7ef7525)}#kineo-studio .media .orb svg{width:74px;height:74px;stroke-width:.9}#kineo-studio .media .caption{position:absolute;bottom:13px;left:15px;right:15px;display:flex;justify-content:space-between;font-size:10px;color:var(--ks-muted)}#kineo-studio .timer{text-align:center;padding:12px 0 6px}#kineo-studio .timer .large{font-size:52px}#kineo-studio .timer p{font-size:12px;margin:7px 0 0}#kineo-studio .duo{display:flex;gap:10px}#kineo-studio .duo&gt;*{flex:1;min-width:0}#kineo-studio .track{height:4px;background:var(--ks-soft);border-radius:9px;margin:18px 0;overflow:hidden}#kineo-studio .track&gt;i{display:block;background:var(--ks-action);height:100%;border-radius:9px}#kineo-studio .bigmark{width:66px;height:66px;background:var(--ks-soft);border-radius:50%;display:grid;place-items:center;margin:35px 0 25px;color:var(--ks-action)}#kineo-studio .bigmark svg{width:29px;height:29px}#kineo-studio .spacer{height:40px}#kineo-studio .divider{height:1px;background:var(--ks-line);margin:23px 0}#kineo-studio .checkline{display:flex;gap:10px;font-size:13px;color:var(--ks-muted);margin:16px 0;align-items:start}#kineo-studio .checkline svg{width:17px;flex-shrink:0;color:var(--ks-action)}#kineo-studio .skeleton{height:14px;background:var(--ks-soft);border-radius:4px;margin:13px 0}#kineo-studio .timeline{border-left:1px solid var(--ks-line);margin-left:7px;padding-left:21px}#kineo-studio .event{position:relative;margin:23px 0}#kineo-studio .event:before{content:&#x27;&#x27;;width:7px;height:7px;position:absolute;left:-25px;top:7px;background:var(--ks-action);border-radius:50%}#kineo-studio .event p{font-size:12px;margin:5px 0}#kineo-studio .reviewflag{font-size:11px;color:var(--ks-muted);padding:10px 12px;border:1px dashed var(--ks-line);border-radius:10px;margin-top:14px}#kineo-studio .bottomactions{margin-top:24px}#kineo-studio .metricpair{display:flex;gap:22px;margin:20px 0}#kineo-studio .metricpair b{display:block;font-size:28px;line-height:1.3;font-weight:550;letter-spacing:-1px}#kineo-studio .metricpair small{font-size:11px;color:var(--ks-muted)}#kineo-studio .keyline{display:flex;gap:8px;flex-wrap:wrap}#kineo-studio .error{font-size:12px;color:var(--ks-red);margin:9px 0}#kineo-studio .center{text-align:center}#kineo-studio .center .bigmark{margin-left:auto;margin-right:auto}#kineo-studio .center p{max-width:280px;margin-left:auto;margin-right:auto}
+@media(max-width:620px){#kineo-studio #ks-stage.board{grid-template-columns:minmax(0,390px)}#kineo-studio #ks-stage{padding:18px 0}#kineo-studio .ks-version{display:none}#kineo-studio .ks-tools{gap:8px}#kineo-studio .ks-tools label{min-width:120px}#kineo-studio .phone{border-radius:24px}#kineo-studio .content{padding-left:19px;padding-right:19px}#kineo-studio h1{font-size:31px}#kineo-studio .ks-meta{font-size:10px}}
+#kineo-studio{background:light-dark(#f7f7f2,#0c1410);padding:0 16px;border-radius:16px}
+#kineo-studio .tabs button{position:relative}
+@media(prefers-reduced-motion:no-preference){#kineo-studio button{transition:background .16s ease,color .16s ease}}
+&lt;/style&gt;
+&lt;script&gt;
+(()=&gt;{
+const root=document.getElementById(&#x27;kineo-studio&#x27;);
+const icon=n=&gt;`&lt;i data-lucide=&quot;${n}&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;`;
+const button=(text,to,kind=&#x27;&#x27;,ico=&#x27;&#x27;)=&gt;`&lt;button type=&quot;button&quot; class=&quot;btn ${kind}&quot; ${to?`data-go=&quot;${to}&quot;`:&#x27;&#x27;}&gt;${ico?icon(ico):&#x27;&#x27;}${text}&lt;/button&gt;`;
+const row=(title,sub=&#x27;&#x27;,to=&#x27;&#x27;,ico=&#x27;&#x27;,end=&#x27;&#x27;)=&gt;`&lt;button type=&quot;button&quot; class=&quot;row&quot; ${to?`data-go=&quot;${to}&quot;`:&#x27;&#x27;}&gt;${ico?icon(ico):&#x27;&#x27;}&lt;span class=&quot;grow&quot;&gt;&lt;b&gt;${title}&lt;/b&gt;${sub?`&lt;small&gt;${sub}&lt;/small&gt;`:&#x27;&#x27;}&lt;/span&gt;${end?`&lt;span class=&quot;end&quot;&gt;${end}&lt;/span&gt;`:&#x27;&#x27;}${to?icon(&#x27;chevron-right&#x27;):&#x27;&#x27;}&lt;/button&gt;`;
+const field=(label,placeholder=&#x27;&#x27;,type=&#x27;text&#x27;)=&gt;`&lt;label class=&quot;field&quot;&gt;${label}&lt;input type=&quot;${type}&quot; placeholder=&quot;${placeholder}&quot; autocomplete=&quot;off&quot; aria-label=&quot;${label}&quot;&gt;&lt;/label&gt;`;
+const choice=(title,sub,to,selected=false,ico=&#x27;&#x27;)=&gt;`&lt;button type=&quot;button&quot; class=&quot;choice ${selected?&#x27;selected&#x27;:&#x27;&#x27;}&quot; data-go=&quot;${to}&quot;&gt;${ico?icon(ico):&#x27;&#x27;}&lt;span&gt;&lt;strong&gt;${title}&lt;/strong&gt;${sub?`&lt;small&gt;${sub}&lt;/small&gt;`:&#x27;&#x27;}&lt;/span&gt;&lt;i class=&quot;circle&quot;&gt;&lt;/i&gt;&lt;/button&gt;`;
+const head=(eye,title,sub=&#x27;&#x27;)=&gt;`&lt;div class=&quot;eyebrow&quot;&gt;${eye}&lt;/div&gt;&lt;h1&gt;${title}&lt;/h1&gt;${sub?`&lt;p&gt;${sub}&lt;/p&gt;`:&#x27;&#x27;}`;
+const top=(to=&#x27;today&#x27;,label=&#x27;&#x27;)=&gt;`&lt;div class=&quot;topline&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;iconbutton&quot; data-go=&quot;${to}&quot; aria-label=&quot;Back&quot;&gt;${icon(&#x27;arrow-left&#x27;)}&lt;/button&gt;&lt;span class=&quot;micro&quot;&gt;${label}&lt;/span&gt;&lt;span style=&quot;width:42px&quot;&gt;&lt;/span&gt;&lt;/div&gt;`;
+const brand=()=&gt;`&lt;div class=&quot;topline&quot;&gt;&lt;div class=&quot;brand&quot;&gt;&lt;span class=&quot;seed&quot;&gt;&lt;/span&gt;Kineo&lt;/div&gt;&lt;span class=&quot;micro&quot;&gt;Your daily movement&lt;/span&gt;&lt;/div&gt;`;
+const panel=(html,soft=false)=&gt;`&lt;div class=&quot;panel ${soft?&#x27;soft&#x27;:&#x27;&#x27;}&quot;&gt;${html}&lt;/div&gt;`;
+const notice=(title,text)=&gt;`&lt;div class=&quot;notice&quot;&gt;&lt;h3&gt;${title}&lt;/h3&gt;&lt;p&gt;${text}&lt;/p&gt;&lt;/div&gt;`;
+const pill=(text,ico=&#x27;&#x27;)=&gt;`&lt;span class=&quot;pill&quot;&gt;${ico?icon(ico):&#x27;&#x27;}${text}&lt;/span&gt;`;
+const steps=(on,total)=&gt;`&lt;div class=&quot;steps&quot;&gt;${Array.from({length:total},(_,i)=&gt;`&lt;i class=&quot;${i&lt;on?&#x27;on&#x27;:&#x27;&#x27;}&quot;&gt;&lt;/i&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;`;
+const mark=n=&gt;`&lt;div class=&quot;bigmark&quot;&gt;${icon(n)}&lt;/div&gt;`;
+const check=t=&gt;`&lt;div class=&quot;checkline&quot;&gt;${icon(&#x27;check&#x27;)}&lt;span&gt;${t}&lt;/span&gt;&lt;/div&gt;`;
+const media=(label=&#x27;Movement demonstration&#x27;)=&gt;`&lt;div class=&quot;media&quot;&gt;&lt;div class=&quot;orb&quot;&gt;${icon(&#x27;accessibility&#x27;)}&lt;/div&gt;&lt;div class=&quot;caption&quot;&gt;&lt;span&gt;${label}&lt;/span&gt;&lt;span&gt;Media direction / sample&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;`;
+const week=()=&gt;`&lt;div class=&quot;week&quot;&gt;${[&#x27;M&#x27;,&#x27;T&#x27;,&#x27;W&#x27;,&#x27;T&#x27;,&#x27;F&#x27;,&#x27;S&#x27;,&#x27;S&#x27;].map((d,i)=&gt;`&lt;div class=&quot;day ${i===0?&#x27;done&#x27;:&#x27;&#x27;} ${i===1?&#x27;now&#x27;:&#x27;&#x27;}&quot;&gt;&lt;span&gt;${d}&lt;/span&gt;&lt;b&gt;${i===0?&#x27;✓&#x27;:12+i}&lt;/b&gt;&lt;/div&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;`;
+const section=(t,extra=&#x27;&#x27;)=&gt;`&lt;div class=&quot;sectiontitle&quot;&gt;&lt;h3&gt;${t}&lt;/h3&gt;${extra}&lt;/div&gt;`;
+const nav=active=&gt;`&lt;div class=&quot;tabs&quot;&gt;${[[&#x27;today&#x27;,&#x27;sun&#x27;,&#x27;Today&#x27;],[&#x27;history&#x27;,&#x27;chart-no-axes-column&#x27;,&#x27;History&#x27;],[&#x27;you&#x27;,&#x27;user-round&#x27;,&#x27;You&#x27;]].map(([id,ic,label])=&gt;`&lt;button type=&quot;button&quot; class=&quot;${id===active?&#x27;active&#x27;:&#x27;&#x27;}&quot; data-go=&quot;${id}&quot;&gt;${icon(ic)}${label}&lt;/button&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;`;
+const hero=(title,sub,cta,to)=&gt;`&lt;div class=&quot;hero&quot;&gt;&lt;div class=&quot;curve&quot;&gt;&lt;/div&gt;${pill(&#x27;Made for today&#x27;,&#x27;sparkles&#x27;)}&lt;h2&gt;${title}&lt;/h2&gt;&lt;p&gt;${sub}&lt;/p&gt;${button(cta,to)}&lt;/div&gt;`;
+const movements=()=&gt;row(&#x27;Neck mobility&#x27;,&#x27;1 min · guided movement&#x27;,&#x27;preview&#x27;,&#x27;move-up-right&#x27;,&#x27;01&#x27;)+row(&#x27;A moment to settle&#x27;,&#x27;15 sec · transition&#x27;,&#x27;&#x27;,&#x27;wind&#x27;,&#x27;02&#x27;)+row(&#x27;Upper-back mobility&#x27;,&#x27;2 min · guided movement&#x27;,&#x27;preview&#x27;,&#x27;move-up-right&#x27;,&#x27;03&#x27;)+row(&#x27;A moment to settle&#x27;,&#x27;15 sec · transition&#x27;,&#x27;&#x27;,&#x27;wind&#x27;,&#x27;04&#x27;)+row(&#x27;Neck mobility&#x27;,&#x27;90 sec · guided movement&#x27;,&#x27;preview&#x27;,&#x27;move-up-right&#x27;,&#x27;05&#x27;);
+const sampleNote=`&lt;div class=&quot;reviewflag&quot;&gt;Illustrative movement labels and timings. Final instruction and media require content review.&lt;/div&gt;`;
+const screens=[];const add=(id,group,name,html,tab=&#x27;&#x27;)=&gt;screens.push({id,group,name,html,tab});
+add(&#x27;welcome&#x27;,&#x27;01 · Welcome &amp; account&#x27;,&#x27;Welcome&#x27;,brand()+`&lt;div class=&quot;spacer&quot;&gt;&lt;/div&gt;&lt;div class=&quot;eyebrow&quot;&gt;A little movement. Your pace.&lt;/div&gt;&lt;h1&gt;Make room&lt;br&gt;for how you&lt;br&gt;feel today.&lt;/h1&gt;&lt;p&gt;A short check-in. A considered plan.&lt;br&gt;The freedom to take it gently.&lt;/p&gt;`+media(&#x27;Check in → choose → move&#x27;)+button(&#x27;Find your starting point&#x27;,&#x27;adult&#x27;,&#x27;&#x27;,&#x27;arrow-right&#x27;)+button(&#x27;I already have an account&#x27;,&#x27;signin&#x27;,&#x27;quiet&#x27;)+`&lt;div class=&quot;fine center&quot;&gt;For adults · General wellness, not medical care&lt;/div&gt;`);
+add(&#x27;adult&#x27;,&#x27;01 · Welcome &amp; account&#x27;,&#x27;Adult eligibility&#x27;,top(&#x27;welcome&#x27;,&#x27;Before we begin&#x27;)+head(&#x27;A quick check&#x27;,&#x27;Are you 18&lt;br&gt;or older?&#x27;,&#x27;Kineo is currently available to adults.&#x27;)+choice(&#x27;Yes, I’m 18 or older&#x27;,&#x27;&#x27;,&#x27;account&#x27;)+choice(&#x27;No, I’m under 18&#x27;,&#x27;&#x27;,&#x27;underage&#x27;)+`&lt;div class=&quot;fine&quot;&gt;We only need confirmation—not your date of birth.&lt;/div&gt;`);
+add(&#x27;underage&#x27;,&#x27;01 · Welcome &amp; account&#x27;,&#x27;Not available&#x27;,top(&#x27;adult&#x27;)+mark(&#x27;leaf&#x27;)+head(&#x27;Not available yet&#x27;,&#x27;Kineo is for&lt;br&gt;adults right now.&#x27;,&#x27;We can’t continue with setup.&#x27;)+button(&#x27;I answered by mistake&#x27;,&#x27;adult&#x27;,&#x27;secondary&#x27;)+`&lt;div class=&quot;fine&quot;&gt;You haven’t created an account.&lt;/div&gt;`);
+add(&#x27;account&#x27;,&#x27;01 · Welcome &amp; account&#x27;,&#x27;Create account&#x27;,top(&#x27;adult&#x27;)+head(&#x27;Your space&#x27;,&#x27;Keep your&lt;br&gt;history with you.&#x27;,&#x27;An account saves your check-ins, routines, and preferences across signed-in devices.&#x27;)+button(&#x27;Continue with Apple&#x27;,&#x27;areas&#x27;,&#x27;secondary&#x27;,&#x27;apple&#x27;)+button(&#x27;Continue with Google&#x27;,&#x27;areas&#x27;,&#x27;secondary&#x27;)+`&lt;div class=&quot;divider&quot;&gt;&lt;/div&gt;`+button(&#x27;Continue with email&#x27;,&#x27;email&#x27;,&#x27;&#x27;,&#x27;mail&#x27;)+`&lt;div class=&quot;fine&quot;&gt;By continuing, you agree to the Terms and acknowledge the Privacy Notice.&lt;/div&gt;`+row(&#x27;Terms &amp; Privacy&#x27;,&#x27;Read before you continue&#x27;,&#x27;privacy&#x27;,&#x27;shield-check&#x27;)+button(&#x27;Already a member? Sign in&#x27;,&#x27;signin&#x27;,&#x27;quiet&#x27;));
+add(&#x27;email&#x27;,&#x27;01 · Welcome &amp; account&#x27;,&#x27;Email sign-up&#x27;,top(&#x27;account&#x27;)+head(&#x27;Create account&#x27;,&#x27;A private place&lt;br&gt;to begin.&#x27;)+field(&#x27;Email&#x27;,&#x27;you@example.com&#x27;,&#x27;email&#x27;)+field(&#x27;Password&#x27;,&#x27;At least 15 characters&#x27;,&#x27;password&#x27;)+field(&#x27;Confirm password&#x27;,&#x27;Enter it again&#x27;,&#x27;password&#x27;)+button(&#x27;Create account&#x27;,&#x27;areas&#x27;)+`&lt;p class=&quot;fine&quot;&gt;Your password is never used to personalize your routine.&lt;/p&gt;`+button(&#x27;Back to sign-in options&#x27;,&#x27;account&#x27;,&#x27;quiet&#x27;));
+add(&#x27;signin&#x27;,&#x27;01 · Welcome &amp; account&#x27;,&#x27;Sign in&#x27;,top(&#x27;welcome&#x27;)+head(&#x27;Welcome back&#x27;,&#x27;Pick up&lt;br&gt;where you are.&#x27;)+field(&#x27;Email&#x27;,&#x27;you@example.com&#x27;,&#x27;email&#x27;)+field(&#x27;Password&#x27;,&#x27;Your password&#x27;,&#x27;password&#x27;)+button(&#x27;Sign in&#x27;,&#x27;today&#x27;)+button(&#x27;Forgot password?&#x27;,&#x27;forgot&#x27;,&#x27;quiet&#x27;)+`&lt;div class=&quot;divider&quot;&gt;&lt;/div&gt;`+button(&#x27;Continue with Apple&#x27;,&#x27;today&#x27;,&#x27;secondary&#x27;,&#x27;apple&#x27;)+button(&#x27;Continue with Google&#x27;,&#x27;today&#x27;,&#x27;secondary&#x27;));
+add(&#x27;signin-error&#x27;,&#x27;01 · Welcome &amp; account&#x27;,&#x27;Sign-in error&#x27;,top(&#x27;signin&#x27;)+head(&#x27;Welcome back&#x27;,&#x27;Let’s try that&lt;br&gt;again.&#x27;)+field(&#x27;Email&#x27;,&#x27;you@example.com&#x27;,&#x27;email&#x27;)+field(&#x27;Password&#x27;,&#x27;Your password&#x27;,&#x27;password&#x27;)+`&lt;div class=&quot;error&quot; role=&quot;alert&quot;&gt;We couldn’t sign you in. Check your email and password.&lt;/div&gt;`+button(&#x27;Try again&#x27;,&#x27;today&#x27;)+button(&#x27;Reset password&#x27;,&#x27;forgot&#x27;,&#x27;quiet&#x27;));
+add(&#x27;forgot&#x27;,&#x27;01 · Welcome &amp; account&#x27;,&#x27;Password recovery&#x27;,top(&#x27;signin&#x27;)+head(&#x27;Account access&#x27;,&#x27;Forgot your&lt;br&gt;password?&#x27;,&#x27;Enter your email to request a reset link.&#x27;)+field(&#x27;Email&#x27;,&#x27;you@example.com&#x27;,&#x27;email&#x27;)+button(&#x27;Send reset link&#x27;,&#x27;reset-sent&#x27;)+button(&#x27;Back to sign in&#x27;,&#x27;signin&#x27;,&#x27;quiet&#x27;));
+add(&#x27;reset-sent&#x27;,&#x27;01 · Welcome &amp; account&#x27;,&#x27;Reset link sent&#x27;,top(&#x27;signin&#x27;)+mark(&#x27;mail&#x27;)+head(&#x27;Check your inbox&#x27;,&#x27;Your next step&lt;br&gt;is in your email.&#x27;,&#x27;If an account exists for that address, we’ll send instructions to reset your password.&#x27;)+button(&#x27;Back to sign in&#x27;,&#x27;signin&#x27;)+button(&#x27;Use a different email&#x27;,&#x27;forgot&#x27;,&#x27;quiet&#x27;));
+add(&#x27;privacy&#x27;,&#x27;01 · Welcome &amp; account&#x27;,&#x27;Privacy overview&#x27;,top(&#x27;account&#x27;)+head(&#x27;Before you decide&#x27;,&#x27;Your information.&lt;br&gt;Your choices.&#x27;,&#x27;A plain-language overview. Full policies remain available.&#x27;)+row(&#x27;What you share&#x27;,&#x27;Check-ins, routine activity, and optional feedback&#x27;,&#x27;&#x27;,&#x27;notebook-pen&#x27;)+row(&#x27;Why it is saved&#x27;,&#x27;To maintain your history and preferences&#x27;,&#x27;&#x27;,&#x27;archive&#x27;)+row(&#x27;Your controls&#x27;,&#x27;Export, reset history, or delete your data&#x27;,&#x27;&#x27;,&#x27;sliders-horizontal&#x27;)+notice(&#x27;A safety exception&#x27;,&#x27;Resetting history does not clear a current safety restriction.&#x27;)+button(&#x27;Back to account options&#x27;,&#x27;account&#x27;)+`&lt;div class=&quot;fine&quot;&gt;Policy copy must be matched to the production data practices before release.&lt;/div&gt;`);
+add(&#x27;areas&#x27;,&#x27;02 · Getting started&#x27;,&#x27;Focus area&#x27;,top(&#x27;account&#x27;,&#x27;1 of 4&#x27;)+steps(1,4)+head(&#x27;Make it yours&#x27;,&#x27;Where would you&lt;br&gt;like to focus?&#x27;,&#x27;Choose one area that you want to check in with regularly.&#x27;)+choice(&#x27;Neck&#x27;,&#x27;&#x27;,&#x27;second&#x27;,false,&#x27;accessibility&#x27;)+choice(&#x27;Upper &amp; mid back&#x27;,&#x27;&#x27;,&#x27;second&#x27;,false,&#x27;accessibility&#x27;)+choice(&#x27;Lower back&#x27;,&#x27;&#x27;,&#x27;second&#x27;,false,&#x27;accessibility&#x27;));
+add(&#x27;second&#x27;,&#x27;02 · Getting started&#x27;,&#x27;Optional second area&#x27;,top(&#x27;areas&#x27;,&#x27;2 of 4&#x27;)+steps(2,4)+head(&#x27;Your areas&#x27;,&#x27;One more area?&lt;br&gt;Only if you want.&#x27;,&#x27;Neck is your main focus. You can add a second area or keep things simple.&#x27;)+choice(&#x27;Upper &amp; mid back&#x27;,&#x27;&#x27;,&#x27;goal&#x27;,true)+choice(&#x27;Lower back&#x27;,&#x27;&#x27;,&#x27;goal&#x27;)+button(&#x27;Continue with two areas&#x27;,&#x27;goal&#x27;)+button(&#x27;Just neck for now&#x27;,&#x27;goal&#x27;,&#x27;quiet&#x27;));
+add(&#x27;goal&#x27;,&#x27;02 · Getting started&#x27;,&#x27;Weekly intention&#x27;,top(&#x27;second&#x27;,&#x27;3 of 4&#x27;)+steps(3,4)+head(&#x27;A flexible rhythm&#x27;,&#x27;What feels&lt;br&gt;realistic this week?&#x27;,&#x27;A gentle intention—not a streak to protect.&#x27;)+choice(&#x27;2 days&#x27;,&#x27;A little space to begin&#x27;,&#x27;boundary&#x27;)+choice(&#x27;3 days&#x27;,&#x27;Room for movement and rest&#x27;,&#x27;boundary&#x27;,true)+choice(&#x27;4 days&#x27;,&#x27;A more regular check-in&#x27;,&#x27;boundary&#x27;)+panel(`&lt;h3&gt;Listening counts, too.&lt;/h3&gt;&lt;p&gt;Eligible rest choices and intentional stops count alongside completed routines.&lt;/p&gt;`,true)+button(&#x27;Set my intention&#x27;,&#x27;boundary&#x27;));
+add(&#x27;boundary&#x27;,&#x27;02 · Getting started&#x27;,&#x27;Safety boundary&#x27;,top(&#x27;goal&#x27;,&#x27;4 of 4&#x27;)+steps(4,4)+head(&#x27;You stay in control&#x27;,&#x27;Guidance.&lt;br&gt;Not medical care.&#x27;)+notice(&#x27;Know the boundary&#x27;,&#x27;Kineo is not intended for a new injury, sudden or unusual symptoms, postoperative rehabilitation, or emergencies.&#x27;)+check(&#x27;Stop if you feel worse or something feels wrong.&#x27;)+check(&#x27;Seek appropriate professional help when needed.&#x27;)+check(&#x27;Some answers mean Kineo will not offer a routine.&#x27;)+button(&#x27;I understand&#x27;,&#x27;product-preview&#x27;)+`&lt;div class=&quot;fine&quot;&gt;You can pause, stop, or choose a gentler option at any time.&lt;/div&gt;`);
+add(&#x27;product-preview&#x27;,&#x27;02 · Getting started&#x27;,&#x27;Truthful product preview&#x27;,top(&#x27;boundary&#x27;)+head(&#x27;Here’s how it works&#x27;,&#x27;A small loop.&lt;br&gt;Built around you.&#x27;)+panel(`&lt;div class=&quot;eyebrow&quot;&gt;Example—not your plan yet&lt;/div&gt;&lt;h2&gt;Check in.&lt;br&gt;See your options.&lt;br&gt;Move at your pace.&lt;/h2&gt;`+row(&#x27;1 · Tell us how you feel&#x27;,&#x27;A short check-in for each area&#x27;,&#x27;&#x27;,&#x27;message-circle&#x27;)+row(&#x27;2 · Review your plan&#x27;,&#x27;See movements, timing, and the reason&#x27;,&#x27;&#x27;,&#x27;list-ordered&#x27;)+row(&#x27;3 · Make your choice&#x27;,&#x27;Move, adapt, or stop&#x27;,&#x27;&#x27;,&#x27;play&#x27;))+button(&#x27;Go to Today&#x27;,&#x27;today&#x27;)+`&lt;div class=&quot;fine center&quot;&gt;No wearable or health score needed.&lt;/div&gt;`);
+add(&#x27;today&#x27;,&#x27;03 · Today &amp; plan&#x27;,&#x27;Today / needs check-in&#x27;,brand()+head(&#x27;Tuesday, 13 October&#x27;,&#x27;Start with&lt;br&gt;how you feel.&#x27;,&#x27;Your answers shape what comes next.&#x27;)+hero(&#x27;A few minutes&lt;br&gt;for yourself.&#x27;,&#x27;Check in with your neck and upper back before choosing a routine.&#x27;,&#x27;Check in&#x27;,&#x27;checkin&#x27;)+section(&#x27;Your rhythm&#x27;,`&lt;button class=&quot;textlink&quot; data-go=&quot;history&quot;&gt;View history&lt;/button&gt;`)+week()+`&lt;p class=&quot;small&quot;&gt;1 of 3 days this week · Every considered choice counts.&lt;/p&gt;`+row(&#x27;Your focus&#x27;,&#x27;Neck + upper &amp; mid back&#x27;,&#x27;change-areas&#x27;,&#x27;accessibility&#x27;),&#x27;today&#x27;);
+add(&#x27;ready&#x27;,&#x27;03 · Today &amp; plan&#x27;,&#x27;Today / plan ready&#x27;,brand()+head(&#x27;Tuesday, 13 October&#x27;,&#x27;A little space&lt;br&gt;to move.&#x27;,&#x27;Your check-in is saved.&#x27;)+hero(&#x27;Your gentle&lt;br&gt;5-minute plan.&#x27;,&#x27;Neck + upper &amp; mid back&lt;br&gt;3 movements · 2 short transitions&#x27;,&#x27;Review your plan&#x27;,&#x27;plan&#x27;)+panel(`&lt;div class=&quot;eyebrow&quot;&gt;Why gentle today&lt;/div&gt;&lt;p&gt;You described limited movement in your neck. This plan keeps the pace gentle.&lt;/p&gt;`+`&lt;button class=&quot;textlink&quot; data-go=&quot;why&quot;&gt;See how your answers shaped this&lt;/button&gt;`,true)+row(&#x27;Your week&#x27;,&#x27;1 of 3 days&#x27;,&#x27;history&#x27;,&#x27;calendar-days&#x27;),&#x27;today&#x27;);
+add(&#x27;plan&#x27;,&#x27;03 · Today &amp; plan&#x27;,&#x27;Gentle / Quick plan&#x27;,top(&#x27;ready&#x27;,&#x27;Your plan&#x27;)+head(&#x27;Neck + upper &amp; mid back&#x27;,&#x27;A gentle reset.&#x27;,&#x27;A short sequence with room to pause.&#x27;)+`&lt;div class=&quot;keyline&quot;&gt;${pill(&#x27;Gentle&#x27;,&#x27;leaf&#x27;)}${pill(&#x27;5 min&#x27;,&#x27;clock-3&#x27;)}${pill(&#x27;No equipment&#x27;)}&lt;/div&gt;`+`&lt;div class=&quot;seg&quot;&gt;&lt;button class=&quot;active&quot; data-go=&quot;plan&quot;&gt;Quick · 5 min&lt;/button&gt;&lt;button data-go=&quot;standard&quot;&gt;Standard · 10 min&lt;/button&gt;&lt;/div&gt;`+section(&#x27;Your sequence&#x27;)+movements()+row(&#x27;Why this plan?&#x27;,&#x27;Based on today’s check-in&#x27;,&#x27;why&#x27;,&#x27;sparkles&#x27;)+button(&#x27;Begin routine&#x27;,&#x27;player&#x27;,&#x27;&#x27;,&#x27;play&#x27;)+sampleNote);
+add(&#x27;standard&#x27;,&#x27;03 · Today &amp; plan&#x27;,&#x27;Balanced / Standard plan&#x27;,top(&#x27;ready&#x27;,&#x27;Your plan&#x27;)+head(&#x27;Neck + upper &amp; mid back&#x27;,&#x27;A steady&lt;br&gt;10 minutes.&#x27;,&#x27;More time—not a higher intensity.&#x27;)+`&lt;div class=&quot;keyline&quot;&gt;${pill(&#x27;Balanced&#x27;,&#x27;leaf&#x27;)}${pill(&#x27;10 min&#x27;,&#x27;clock-3&#x27;)}${pill(&#x27;7 guided steps&#x27;)}&lt;/div&gt;`+`&lt;div class=&quot;seg&quot;&gt;&lt;button data-go=&quot;balanced&quot;&gt;Quick · 5 min&lt;/button&gt;&lt;button class=&quot;active&quot; data-go=&quot;standard&quot;&gt;Standard · 10 min&lt;/button&gt;&lt;/div&gt;`+panel(`&lt;h3&gt;A longer version of your plan&lt;/h3&gt;&lt;p&gt;Movement, short transitions, and a final check-in with yourself.&lt;/p&gt;`,true)+row(&#x27;Neck mobility&#x27;,&#x27;First movement&#x27;,&#x27;preview&#x27;,&#x27;move-up-right&#x27;)+row(&#x27;Upper-back mobility&#x27;,&#x27;Guided sequence&#x27;,&#x27;preview&#x27;,&#x27;move-up-right&#x27;)+row(&#x27;View all 7 steps&#x27;,&#x27;Including transitions&#x27;,&#x27;plan&#x27;,&#x27;list-ordered&#x27;)+button(&#x27;Begin routine&#x27;,&#x27;player&#x27;,&#x27;&#x27;,&#x27;play&#x27;)+button(&#x27;Choose Gentle instead&#x27;,&#x27;plan&#x27;,&#x27;quiet&#x27;)+sampleNote);
+add(&#x27;balanced&#x27;,&#x27;03 · Today &amp; plan&#x27;,&#x27;Balanced / Quick plan&#x27;,top(&#x27;ready&#x27;,&#x27;Your plan&#x27;)+head(&#x27;Neck + upper &amp; mid back&#x27;,&#x27;Your steady&lt;br&gt;starting point.&#x27;,&#x27;Your check-in supports a Balanced option today.&#x27;)+`&lt;div class=&quot;keyline&quot;&gt;${pill(&#x27;Balanced&#x27;)}${pill(&#x27;5 min&#x27;,&#x27;clock-3&#x27;)}&lt;/div&gt;`+`&lt;div class=&quot;seg&quot;&gt;&lt;button class=&quot;active&quot; data-go=&quot;balanced&quot;&gt;Quick · 5 min&lt;/button&gt;&lt;button data-go=&quot;standard&quot;&gt;Standard · 10 min&lt;/button&gt;&lt;/div&gt;`+section(&#x27;Your sequence&#x27;)+movements()+button(&#x27;Begin routine&#x27;,&#x27;player&#x27;,&#x27;&#x27;,&#x27;play&#x27;)+button(&#x27;Choose Gentle instead&#x27;,&#x27;plan&#x27;,&#x27;quiet&#x27;)+sampleNote);
+add(&#x27;why&#x27;,&#x27;03 · Today &amp; plan&#x27;,&#x27;Plan explanation&#x27;,top(&#x27;plan&#x27;,&#x27;Why this plan&#x27;)+head(&#x27;Your answers → your options&#x27;,&#x27;Nothing&lt;br&gt;mysterious here.&#x27;)+panel(`&lt;div class=&quot;eyebrow&quot;&gt;Neck&lt;/div&gt;&lt;h3&gt;Better than usual · Limited&lt;/h3&gt;&lt;p&gt;Your movement answer supports a Gentle option today.&lt;/p&gt;`)+panel(`&lt;div class=&quot;eyebrow&quot;&gt;Upper &amp; mid back&lt;/div&gt;&lt;h3&gt;Similar to usual · Okay&lt;/h3&gt;&lt;p&gt;This area is included in your routine.&lt;/p&gt;`)+check(&#x27;Quick and Standard change duration—not level.&#x27;)+check(&#x27;You can always choose a gentler available option.&#x27;)+`&lt;p class=&quot;small&quot;&gt;These answers guide a wellness routine. They do not diagnose a condition or measure recovery.&lt;/p&gt;`+button(&#x27;Back to my plan&#x27;,&#x27;plan&#x27;));
+add(&#x27;preview&#x27;,&#x27;03 · Today &amp; plan&#x27;,&#x27;Movement preview&#x27;,top(&#x27;plan&#x27;,&#x27;Movement 1&#x27;)+head(&#x27;Neck · Gentle&#x27;,&#x27;Neck mobility.&#x27;)+media(&#x27;Demonstration preview&#x27;)+`&lt;div class=&quot;keyline&quot;&gt;${pill(&#x27;1 min&#x27;,&#x27;clock-3&#x27;)}${pill(&#x27;No equipment&#x27;)}&lt;/div&gt;`+section(&#x27;Before you begin&#x27;)+`&lt;p&gt;Final preparation, movement cues, and an accessible transcript will appear here after content review.&lt;/p&gt;`+row(&#x27;About this guidance&#x27;,&#x27;Content review pending&#x27;,&#x27;content-info&#x27;,&#x27;badge-info&#x27;)+button(&#x27;Back to sequence&#x27;,&#x27;plan&#x27;)+sampleNote);
+add(&#x27;today-paused&#x27;,&#x27;03 · Today &amp; plan&#x27;,&#x27;Today / paused&#x27;,brand()+head(&#x27;Your place is saved&#x27;,&#x27;Come back&lt;br&gt;at your pace.&#x27;)+hero(&#x27;Step 1 is&lt;br&gt;waiting for you.&#x27;,&#x27;Neck mobility · 00:42 remaining&lt;br&gt;Your timer is paused.&#x27;,&#x27;Resume routine&#x27;,&#x27;paused&#x27;)+button(&#x27;End routine&#x27;,&#x27;end&#x27;,&#x27;secondary&#x27;)+section(&#x27;This week&#x27;)+week()+`&lt;p class=&quot;small&quot;&gt;There’s no need to make up time.&lt;/p&gt;`,&#x27;today&#x27;);
+add(&#x27;today-done&#x27;,&#x27;03 · Today &amp; plan&#x27;,&#x27;Today / after participation&#x27;,brand()+head(&#x27;Tuesday, 13 October&#x27;,&#x27;You made space&lt;br&gt;for yourself.&#x27;)+panel(`${pill(&#x27;Saved&#x27;,&#x27;check&#x27;)}&lt;h2 style=&quot;margin-top:18px&quot;&gt;Today’s routine&lt;/h2&gt;&lt;p&gt;Gentle · Quick · Neck + upper back&lt;/p&gt;`+row(&#x27;See session&#x27;,&#x27;Completed today at 9:41&#x27;,&#x27;session&#x27;,&#x27;list-checks&#x27;))+section(&#x27;Your rhythm&#x27;)+week()+`&lt;p class=&quot;small&quot;&gt;1 of 3 days this week. Multiple sessions today still count as one day.&lt;/p&gt;`+button(&#x27;Start another check-in&#x27;,&#x27;checkin&#x27;,&#x27;secondary&#x27;),&#x27;today&#x27;);
+add(&#x27;checkin&#x27;,&#x27;04 · Check-in &amp; safety&#x27;,&#x27;Usual pattern question&#x27;,top(&#x27;today&#x27;,&#x27;Area 1 of 2&#x27;)+steps(1,2)+head(&#x27;Neck&#x27;,&#x27;Compared with&lt;br&gt;your usual pattern…&#x27;,&#x27;Choose the closest answer for right now.&#x27;)+choice(&#x27;Better&#x27;,&#x27;Feels easier than usual&#x27;,&#x27;movement&#x27;,false,&#x27;arrow-up-right&#x27;)+choice(&#x27;Similar&#x27;,&#x27;About your usual pattern&#x27;,&#x27;movement&#x27;,false,&#x27;minus&#x27;)+choice(&#x27;Worse&#x27;,&#x27;Feels worse than usual&#x27;,&#x27;safety-check&#x27;,false,&#x27;arrow-down-right&#x27;)+row(&#x27;Why we ask&#x27;,&#x27;Your answers help choose an available option&#x27;,&#x27;checkin-help&#x27;,&#x27;circle-help&#x27;));
+add(&#x27;movement&#x27;,&#x27;04 · Check-in &amp; safety&#x27;,&#x27;Movement question&#x27;,top(&#x27;checkin&#x27;,&#x27;Neck&#x27;)+head(&#x27;Right now&#x27;,&#x27;How does&lt;br&gt;movement feel?&#x27;,&#x27;Answer for this area, not your whole body.&#x27;)+choice(&#x27;Limited&#x27;,&#x27;Less comfortable or more restricted&#x27;,&#x27;safety-check&#x27;)+choice(&#x27;Okay&#x27;,&#x27;Manageable today&#x27;,&#x27;checkin-second&#x27;)+choice(&#x27;Good&#x27;,&#x27;Comfortable today&#x27;,&#x27;checkin-second&#x27;)+`&lt;div class=&quot;fine&quot;&gt;There is no right answer. You can change an answer before starting.&lt;/div&gt;`);
+add(&#x27;checkin-second&#x27;,&#x27;04 · Check-in &amp; safety&#x27;,&#x27;Second-area question&#x27;,top(&#x27;movement&#x27;,&#x27;Area 2 of 2&#x27;)+steps(2,2)+head(&#x27;Upper &amp; mid back&#x27;,&#x27;And how is&lt;br&gt;this area today?&#x27;,&#x27;Compared with your usual pattern…&#x27;)+choice(&#x27;Better&#x27;,&#x27;&#x27;,&#x27;second-movement&#x27;,false,&#x27;arrow-up-right&#x27;)+choice(&#x27;Similar&#x27;,&#x27;&#x27;,&#x27;second-movement&#x27;,false,&#x27;minus&#x27;)+choice(&#x27;Worse&#x27;,&#x27;&#x27;,&#x27;safety-check&#x27;,false,&#x27;arrow-down-right&#x27;));
+add(&#x27;second-movement&#x27;,&#x27;04 · Check-in &amp; safety&#x27;,&#x27;Second-area movement&#x27;,top(&#x27;checkin-second&#x27;,&#x27;Upper &amp; mid back&#x27;)+head(&#x27;Right now&#x27;,&#x27;How does&lt;br&gt;movement feel?&#x27;)+choice(&#x27;Limited&#x27;,&#x27;&#x27;,&#x27;safety-check&#x27;)+choice(&#x27;Okay&#x27;,&#x27;&#x27;,&#x27;ready&#x27;)+choice(&#x27;Good&#x27;,&#x27;&#x27;,&#x27;ready&#x27;));
+add(&#x27;checkin-help&#x27;,&#x27;04 · Check-in &amp; safety&#x27;,&#x27;Why we ask&#x27;,top(&#x27;checkin&#x27;)+head(&#x27;A little context&#x27;,&#x27;Your usual&lt;br&gt;pattern is personal.&#x27;)+panel(`&lt;h3&gt;Compare with what is familiar to you.&lt;/h3&gt;&lt;p&gt;We use your answer alongside how movement feels today to choose an available routine level.&lt;/p&gt;`)+`&lt;p&gt;This is not a medical assessment. A new, sudden, unusual, or uncertain change needs a different next step.&lt;/p&gt;`+button(&#x27;Back to my check-in&#x27;,&#x27;checkin&#x27;));
+add(&#x27;safety-check&#x27;,&#x27;04 · Check-in &amp; safety&#x27;,&#x27;Safety clarification&#x27;,top(&#x27;movement&#x27;,&#x27;Pause and check&#x27;)+head(&#x27;Neck&#x27;,&#x27;Is this a new&lt;br&gt;or unusual change?&#x27;,&#x27;Including a sudden change—or something you’re unsure about.&#x27;)+choice(&#x27;Yes, or I’m not sure&#x27;,&#x27;Kineo won’t offer a routine right now&#x27;,&#x27;withheld&#x27;)+choice(&#x27;No, it’s my usual recurring pattern&#x27;,&#x27;Continue the check-in&#x27;,&#x27;checkin-second&#x27;)+notice(&#x27;You don’t need to push through&#x27;,&#x27;If something feels wrong, stop and seek appropriate professional help when needed.&#x27;));
+add(&#x27;withheld&#x27;,&#x27;04 · Check-in &amp; safety&#x27;,&#x27;Routine withheld&#x27;,brand()+mark(&#x27;shield-alert&#x27;)+head(&#x27;No routine right now&#x27;,&#x27;This needs&lt;br&gt;a different next step.&#x27;,&#x27;Your neck answer described a new, sudden, unusual, or uncertain change.&#x27;)+notice(&#x27;Kineo cannot assess this change&#x27;,&#x27;Seek appropriate professional help if needed. Use urgent or emergency services when the situation may be an emergency.&#x27;)+`&lt;p class=&quot;small&quot;&gt;On your next visit, we’ll ask whether this area has returned to its usual recurring pattern.&lt;/p&gt;`+button(&#x27;View my history&#x27;,&#x27;history&#x27;,&#x27;secondary&#x27;)+row(&#x27;Safety &amp; support&#x27;,&#x27;What Kineo can and cannot do&#x27;,&#x27;support&#x27;,&#x27;circle-help&#x27;),&#x27;today&#x27;);
+add(&#x27;recheck&#x27;,&#x27;04 · Check-in &amp; safety&#x27;,&#x27;Return after restriction&#x27;,brand()+head(&#x27;Before another routine&#x27;,&#x27;Has your neck&lt;br&gt;returned to its&lt;br&gt;usual pattern?&#x27;,&#x27;Last time, you reported a new or uncertain change.&#x27;)+choice(&#x27;Yes, my usual recurring pattern&#x27;,&#x27;&#x27;,&#x27;checkin&#x27;)+choice(&#x27;No, or I’m not sure&#x27;,&#x27;&#x27;,&#x27;withheld&#x27;)+`&lt;p class=&quot;fine&quot;&gt;This question does not confirm that movement is medically safe.&lt;/p&gt;`,&#x27;today&#x27;);
+add(&#x27;rest&#x27;,&#x27;04 · Check-in &amp; safety&#x27;,&#x27;Pause today&#x27;,top(&#x27;today&#x27;)+mark(&#x27;leaf&#x27;)+head(&#x27;A valid choice&#x27;,&#x27;Make room&lt;br&gt;for rest today.&#x27;,&#x27;You can return when you’re ready. There’s no routine to complete right now.&#x27;)+button(&#x27;Save today’s choice&#x27;,&#x27;rest-saved&#x27;)+button(&#x27;Back&#x27;,&#x27;today&#x27;,&#x27;quiet&#x27;)+`&lt;div class=&quot;fine&quot;&gt;Participation credit follows the existing eligibility rules.&lt;/div&gt;`);
+add(&#x27;rest-saved&#x27;,&#x27;04 · Check-in &amp; safety&#x27;,&#x27;Rest saved&#x27;,brand()+mark(&#x27;check&#x27;)+head(&#x27;Choice saved&#x27;,&#x27;Today can&lt;br&gt;be a quieter day.&#x27;,&#x27;Your eligible pause choice is recorded in your history.&#x27;)+button(&#x27;Back to Today&#x27;,&#x27;today-done&#x27;)+button(&#x27;View history&#x27;,&#x27;history&#x27;,&#x27;quiet&#x27;));
+add(&#x27;player&#x27;,&#x27;05 · Routine player&#x27;,&#x27;Movement / running&#x27;,top(&#x27;paused&#x27;,&#x27;1 of 5 · Gentle&#x27;)+`&lt;div class=&quot;spread&quot;&gt;&lt;span class=&quot;micro&quot;&gt;Neck&lt;/span&gt;&lt;button class=&quot;textlink&quot; data-go=&quot;plan&quot;&gt;See sequence&lt;/button&gt;&lt;/div&gt;&lt;h2&gt;Neck mobility&lt;/h2&gt;`+media()+`&lt;div class=&quot;timer&quot;&gt;&lt;div class=&quot;large&quot;&gt;00:42&lt;/div&gt;&lt;p&gt;remaining · 1 minute planned&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;track&quot;&gt;&lt;i style=&quot;width:30%&quot;&gt;&lt;/i&gt;&lt;/div&gt;&lt;div class=&quot;small center&quot;&gt;Your reviewed movement cue appears here.&lt;/div&gt;`+button(&#x27;Pause&#x27;,&#x27;paused&#x27;,&#x27;&#x27;,&#x27;pause&#x27;)+`&lt;div class=&quot;duo&quot;&gt;${button(&#x27;Alternative&#x27;,&#x27;alternative&#x27;,&#x27;secondary&#x27;)}${button(&#x27;Skip step&#x27;,&#x27;skip&#x27;,&#x27;secondary&#x27;)}&lt;/div&gt;`+button(&#x27;Something feels wrong&#x27;,&#x27;stop&#x27;,&#x27;quiet&#x27;)+`&lt;div class=&quot;fine center&quot;&gt;Next unlocks when the timer finishes.&lt;/div&gt;`);
+add(&#x27;player-done&#x27;,&#x27;05 · Routine player&#x27;,&#x27;Movement / timer complete&#x27;,top(&#x27;paused&#x27;,&#x27;1 of 5 · Gentle&#x27;)+head(&#x27;Neck&#x27;,&#x27;Ready when&lt;br&gt;you are.&#x27;)+media()+`&lt;div class=&quot;timer&quot;&gt;&lt;div class=&quot;large&quot;&gt;00:00&lt;/div&gt;&lt;p&gt;Step time complete&lt;/p&gt;&lt;/div&gt;`+button(&#x27;Continue&#x27;,&#x27;transition&#x27;,&#x27;&#x27;,&#x27;arrow-right&#x27;)+`&lt;div class=&quot;duo&quot;&gt;${button(&#x27;Alternative&#x27;,&#x27;alternative&#x27;,&#x27;secondary&#x27;)}${button(&#x27;Pause&#x27;,&#x27;paused&#x27;,&#x27;secondary&#x27;)}&lt;/div&gt;`+button(&#x27;Something feels wrong&#x27;,&#x27;stop&#x27;,&#x27;quiet&#x27;));
+add(&#x27;transition&#x27;,&#x27;05 · Routine player&#x27;,&#x27;Between movements&#x27;,top(&#x27;paused&#x27;,&#x27;2 of 5 · Transition&#x27;)+mark(&#x27;wind&#x27;)+head(&#x27;A moment between&#x27;,&#x27;Take your time.&#x27;,&#x27;Your next movement is ready when you are.&#x27;)+panel(`&lt;div class=&quot;eyebrow&quot;&gt;Up next · Upper &amp; mid back&lt;/div&gt;&lt;h2&gt;Upper-back&lt;br&gt;mobility&lt;/h2&gt;&lt;div class=&quot;keyline&quot;&gt;${pill(&#x27;2 min&#x27;,&#x27;clock-3&#x27;)}${pill(&#x27;Gentle&#x27;)}&lt;/div&gt;`)+button(&#x27;Continue to movement&#x27;,&#x27;player-back&#x27;,&#x27;&#x27;,&#x27;arrow-right&#x27;)+button(&#x27;Skip this step&#x27;,&#x27;player-back&#x27;,&#x27;secondary&#x27;)+button(&#x27;Pause routine&#x27;,&#x27;paused&#x27;,&#x27;quiet&#x27;)+button(&#x27;Something feels wrong&#x27;,&#x27;stop&#x27;,&#x27;quiet&#x27;));
+add(&#x27;player-back&#x27;,&#x27;05 · Routine player&#x27;,&#x27;Upper-back movement&#x27;,top(&#x27;paused&#x27;,&#x27;3 of 5 · Gentle&#x27;)+`&lt;div class=&quot;eyebrow&quot;&gt;Upper &amp; mid back&lt;/div&gt;&lt;h2&gt;Upper-back mobility&lt;/h2&gt;`+media()+`&lt;div class=&quot;timer&quot;&gt;&lt;div class=&quot;large&quot;&gt;01:37&lt;/div&gt;&lt;p&gt;remaining · 2 minutes planned&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;track&quot;&gt;&lt;i style=&quot;width:20%&quot;&gt;&lt;/i&gt;&lt;/div&gt;&lt;div class=&quot;small center&quot;&gt;Movement-specific cue · pending review&lt;/div&gt;`+button(&#x27;Pause&#x27;,&#x27;paused&#x27;,&#x27;&#x27;,&#x27;pause&#x27;)+`&lt;div class=&quot;duo&quot;&gt;${button(&#x27;Alternative&#x27;,&#x27;alternative&#x27;,&#x27;secondary&#x27;)}${button(&#x27;Skip step&#x27;,&#x27;skip&#x27;,&#x27;secondary&#x27;)}&lt;/div&gt;`+button(&#x27;Something feels wrong&#x27;,&#x27;stop&#x27;,&#x27;quiet&#x27;));
+add(&#x27;last-step&#x27;,&#x27;05 · Routine player&#x27;,&#x27;Final movement complete&#x27;,top(&#x27;paused&#x27;,&#x27;5 of 5 · Gentle&#x27;)+mark(&#x27;check&#x27;)+head(&#x27;Last step&#x27;,&#x27;Your sequence&lt;br&gt;is complete.&#x27;,&#x27;Take a moment before you move on.&#x27;)+panel(`&lt;div class=&quot;spread&quot;&gt;&lt;h3&gt;Neck mobility&lt;/h3&gt;${pill(&#x27;Complete&#x27;)}&lt;/div&gt;&lt;p&gt;1 minute 30 seconds planned&lt;/p&gt;`,true)+button(&#x27;Finish routine&#x27;,&#x27;feedback&#x27;,&#x27;&#x27;,&#x27;check&#x27;)+button(&#x27;Something feels wrong&#x27;,&#x27;stop&#x27;,&#x27;quiet&#x27;));
+add(&#x27;paused&#x27;,&#x27;05 · Routine player&#x27;,&#x27;Paused&#x27;,top(&#x27;player&#x27;,&#x27;Routine paused&#x27;)+mark(&#x27;pause&#x27;)+head(&#x27;No rush&#x27;,&#x27;Your place&lt;br&gt;is saved.&#x27;,&#x27;Your timer stays still while you’re paused.&#x27;)+panel(`&lt;div class=&quot;eyebrow&quot;&gt;Step 1 of 5&lt;/div&gt;&lt;h3&gt;Neck mobility&lt;/h3&gt;&lt;div class=&quot;spread&quot;&gt;&lt;span class=&quot;small&quot;&gt;Time remaining&lt;/span&gt;&lt;span style=&quot;font-size:24px;font-variant-numeric:tabular-nums&quot;&gt;00:42&lt;/span&gt;&lt;/div&gt;`,true)+button(&#x27;Resume routine&#x27;,&#x27;player&#x27;,&#x27;&#x27;,&#x27;play&#x27;)+button(&#x27;End routine&#x27;,&#x27;end&#x27;,&#x27;secondary&#x27;)+button(&#x27;Something feels wrong&#x27;,&#x27;stop&#x27;,&#x27;quiet&#x27;));
+add(&#x27;alternative&#x27;,&#x27;05 · Routine player&#x27;,&#x27;Alternative preview&#x27;,top(&#x27;player&#x27;,&#x27;Alternative&#x27;)+head(&#x27;A different option&#x27;,&#x27;Keep the choice&lt;br&gt;in your hands.&#x27;)+media(&#x27;Alternative demonstration&#x27;)+panel(`&lt;h3&gt;Alternative neck movement&lt;/h3&gt;&lt;p&gt;Final movement name, setup, and safety cue are pending content review.&lt;/p&gt;`,true)+button(&#x27;Use this alternative&#x27;,&#x27;alternative-active&#x27;)+button(&#x27;Keep original movement&#x27;,&#x27;player&#x27;,&#x27;secondary&#x27;)+sampleNote);
+add(&#x27;alternative-active&#x27;,&#x27;05 · Routine player&#x27;,&#x27;Alternative active&#x27;,top(&#x27;paused&#x27;,&#x27;1 of 5 · Gentle&#x27;)+`&lt;div class=&quot;spread&quot;&gt;&lt;span class=&quot;eyebrow&quot;&gt;Neck&lt;/span&gt;${pill(&#x27;Alternative&#x27;)}&lt;/div&gt;&lt;h2&gt;Alternative movement&lt;/h2&gt;`+media(&#x27;Alternative demonstration&#x27;)+`&lt;div class=&quot;timer&quot;&gt;&lt;div class=&quot;large&quot;&gt;01:00&lt;/div&gt;&lt;p&gt;Illustrative timer state&lt;/p&gt;&lt;/div&gt;`+button(&#x27;Pause&#x27;,&#x27;paused&#x27;,&#x27;&#x27;,&#x27;pause&#x27;)+button(&#x27;Skip step&#x27;,&#x27;skip&#x27;,&#x27;secondary&#x27;)+button(&#x27;Something feels wrong&#x27;,&#x27;stop&#x27;,&#x27;quiet&#x27;)+`&lt;div class=&quot;fine&quot;&gt;Timer reset/carryover must follow the existing routine rules.&lt;/div&gt;`);
+add(&#x27;skip&#x27;,&#x27;05 · Routine player&#x27;,&#x27;Skip step&#x27;,top(&#x27;player&#x27;)+mark(&#x27;skip-forward&#x27;)+head(&#x27;Your routine, your choice&#x27;,&#x27;Move past&lt;br&gt;this step?&#x27;,&#x27;It will be recorded as skipped, not completed.&#x27;)+panel(`&lt;div class=&quot;eyebrow&quot;&gt;Up next&lt;/div&gt;&lt;h3&gt;A short transition&lt;/h3&gt;&lt;p&gt;Then upper-back mobility.&lt;/p&gt;`,true)+button(&#x27;Skip this step&#x27;,&#x27;transition&#x27;)+button(&#x27;Stay on this step&#x27;,&#x27;player&#x27;,&#x27;secondary&#x27;));
+add(&#x27;stop&#x27;,&#x27;05 · Routine player&#x27;,&#x27;Something feels wrong&#x27;,top(&#x27;paused&#x27;,&#x27;Routine paused&#x27;)+mark(&#x27;shield-alert&#x27;)+head(&#x27;Stop and check in&#x27;,&#x27;Listen to&lt;br&gt;that feeling.&#x27;,&#x27;Kineo cannot assess a new or concerning change.&#x27;)+notice(&#x27;End the routine&#x27;,&#x27;Seek appropriate professional support if needed. If the situation may be an emergency, use urgent or emergency services.&#x27;)+button(&#x27;End routine&#x27;,&#x27;ended&#x27;)+button(&#x27;I tapped this by mistake&#x27;,&#x27;paused&#x27;,&#x27;secondary&#x27;)+`&lt;div class=&quot;fine&quot;&gt;Returning leaves the routine paused. Resume only when you choose.&lt;/div&gt;`);
+add(&#x27;end&#x27;,&#x27;05 · Routine player&#x27;,&#x27;End confirmation&#x27;,top(&#x27;paused&#x27;)+mark(&#x27;square&#x27;)+head(&#x27;It’s okay to stop&#x27;,&#x27;End this&lt;br&gt;routine here?&#x27;,&#x27;What you’ve done will be saved. Unfinished steps won’t be marked complete.&#x27;)+button(&#x27;End and save&#x27;,&#x27;ended&#x27;)+button(&#x27;Keep my place&#x27;,&#x27;paused&#x27;,&#x27;secondary&#x27;));
+add(&#x27;ended&#x27;,&#x27;06 · Feedback &amp; completion&#x27;,&#x27;Intentional stop saved&#x27;,mark(&#x27;check&#x27;)+head(&#x27;Saved&#x27;,&#x27;You chose&lt;br&gt;to stop.&#x27;,&#x27;That choice matters. Your routine is saved as ended early.&#x27;)+panel(`&lt;h3&gt;Gentle · Quick&lt;/h3&gt;&lt;p&gt;Neck + upper &amp; mid back&lt;/p&gt;&lt;div class=&quot;small&quot;&gt;Completed, skipped, and unfinished steps stay distinct in your history.&lt;/div&gt;`,true)+button(&#x27;Done&#x27;,&#x27;today-done&#x27;)+button(&#x27;View session&#x27;,&#x27;session&#x27;,&#x27;quiet&#x27;));
+add(&#x27;feedback&#x27;,&#x27;06 · Feedback &amp; completion&#x27;,&#x27;Neck feedback&#x27;,top(&#x27;last-step&#x27;,&#x27;Optional · 1 of 2&#x27;)+head(&#x27;After your routine&#x27;,&#x27;How did your&lt;br&gt;neck feel?&#x27;,&#x27;Your response adds context to your history. It does not measure recovery.&#x27;)+choice(&#x27;Better&#x27;,&#x27;&#x27;,&#x27;feedback-back&#x27;,false,&#x27;arrow-up-right&#x27;)+choice(&#x27;About the same&#x27;,&#x27;&#x27;,&#x27;feedback-back&#x27;,false,&#x27;minus&#x27;)+choice(&#x27;Worse&#x27;,&#x27;&#x27;,&#x27;feedback-back&#x27;,false,&#x27;arrow-down-right&#x27;)+button(&#x27;Skip response&#x27;,&#x27;feedback-back&#x27;,&#x27;quiet&#x27;));
+add(&#x27;feedback-back&#x27;,&#x27;06 · Feedback &amp; completion&#x27;,&#x27;Upper-back feedback&#x27;,top(&#x27;feedback&#x27;,&#x27;Optional · 2 of 2&#x27;)+head(&#x27;After your routine&#x27;,&#x27;How did your&lt;br&gt;upper back feel?&#x27;,&#x27;Answer just for this area.&#x27;)+choice(&#x27;Better&#x27;,&#x27;&#x27;,&#x27;saved&#x27;,false,&#x27;arrow-up-right&#x27;)+choice(&#x27;About the same&#x27;,&#x27;&#x27;,&#x27;saved&#x27;,false,&#x27;minus&#x27;)+choice(&#x27;Worse&#x27;,&#x27;&#x27;,&#x27;saved&#x27;,false,&#x27;arrow-down-right&#x27;)+button(&#x27;Skip response&#x27;,&#x27;saved&#x27;,&#x27;quiet&#x27;));
+add(&#x27;saved&#x27;,&#x27;06 · Feedback &amp; completion&#x27;,&#x27;Routine saved&#x27;,brand()+mark(&#x27;check&#x27;)+head(&#x27;Routine saved&#x27;,&#x27;A little time.&lt;br&gt;Well considered.&#x27;,&#x27;Your session is now in your history.&#x27;)+panel(`&lt;div class=&quot;spread&quot;&gt;&lt;h3&gt;Gentle · Quick&lt;/h3&gt;${pill(&#x27;Saved&#x27;)}&lt;/div&gt;&lt;p&gt;Neck + upper &amp; mid back&lt;/p&gt;&lt;div class=&quot;divider&quot;&gt;&lt;/div&gt;&lt;div class=&quot;spread&quot;&gt;&lt;span class=&quot;small&quot;&gt;Today’s participation&lt;/span&gt;&lt;b&gt;Recorded&lt;/b&gt;&lt;/div&gt;`)+button(&#x27;Done&#x27;,&#x27;today-done&#x27;)+button(&#x27;Start another check-in&#x27;,&#x27;checkin&#x27;,&#x27;quiet&#x27;));
+add(&#x27;saving&#x27;,&#x27;06 · Feedback &amp; completion&#x27;,&#x27;Saving state&#x27;,brand()+head(&#x27;Finishing up&#x27;,&#x27;Saving your&lt;br&gt;routine…&#x27;,&#x27;Keep this screen open while we confirm it’s saved.&#x27;)+panel(`&lt;div class=&quot;skeleton&quot; style=&quot;width:70%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:50%&quot;&gt;&lt;/div&gt;`)+`&lt;button class=&quot;btn&quot; disabled&gt;Saving…&lt;/button&gt;&lt;div class=&quot;fine&quot;&gt;This is not a success confirmation yet.&lt;/div&gt;`);
+add(&#x27;save-error&#x27;,&#x27;06 · Feedback &amp; completion&#x27;,&#x27;Save failure&#x27;,brand()+mark(&#x27;cloud-off&#x27;)+head(&#x27;Not saved yet&#x27;,&#x27;We couldn’t&lt;br&gt;confirm the save.&#x27;,&#x27;Your routine is not marked as saved. Try again when your connection is available.&#x27;)+notice(&#x27;Keep this screen open&#x27;,&#x27;Do not promise offline persistence unless the implementation guarantees it.&#x27;)+button(&#x27;Try saving again&#x27;,&#x27;saved&#x27;)+button(&#x27;Get support&#x27;,&#x27;support&#x27;,&#x27;quiet&#x27;));
+add(&#x27;history&#x27;,&#x27;07 · History&#x27;,&#x27;History overview&#x27;,brand()+head(&#x27;Your history&#x27;,&#x27;A record.&lt;br&gt;Not a score.&#x27;,&#x27;Your check-ins, choices, and responses.&#x27;)+panel(`&lt;div class=&quot;spread&quot;&gt;&lt;span class=&quot;micro&quot;&gt;This week&lt;/span&gt;${icon(&#x27;calendar-days&#x27;)}&lt;/div&gt;&lt;div class=&quot;large&quot; style=&quot;margin-top:16px&quot;&gt;1 &lt;small&gt;of 3 days&lt;/small&gt;&lt;/div&gt;`+week()+`&lt;div class=&quot;small&quot;&gt;Completed routines, intentional stops, and eligible rest choices count equally.&lt;/div&gt;`,true)+section(&#x27;Your areas&#x27;)+row(&#x27;Neck&#x27;,&#x27;3 check-ins&#x27;,&#x27;area-history&#x27;,&#x27;accessibility&#x27;)+row(&#x27;Upper &amp; mid back&#x27;,&#x27;3 check-ins&#x27;,&#x27;back-history&#x27;,&#x27;accessibility&#x27;)+section(&#x27;Recent sessions&#x27;)+row(&#x27;Gentle · Quick&#x27;,&#x27;Today, 9:41 · Completed&#x27;,&#x27;session&#x27;,&#x27;check&#x27;)+row(&#x27;Balanced · Quick&#x27;,&#x27;Yesterday · Ended early&#x27;,&#x27;session&#x27;,&#x27;square&#x27;),&#x27;history&#x27;);
+add(&#x27;area-history&#x27;,&#x27;07 · History&#x27;,&#x27;Neck history&#x27;,top(&#x27;history&#x27;,&#x27;Area history&#x27;)+head(&#x27;Neck&#x27;,&#x27;Your check-ins&lt;br&gt;over time.&#x27;)+`&lt;div class=&quot;metricpair&quot;&gt;&lt;div&gt;&lt;b&gt;2&lt;/b&gt;&lt;small&gt;Participation choices&lt;/small&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;1&lt;/b&gt;&lt;small&gt;After-routine response&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;`+panel(`&lt;h3&gt;What you reported afterward&lt;/h3&gt;&lt;div class=&quot;spread&quot;&gt;&lt;span class=&quot;small&quot;&gt;Better 1&lt;/span&gt;&lt;span class=&quot;small&quot;&gt;Same 0&lt;/span&gt;&lt;span class=&quot;small&quot;&gt;Worse 0&lt;/span&gt;&lt;/div&gt;`,true)+section(&#x27;Recent history&#x27;)+`&lt;div class=&quot;timeline&quot;&gt;&lt;div class=&quot;event&quot;&gt;&lt;h3&gt;Today · 9:41&lt;/h3&gt;&lt;p&gt;Better than usual · Limited movement&lt;/p&gt;${pill(&#x27;Gentle · Completed&#x27;)}&lt;p&gt;Afterward: Better&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;event&quot;&gt;&lt;h3&gt;Yesterday · 18:12&lt;/h3&gt;&lt;p&gt;Similar to usual · Okay movement&lt;/p&gt;${pill(&#x27;Balanced · Ended early&#x27;)}&lt;p&gt;No after-routine response&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;`+`&lt;div class=&quot;fine&quot;&gt;Events appear together as history. Kineo does not claim one caused another.&lt;/div&gt;`,&#x27;history&#x27;);
+add(&#x27;back-history&#x27;,&#x27;07 · History&#x27;,&#x27;Upper-back history&#x27;,top(&#x27;history&#x27;,&#x27;Area history&#x27;)+head(&#x27;Upper &amp; mid back&#x27;,&#x27;A clearer view&lt;br&gt;of your history.&#x27;)+panel(`&lt;div class=&quot;metricpair&quot;&gt;&lt;div&gt;&lt;b&gt;3&lt;/b&gt;&lt;small&gt;Check-ins&lt;/small&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;2&lt;/b&gt;&lt;small&gt;Participation choices&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;`,true)+section(&#x27;Latest check-in&#x27;)+row(&#x27;Today · 9:41&#x27;,&#x27;Similar to usual · Okay movement&#x27;,&#x27;&#x27;,&#x27;calendar-days&#x27;)+row(&#x27;Gentle · Completed&#x27;,&#x27;Afterward: About the same&#x27;,&#x27;session&#x27;,&#x27;check&#x27;)+section(&#x27;Earlier&#x27;)+row(&#x27;Yesterday · 18:12&#x27;,&#x27;Similar to usual · Good movement&#x27;,&#x27;session&#x27;,&#x27;calendar-days&#x27;)+`&lt;div class=&quot;fine&quot;&gt;Reported feelings are not measured recovery. No response is not the same as “about the same.”&lt;/div&gt;`,&#x27;history&#x27;);
+add(&#x27;session&#x27;,&#x27;07 · History&#x27;,&#x27;Session detail&#x27;,top(&#x27;history&#x27;,&#x27;Today · 9:41&#x27;)+head(&#x27;Session record&#x27;,&#x27;Gentle.&lt;br&gt;At your pace.&#x27;)+`&lt;div class=&quot;keyline&quot;&gt;${pill(&#x27;Quick&#x27;)}${pill(&#x27;Completed&#x27;,&#x27;check&#x27;)}&lt;/div&gt;`+panel(`&lt;div class=&quot;eyebrow&quot;&gt;Areas&lt;/div&gt;&lt;h3&gt;Neck + upper &amp; mid back&lt;/h3&gt;&lt;p&gt;Routine and response are saved separately.&lt;/p&gt;`,true)+section(&#x27;Step record&#x27;)+row(&#x27;Neck mobility&#x27;,&#x27;Completed&#x27;,&#x27;&#x27;,&#x27;check&#x27;)+row(&#x27;Upper-back mobility&#x27;,&#x27;Completed&#x27;,&#x27;&#x27;,&#x27;check&#x27;)+row(&#x27;Final neck movement&#x27;,&#x27;Completed&#x27;,&#x27;&#x27;,&#x27;check&#x27;)+section(&#x27;Your responses&#x27;)+row(&#x27;Neck&#x27;,&#x27;Better&#x27;,&#x27;&#x27;,&#x27;message-circle&#x27;)+row(&#x27;Upper &amp; mid back&#x27;,&#x27;About the same&#x27;,&#x27;&#x27;,&#x27;message-circle&#x27;)+`&lt;div class=&quot;fine&quot;&gt;Illustrative completed session. An ended-early session retains its actual unfinished and skipped steps.&lt;/div&gt;`,&#x27;history&#x27;);
+add(&#x27;empty-history&#x27;,&#x27;07 · History&#x27;,&#x27;Empty history&#x27;,brand()+head(&#x27;Your history&#x27;,&#x27;Start with&lt;br&gt;one check-in.&#x27;)+mark(&#x27;notebook-pen&#x27;)+`&lt;p&gt;Your choices will appear here after you take part. There’s no score to catch up with.&lt;/p&gt;`+panel(`&lt;h3&gt;What you’ll see&lt;/h3&gt;`+check(&#x27;Check-ins by area&#x27;)+check(&#x27;Completed routines and intentional stops&#x27;)+check(&#x27;Optional after-routine responses&#x27;),true)+button(&#x27;Go to Today&#x27;,&#x27;today&#x27;),&#x27;history&#x27;);
+add(&#x27;you&#x27;,&#x27;08 · You &amp; preferences&#x27;,&#x27;You overview&#x27;,brand()+head(&#x27;Your space&#x27;,&#x27;Make it&lt;br&gt;work for you.&#x27;)+section(&#x27;Your routine&#x27;)+row(&#x27;Focus areas&#x27;,&#x27;Neck + upper &amp; mid back&#x27;,&#x27;change-areas&#x27;,&#x27;accessibility&#x27;)+row(&#x27;Weekly intention&#x27;,&#x27;3 days&#x27;,&#x27;edit-goal&#x27;,&#x27;calendar-days&#x27;)+section(&#x27;Preferences&#x27;)+row(&#x27;Appearance&#x27;,&#x27;Use device setting&#x27;,&#x27;appearance&#x27;,&#x27;sun-moon&#x27;)+row(&#x27;Reminders&#x27;,&#x27;Off&#x27;,&#x27;reminders&#x27;,&#x27;bell&#x27;)+section(&#x27;Account &amp; data&#x27;)+row(&#x27;Account security&#x27;,&#x27;Signed in with email&#x27;,&#x27;security&#x27;,&#x27;lock-keyhole&#x27;)+row(&#x27;Privacy &amp; your data&#x27;,&#x27;Export, reset, or delete&#x27;,&#x27;data&#x27;,&#x27;shield-check&#x27;)+section(&#x27;About Kineo&#x27;)+row(&#x27;Safety &amp; support&#x27;,&#x27;&#x27;,&#x27;support&#x27;,&#x27;circle-help&#x27;)+row(&#x27;About this guidance&#x27;,&#x27;Content and app information&#x27;,&#x27;content-info&#x27;,&#x27;badge-info&#x27;),&#x27;you&#x27;);
+add(&#x27;change-areas&#x27;,&#x27;08 · You &amp; preferences&#x27;,&#x27;Change areas&#x27;,top(&#x27;you&#x27;)+head(&#x27;Your routine&#x27;,&#x27;Choose your&lt;br&gt;focus areas.&#x27;,&#x27;One main area and an optional second area.&#x27;)+choice(&#x27;Neck&#x27;,&#x27;Main focus&#x27;,&#x27;you&#x27;,true)+choice(&#x27;Upper &amp; mid back&#x27;,&#x27;Second area&#x27;,&#x27;you&#x27;,true)+choice(&#x27;Lower back&#x27;,&#x27;&#x27;,&#x27;you&#x27;)+notice(&#x27;History stays with its area&#x27;,&#x27;Changing your areas does not erase history or remove a current safety restriction.&#x27;)+button(&#x27;Save areas&#x27;,&#x27;you&#x27;));
+add(&#x27;edit-goal&#x27;,&#x27;08 · You &amp; preferences&#x27;,&#x27;Edit weekly intention&#x27;,top(&#x27;you&#x27;)+head(&#x27;Your rhythm&#x27;,&#x27;An intention&lt;br&gt;you can adjust.&#x27;)+choice(&#x27;2 days a week&#x27;,&#x27;&#x27;,&#x27;you&#x27;)+choice(&#x27;3 days a week&#x27;,&#x27;&#x27;,&#x27;you&#x27;,true)+choice(&#x27;4 days a week&#x27;,&#x27;&#x27;,&#x27;you&#x27;)+panel(`&lt;h3&gt;No broken streaks.&lt;/h3&gt;&lt;p&gt;Rest and intentional stops can be part of participating.&lt;/p&gt;`,true)+button(&#x27;Save intention&#x27;,&#x27;you&#x27;));
+add(&#x27;appearance&#x27;,&#x27;08 · You &amp; preferences&#x27;,&#x27;Appearance&#x27;,top(&#x27;you&#x27;)+head(&#x27;Appearance&#x27;,&#x27;At home&lt;br&gt;in any light.&#x27;)+choice(&#x27;System&#x27;,&#x27;Follow your device appearance&#x27;,&#x27;you&#x27;,true,&#x27;sun-moon&#x27;)+choice(&#x27;Light&#x27;,&#x27;A warm, clear canvas&#x27;,&#x27;you&#x27;,false,&#x27;sun&#x27;)+choice(&#x27;Dark&#x27;,&#x27;Quiet surfaces, clear contrast&#x27;,&#x27;you&#x27;,false,&#x27;moon&#x27;)+`&lt;div class=&quot;fine&quot;&gt;Use the canvas Appearance control to review every screen in either theme.&lt;/div&gt;`);
+add(&#x27;reminders&#x27;,&#x27;08 · You &amp; preferences&#x27;,&#x27;Reminder choice&#x27;,top(&#x27;you&#x27;)+head(&#x27;An optional nudge&#x27;,&#x27;A little reminder.&lt;br&gt;On your terms.&#x27;,&#x27;Choose a time before Kineo asks for notification access.&#x27;)+choice(&#x27;Morning&#x27;,&#x27;8:00 AM&#x27;,&#x27;reminder-permission&#x27;,false,&#x27;sunrise&#x27;)+choice(&#x27;Evening&#x27;,&#x27;6:00 PM&#x27;,&#x27;reminder-permission&#x27;,false,&#x27;moon&#x27;)+choice(&#x27;No reminder&#x27;,&#x27;You can return when you want&#x27;,&#x27;you&#x27;,true,&#x27;bell-off&#x27;)+button(&#x27;Choose a custom time&#x27;,&#x27;reminder-time&#x27;,&#x27;quiet&#x27;));
+add(&#x27;reminder-time&#x27;,&#x27;08 · You &amp; preferences&#x27;,&#x27;Custom reminder time&#x27;,top(&#x27;reminders&#x27;)+head(&#x27;Your reminder&#x27;,&#x27;When suits you?&#x27;)+field(&#x27;Daily reminder time&#x27;,&#x27;08:00&#x27;,&#x27;time&#x27;)+panel(`&lt;h3&gt;One gentle prompt.&lt;/h3&gt;&lt;p&gt;You can turn it off at any time in You → Reminders.&lt;/p&gt;`,true)+button(&#x27;Use this time&#x27;,&#x27;reminder-permission&#x27;));
+add(&#x27;reminder-permission&#x27;,&#x27;08 · You &amp; preferences&#x27;,&#x27;Notification pre-permission&#x27;,top(&#x27;reminders&#x27;)+mark(&#x27;bell&#x27;)+head(&#x27;Morning · 8:00 AM&#x27;,&#x27;Ready for&lt;br&gt;a gentle nudge?&#x27;,&#x27;Your device will ask whether Kineo can send notifications.&#x27;)+button(&#x27;Continue&#x27;,&#x27;reminder-on&#x27;)+button(&#x27;Not now&#x27;,&#x27;reminders&#x27;,&#x27;quiet&#x27;)+`&lt;div class=&quot;reviewflag&quot;&gt;The real device permission dialog follows this screen. This canvas does not request permission.&lt;/div&gt;`);
+add(&#x27;reminder-on&#x27;,&#x27;08 · You &amp; preferences&#x27;,&#x27;Reminder enabled&#x27;,top(&#x27;you&#x27;)+mark(&#x27;bell-ring&#x27;)+head(&#x27;Reminder on&#x27;,&#x27;A moment&lt;br&gt;at 8:00 AM.&#x27;)+row(&#x27;Daily reminder&#x27;,&#x27;Enabled&#x27;,&#x27;&#x27;,&#x27;bell&#x27;,&#x27;On&#x27;)+row(&#x27;Time&#x27;,&#x27;8:00 AM&#x27;,&#x27;reminder-time&#x27;,&#x27;clock-3&#x27;)+button(&#x27;Turn reminder off&#x27;,&#x27;reminders&#x27;,&#x27;secondary&#x27;)+button(&#x27;Done&#x27;,&#x27;you&#x27;));
+add(&#x27;reminder-blocked&#x27;,&#x27;08 · You &amp; preferences&#x27;,&#x27;Notification denied&#x27;,top(&#x27;you&#x27;)+mark(&#x27;bell-off&#x27;)+head(&#x27;Notifications are off&#x27;,&#x27;No reminder&lt;br&gt;has been scheduled.&#x27;,&#x27;You can allow notifications in device settings, or keep using Kineo without them.&#x27;)+button(&#x27;Open device settings&#x27;,&#x27;reminders&#x27;)+button(&#x27;Keep reminders off&#x27;,&#x27;you&#x27;,&#x27;quiet&#x27;));
+add(&#x27;security&#x27;,&#x27;09 · Account &amp; privacy&#x27;,&#x27;Account security&#x27;,top(&#x27;you&#x27;)+head(&#x27;Account&#x27;,&#x27;Your sign-in&lt;br&gt;and security.&#x27;)+row(&#x27;Sign-in method&#x27;,&#x27;Email&#x27;,&#x27;&#x27;,&#x27;mail&#x27;)+row(&#x27;Change password&#x27;,&#x27;Confirm your current password&#x27;,&#x27;password&#x27;,&#x27;key-round&#x27;)+row(&#x27;Sign out&#x27;,&#x27;Your saved history stays with your account&#x27;,&#x27;signout&#x27;,&#x27;log-out&#x27;)+`&lt;div class=&quot;fine&quot;&gt;Apple/Google accounts should show provider-specific account controls, not an email-password form.&lt;/div&gt;`);
+add(&#x27;password&#x27;,&#x27;09 · Account &amp; privacy&#x27;,&#x27;Change password&#x27;,top(&#x27;security&#x27;)+head(&#x27;Account security&#x27;,&#x27;A new password.&#x27;)+field(&#x27;Current password&#x27;,&#x27;Enter current password&#x27;,&#x27;password&#x27;)+field(&#x27;New password&#x27;,&#x27;At least 15 characters&#x27;,&#x27;password&#x27;)+field(&#x27;Confirm new password&#x27;,&#x27;Enter new password again&#x27;,&#x27;password&#x27;)+button(&#x27;Update password&#x27;,&#x27;password-done&#x27;)+button(&#x27;Cancel&#x27;,&#x27;security&#x27;,&#x27;quiet&#x27;));
+add(&#x27;password-done&#x27;,&#x27;09 · Account &amp; privacy&#x27;,&#x27;Password updated&#x27;,top(&#x27;security&#x27;)+mark(&#x27;shield-check&#x27;)+head(&#x27;Updated&#x27;,&#x27;Your password&lt;br&gt;has changed.&#x27;)+button(&#x27;Back to account&#x27;,&#x27;security&#x27;));
+add(&#x27;data&#x27;,&#x27;09 · Account &amp; privacy&#x27;,&#x27;Data controls&#x27;,top(&#x27;you&#x27;)+head(&#x27;Privacy &amp; data&#x27;,&#x27;Know what&lt;br&gt;you control.&#x27;)+row(&#x27;Export my data&#x27;,&#x27;Create a private JSON file&#x27;,&#x27;export&#x27;,&#x27;download&#x27;)+row(&#x27;Reset history&#x27;,&#x27;Remove activity; keep preferences&#x27;,&#x27;reset&#x27;,&#x27;rotate-ccw&#x27;)+row(&#x27;Delete all data&#x27;,&#x27;Remove your account and its data&#x27;,&#x27;delete&#x27;,&#x27;trash-2&#x27;)+notice(&#x27;Reset is not a safety override&#x27;,&#x27;A current safety restriction remains after a history reset.&#x27;)+row(&#x27;Read privacy overview&#x27;,&#x27;&#x27;,&#x27;privacy&#x27;,&#x27;shield-check&#x27;));
+add(&#x27;export&#x27;,&#x27;09 · Account &amp; privacy&#x27;,&#x27;Export review&#x27;,top(&#x27;data&#x27;)+head(&#x27;Private export&#x27;,&#x27;Take a copy&lt;br&gt;with you.&#x27;,&#x27;Review what the export contains before sharing.&#x27;)+panel(row(&#x27;Your profile&#x27;,&#x27;Areas and preferences&#x27;,&#x27;&#x27;,&#x27;user-round&#x27;)+row(&#x27;Your history&#x27;,&#x27;Check-ins, routines, and responses&#x27;,&#x27;&#x27;,&#x27;notebook-pen&#x27;))+field(&#x27;Confirm your password&#x27;,&#x27;Current password&#x27;,&#x27;password&#x27;)+`&lt;p class=&quot;small&quot;&gt;A private JSON file opens in your device’s share sheet. The one-time server copy expires after 15 minutes.&lt;/p&gt;`+button(&#x27;Create private export&#x27;,&#x27;export-ready&#x27;)+button(&#x27;Cancel&#x27;,&#x27;data&#x27;,&#x27;quiet&#x27;));
+add(&#x27;export-ready&#x27;,&#x27;09 · Account &amp; privacy&#x27;,&#x27;Export ready&#x27;,top(&#x27;data&#x27;)+mark(&#x27;file-json&#x27;)+head(&#x27;Ready to share&#x27;,&#x27;Your private&lt;br&gt;export is ready.&#x27;)+panel(`&lt;h3&gt;kineo-export.json&lt;/h3&gt;&lt;p&gt;Contains personal check-in and routine history. Share only where you intend.&lt;/p&gt;`,true)+button(&#x27;Open share sheet&#x27;,&#x27;data&#x27;,&#x27;&#x27;,&#x27;share-2&#x27;)+button(&#x27;Done&#x27;,&#x27;data&#x27;,&#x27;quiet&#x27;)+`&lt;div class=&quot;reviewflag&quot;&gt;Native share sheet handoff—not a custom sharing interface.&lt;/div&gt;`);
+add(&#x27;reset&#x27;,&#x27;09 · Account &amp; privacy&#x27;,&#x27;Reset history&#x27;,top(&#x27;data&#x27;)+head(&#x27;Reset history&#x27;,&#x27;Start a fresh&lt;br&gt;history—not a&lt;br&gt;new account.&#x27;)+`&lt;p&gt;This removes check-ins, plans, routines, feedback, and history.&lt;/p&gt;`+notice(&#x27;What stays&#x27;,&#x27;Your areas, reminder preference, and any current safety restriction remain. Reset cannot bypass that restriction.&#x27;)+field(&#x27;Confirm your password&#x27;,&#x27;Current password&#x27;,&#x27;password&#x27;)+button(&#x27;Reset history&#x27;,&#x27;reset-done&#x27;,&#x27;danger&#x27;)+button(&#x27;Keep my history&#x27;,&#x27;data&#x27;,&#x27;secondary&#x27;));
+add(&#x27;reset-done&#x27;,&#x27;09 · Account &amp; privacy&#x27;,&#x27;History reset&#x27;,top(&#x27;you&#x27;)+mark(&#x27;rotate-ccw&#x27;)+head(&#x27;History cleared&#x27;,&#x27;Your preferences&lt;br&gt;are still here.&#x27;,&#x27;Your history has been reset. Any current safety restriction remains in place.&#x27;)+button(&#x27;Back to Today&#x27;,&#x27;today&#x27;));
+add(&#x27;delete&#x27;,&#x27;09 · Account &amp; privacy&#x27;,&#x27;Delete all data&#x27;,top(&#x27;data&#x27;)+head(&#x27;Permanent deletion&#x27;,&#x27;Delete your&lt;br&gt;account and data?&#x27;)+notice(&#x27;This cannot be undone&#x27;,&#x27;Your profile, check-ins, routines, and responses will be deleted. Export a copy first if you want to keep your records.&#x27;)+button(&#x27;Export a copy first&#x27;,&#x27;export&#x27;,&#x27;secondary&#x27;)+field(&#x27;Confirm your password&#x27;,&#x27;Current password&#x27;,&#x27;password&#x27;)+button(&#x27;Delete all data&#x27;,&#x27;deleted&#x27;,&#x27;danger&#x27;)+button(&#x27;Keep my account&#x27;,&#x27;data&#x27;,&#x27;secondary&#x27;));
+add(&#x27;deleted&#x27;,&#x27;09 · Account &amp; privacy&#x27;,&#x27;Deletion confirmed&#x27;,mark(&#x27;check&#x27;)+head(&#x27;Deletion confirmed&#x27;,&#x27;Your account&lt;br&gt;has been deleted.&#x27;,&#x27;You’re signed out. Your previous history is no longer available in Kineo.&#x27;)+button(&#x27;Back to welcome&#x27;,&#x27;welcome&#x27;));
+add(&#x27;signout&#x27;,&#x27;09 · Account &amp; privacy&#x27;,&#x27;Sign out&#x27;,top(&#x27;security&#x27;)+head(&#x27;Sign out&#x27;,&#x27;Your saved&lt;br&gt;history stays&lt;br&gt;with your account.&#x27;,&#x27;You can sign back in to access it.&#x27;)+button(&#x27;Sign out&#x27;,&#x27;welcome&#x27;)+button(&#x27;Stay signed in&#x27;,&#x27;security&#x27;,&#x27;secondary&#x27;));
+add(&#x27;support&#x27;,&#x27;10 · Support &amp; system states&#x27;,&#x27;Safety and support&#x27;,top(&#x27;you&#x27;)+head(&#x27;A clear boundary&#x27;,&#x27;Here to guide.&lt;br&gt;Not to diagnose.&#x27;)+`&lt;p&gt;Kineo offers general wellness movement planning. It is not medical care or an emergency service.&lt;/p&gt;`+notice(&#x27;If something feels wrong&#x27;,&#x27;Stop the routine. Seek appropriate professional support when needed, and urgent or emergency services when the situation may be an emergency.&#x27;)+row(&#x27;Product support&#x27;,&#x27;Contact details must be verified before release&#x27;,&#x27;&#x27;,&#x27;message-circle&#x27;)+row(&#x27;Privacy &amp; data&#x27;,&#x27;Your options and controls&#x27;,&#x27;data&#x27;,&#x27;shield-check&#x27;)+button(&#x27;Back to You&#x27;,&#x27;you&#x27;));
+add(&#x27;content-info&#x27;,&#x27;10 · Support &amp; system states&#x27;,&#x27;Content provenance&#x27;,top(&#x27;you&#x27;)+head(&#x27;About the guidance&#x27;,&#x27;Clarity includes&lt;br&gt;our limits.&#x27;)+panel(`&lt;h3&gt;Movement content&lt;/h3&gt;&lt;p&gt;Names, demonstrations, alternatives, and cues require a documented review before public release.&lt;/p&gt;`,true)+row(&#x27;Review status&#x27;,&#x27;Pending—not clinically endorsed&#x27;,&#x27;&#x27;,&#x27;badge-info&#x27;)+row(&#x27;Health app data&#x27;,&#x27;Not used to select or change these routines&#x27;,&#x27;&#x27;,&#x27;heart&#x27;)+row(&#x27;App version&#x27;,&#x27;Internal prototype&#x27;,&#x27;&#x27;,&#x27;info&#x27;)+`&lt;div class=&quot;fine&quot;&gt;Show a reviewer, qualification, or review date only when it is real and documented.&lt;/div&gt;`);
+add(&#x27;offline&#x27;,&#x27;10 · Support &amp; system states&#x27;,&#x27;Connection unavailable&#x27;,brand()+mark(&#x27;wifi-off&#x27;)+head(&#x27;Connection unavailable&#x27;,&#x27;Let’s reconnect&lt;br&gt;before continuing.&#x27;,&#x27;We can’t confirm the latest account and routine state right now.&#x27;)+button(&#x27;Try again&#x27;,&#x27;today&#x27;)+`&lt;p class=&quot;fine&quot;&gt;Do not display a new routine or claim data is saved when that cannot be confirmed.&lt;/p&gt;`,&#x27;today&#x27;);
+add(&#x27;loading&#x27;,&#x27;10 · Support &amp; system states&#x27;,&#x27;Loading Today&#x27;,brand()+head(&#x27;One moment&#x27;,&#x27;Getting your&lt;br&gt;day ready.&#x27;)+panel(`&lt;div class=&quot;skeleton&quot; style=&quot;height:100px&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:70%&quot;&gt;&lt;/div&gt;&lt;div class=&quot;skeleton&quot; style=&quot;width:50%&quot;&gt;&lt;/div&gt;`)+`&lt;p class=&quot;small&quot;&gt;Checking your saved state…&lt;/p&gt;`,&#x27;today&#x27;);
+add(&#x27;unavailable&#x27;,&#x27;10 · Support &amp; system states&#x27;,&#x27;Routine unavailable&#x27;,top(&#x27;today&#x27;)+mark(&#x27;circle-alert&#x27;)+head(&#x27;Not available&#x27;,&#x27;We can’t load&lt;br&gt;this routine.&#x27;,&#x27;Nothing has started. Try again or return to Today.&#x27;)+button(&#x27;Try again&#x27;,&#x27;plan&#x27;)+button(&#x27;Back to Today&#x27;,&#x27;today&#x27;,&#x27;secondary&#x27;));
+add(&#x27;active-locked&#x27;,&#x27;10 · Support &amp; system states&#x27;,&#x27;Unavailable level explanation&#x27;,top(&#x27;area-history&#x27;)+head(&#x27;Routine options&#x27;,&#x27;Active isn’t&lt;br&gt;available yet.&#x27;,&#x27;The current option remains based on your check-ins and the existing eligibility rules.&#x27;)+panel(`&lt;h3&gt;No score to chase.&lt;/h3&gt;&lt;p&gt;Participation is not proof of recovery. Don’t change an answer to unlock a different level.&lt;/p&gt;`,true)+button(&#x27;Back to history&#x27;,&#x27;area-history&#x27;));
+const groups=[...new Set(screens.map(s=&gt;s.group))];
+const groupSelect=root.querySelector(&#x27;#ks-group&#x27;),screenSelect=root.querySelector(&#x27;#ks-screen&#x27;),themeSelect=root.querySelector(&#x27;#ks-theme&#x27;),stage=root.querySelector(&#x27;#ks-stage&#x27;);
+let selected=&#x27;today&#x27;,board=false,appearance=&#x27;system&#x27;;
+const design={radius:20,heading:34,media:true};
+function applySaved(s){const p=s?.privateContent;if(p&amp;&amp;screens.some(x=&gt;x.id===p.selected)){selected=p.selected;board=!!p.board;appearance=[&#x27;light&#x27;,&#x27;dark&#x27;,&#x27;system&#x27;].includes(p.appearance)?p.appearance:&#x27;system&#x27;;}}
+applySaved(window.openai?.widgetState);
+groupSelect.innerHTML=groups.map(g=&gt;`&lt;option&gt;${g}&lt;/option&gt;`).join(&#x27;&#x27;);
+function persist(){window.openai?.setWidgetState?.({modelContent:{canvas:&#x27;Kineo redesign 01&#x27;,selectedScreen:selected,appearance,screenCount:screens.length},privateContent:{selected,board,appearance}})?.catch(()=&gt;{});}
+function phone(s){return `&lt;section class=&quot;artboard&quot; aria-label=&quot;${s.id} — ${s.name}&quot;&gt;&lt;div class=&quot;art-label&quot;&gt;&lt;b&gt;${s.name}&lt;/b&gt;&lt;span&gt;${s.id}&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;phone&quot;&gt;&lt;div class=&quot;status&quot;&gt;&lt;span&gt;9:41&lt;/span&gt;&lt;span&gt;${icon(&#x27;signal&#x27;)}${icon(&#x27;wifi&#x27;)}${icon(&#x27;battery-full&#x27;)}&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;content&quot;&gt;${s.html}&lt;/div&gt;${s.tab?nav(s.tab):&#x27;&#x27;}&lt;div class=&quot;homebar&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;`;}
+function render(){const s=screens.find(x=&gt;x.id===selected);groupSelect.value=s.group;screenSelect.innerHTML=screens.filter(x=&gt;x.group===s.group).map(x=&gt;`&lt;option value=&quot;${x.id}&quot;&gt;${x.name}&lt;/option&gt;`).join(&#x27;&#x27;);screenSelect.value=selected;themeSelect.value=appearance;root.style.colorScheme=appearance===&#x27;system&#x27;?&#x27;light dark&#x27;:appearance;root.style.setProperty(&#x27;--ks-radius&#x27;,design.radius+&#x27;px&#x27;);stage.classList.toggle(&#x27;board&#x27;,board);stage.innerHTML=(board?screens.filter(x=&gt;x.group===s.group):[s]).map(phone).join(&#x27;&#x27;);root.querySelector(&#x27;#ks-board&#x27;).setAttribute(&#x27;aria-pressed&#x27;,String(board));root.querySelector(&#x27;#ks-board&#x27;).textContent=board?&#x27;Focus one screen&#x27;:&#x27;View flow board&#x27;;root.querySelector(&#x27;#ks-position&#x27;).textContent=`${screens.indexOf(s)+1} / ${screens.length} screens · ${s.group}`;root.querySelector(&#x27;#ks-label&#x27;).textContent=s.name;root.querySelector(&#x27;#ks-prev&#x27;).disabled=screens.indexOf(s)===0;root.querySelector(&#x27;#ks-next&#x27;).disabled=screens.indexOf(s)===screens.length-1;root.querySelectorAll(&#x27;h1&#x27;).forEach(x=&gt;x.style.fontSize=design.heading+&#x27;px&#x27;);if(!design.media)root.querySelectorAll(&#x27;.media&#x27;).forEach(x=&gt;x.style.height=&#x27;150px&#x27;);if(globalThis.lucide)lucide.createIcons({attrs:{width:20,height:20}});}
+function go(id){if(screens.some(x=&gt;x.id===id)){selected=id;board=false;render();persist();}}
+root.addEventListener(&#x27;click&#x27;,e=&gt;{const b=e.target.closest(&#x27;[data-go]&#x27;);if(b)go(b.dataset.go);});
+groupSelect.addEventListener(&#x27;change&#x27;,()=&gt;{selected=screens.find(s=&gt;s.group===groupSelect.value).id;render();persist();});screenSelect.addEventListener(&#x27;change&#x27;,()=&gt;go(screenSelect.value));themeSelect.addEventListener(&#x27;change&#x27;,()=&gt;{appearance=themeSelect.value;render();persist();});root.querySelector(&#x27;#ks-board&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;{board=!board;render();persist();});root.querySelector(&#x27;#ks-prev&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;go(screens[Math.max(0,screens.findIndex(x=&gt;x.id===selected)-1)].id));root.querySelector(&#x27;#ks-next&#x27;).addEventListener(&#x27;click&#x27;,()=&gt;go(screens[Math.min(screens.length-1,screens.findIndex(x=&gt;x.id===selected)+1)].id));
+window.addEventListener(&#x27;openai:set_globals&#x27;,e=&gt;{if(e.detail?.globals?.widgetState){applySaved(e.detail.globals.widgetState);render();}});
+render();
+if(globalThis.Tweak){const tweak=new Tweak({container:root,onChange:render});tweak.addSlider(design,&#x27;radius&#x27;,{label:&#x27;Content corner radius&#x27;,min:8,max:28,unit:&#x27;px&#x27;});tweak.addSlider(design,&#x27;heading&#x27;,{label:&#x27;Display type size&#x27;,min:28,max:38,unit:&#x27;px&#x27;});tweak.addToggle(design,&#x27;media&#x27;,{label:&#x27;Spacious demonstration frame&#x27;});}
+})();
+&lt;/script&gt;
+
+&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  if (window.FloatingUIDOM == null) {
+    return;
+  }
+  const { autoUpdate, computePosition, flip, offset, shift, size } =
+    window.FloatingUIDOM;
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+  let lastPointerWasTouch = false;
+  let pinnedByTouch = false;
+
+  const getTrigger = (event) =&gt; {
+    for (const target of event.composedPath()) {
+      if (target?.nodeType === Node.ELEMENT_NODE) {
+        const trigger = target.closest(&quot;[data-tooltip]&quot;);
+        if (trigger) return trigger;
+      }
+    }
+    return null;
+  };
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    pinnedByTouch = false;
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+      updatePosition(trigger, floating);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handlePointer = (event) =&gt; {
+    lastPointerWasTouch =
+      event.type === &quot;pointerdown&quot; &amp;&amp; event.pointerType === &quot;touch&quot;;
+  };
+  const handleTouchClick = (event) =&gt; {
+    const isTouch = event.pointerType === &quot;touch&quot; || lastPointerWasTouch;
+    lastPointerWasTouch = false;
+    if (!isTouch || event.detail === 0) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (
+      trigger == null ||
+      !trigger.isConnected ||
+      getContent(trigger).length === 0 ||
+      (pinnedByTouch &amp;&amp; activeTrigger === trigger)
+    ) {
+      if (pinnedByTouch) {
+        closeTooltip();
+      }
+      return;
+    }
+    openTooltip(trigger);
+    pinnedByTouch = activeTrigger === trigger;
+    window.setTimeout(() =&gt; {
+      if (activeTrigger === trigger &amp;&amp; !trigger.isConnected) {
+        closeTooltip(false);
+      }
+    }, 0);
+  };
+  const handleLeave = (event) =&gt; {
+    if (pinnedByTouch) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    lastPointerWasTouch = false;
+    const trigger = getTrigger(event);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handlers = {
+    pointerover: handlePointerOpen,
+    pointerdown: handlePointer,
+    pointercancel: handlePointer,
+    click: handleTouchClick,
+    pointerout: handleLeave,
+    focusin: handleFocusIn,
+    focusout: handleLeave,
+    keydown: handleKeyDown,
+    contextmenu: handleContextMenu,
+  };
+  const roots = new Map();
+  const handledEvents = new WeakSet();
+  const handleEvent = (event) =&gt; {
+    if (handledEvents.has(event)) return;
+    handledEvents.add(event);
+    handlers[event.type](event);
+  };
+  const discoverRoots = (node) =&gt; {
+    if (node.shadowRoot) listen(node.shadowRoot);
+    for (const element of node.querySelectorAll(&quot;*&quot;)) {
+      if (element.shadowRoot) listen(element.shadowRoot);
+    }
+  };
+  const listen = (root) =&gt; {
+    if (roots.has(root)) return;
+    for (const type of Object.keys(handlers)) root.addEventListener(type, handleEvent);
+    const observer = new window.MutationObserver((records) =&gt; {
+      for (const { addedNodes } of records) {
+        for (const node of addedNodes) {
+          if (node.nodeType === Node.ELEMENT_NODE) discoverRoots(node);
+        }
+      }
+      for (const [root, cleanup] of roots) {
+        if (root.host &amp;&amp; !root.host.isConnected) {
+          cleanup();
+          roots.delete(root);
+        }
+      }
+      if (activeTrigger &amp;&amp; !activeTrigger.isConnected) closeTooltip(false);
+    });
+    observer.observe(root, { childList: true, subtree: true });
+    roots.set(root, () =&gt; {
+      observer.disconnect();
+      for (const type of Object.keys(handlers)) root.removeEventListener(type, handleEvent);
+    });
+    discoverRoots(root);
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    lastPointerWasTouch = false;
+    for (const cleanup of roots.values()) cleanup();
+    roots.clear();
+    tooltip = null;
+  };
+
+  // Events between children of one shadow root never reach the document.
+  listen(document);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-tabs&quot;&gt;
+(() =&gt; {
+  const selector = &#x27;.nav[role=&quot;tablist&quot;] [role=&quot;tab&quot;]&#x27;;
+  const disabled = &#x27;:disabled,[aria-disabled=&quot;true&quot;]&#x27;;
+  const selectTab = (selected) =&gt; {
+    const panelId = selected.getAttribute(&quot;aria-controls&quot;);
+    for (const tab of selected.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;)) {
+      const active = tab === selected;
+      tab.classList.toggle(&quot;active&quot;, active);
+      tab.setAttribute(&quot;aria-selected&quot;, String(active));
+      const id = tab.getAttribute(&quot;aria-controls&quot;);
+      const panel = id &amp;&amp; document.getElementById(id);
+      if (panel != null) {
+        panel.hidden = id !== panelId;
+        if (!panel.hidden &amp;&amp; selected.id) {
+          panel.setAttribute(&quot;aria-labelledby&quot;, selected.id);
+        }
+      }
+    }
+  };
+  const interact = (event) =&gt; {
+    const tab = event.target?.closest?.(selector);
+    if (event.defaultPrevented || tab == null || tab.matches(disabled)) {
+      return;
+    }
+    if (event.type === &quot;click&quot;) {
+      selectTab(tab);
+      return;
+    }
+    const tabs = Array.from(
+      tab.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;),
+    ).filter((candidate) =&gt; !candidate.matches(disabled));
+    const current = tabs.indexOf(tab);
+    let next;
+    if (event.key === &quot;ArrowRight&quot; || event.key === &quot;ArrowDown&quot;) {
+      next = (current + 1) % tabs.length;
+    } else if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowUp&quot;) {
+      next = (current + tabs.length - 1) % tabs.length;
+    } else if (event.key === &quot;Home&quot;) {
+      next = 0;
+    } else if (event.key === &quot;End&quot;) {
+      next = tabs.length - 1;
+    } else {
+      return;
+    }
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next]);
+  };
+
+  for (const list of document.querySelectorAll(&#x27;.nav[role=&quot;tablist&quot;]&#x27;)) {
+    const selected =
+      list.querySelector(&#x27;[role=&quot;tab&quot;][aria-selected=&quot;true&quot;]&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;].active&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;]&#x27;);
+    if (selected != null) {
+      selectTab(selected);
+    }
+  }
+  document.addEventListener(&quot;click&quot;, interact);
+  document.addEventListener(&quot;keydown&quot;, interact);
+  window.addEventListener(&quot;pagehide&quot;, () =&gt; {
+    document.removeEventListener(&quot;click&quot;, interact);
+    document.removeEventListener(&quot;keydown&quot;, interact);
+  }, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-carousel&quot;&gt;
+  (() =&gt; {
+    for (const root of document.querySelectorAll(&quot;.viz-carousel&quot;)) {
+      const panels = Array.from(
+        root.querySelectorAll(&quot;:scope &gt; [data-variant]&quot;),
+      );
+      if (panels.length === 0) {
+        continue;
+      }
+      root.setAttribute(&quot;role&quot;, &quot;group&quot;);
+      panels.forEach((panel, index) =&gt; {
+        panel.hidden = index !== 0;
+        panel.setAttribute(&quot;role&quot;, &quot;group&quot;);
+        if (!panel.hasAttribute(&quot;aria-label&quot;)) {
+          panel.setAttribute(&quot;aria-label&quot;, panel.dataset.variant);
+        }
+      });
+      root.dataset.activeVariant = panels[0].dataset.variant;
+      if (panels.length === 1) {
+        continue;
+      }
+
+      const controls = document.createElement(&quot;div&quot;);
+      controls.className = &quot;viz-carousel-controls&quot;;
+      // Portable copy of the settings dropdown&#x27;s legacy glyph; no 14px icon-package preset matches it.
+      // https://github.com/openai/openai/blob/master/codex/codex-apps/webview/src/icons/chevron.svg
+      controls.innerHTML = `
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-previous cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+      &lt;details class=&quot;viz-carousel-picker&quot;&gt;
+        &lt;summary class=&quot;cursor-interaction&quot;&gt;
+          &lt;span class=&quot;viz-carousel-count tabular-nums&quot;&gt;&lt;/span&gt;
+          &lt;span class=&quot;viz-carousel-name&quot;&gt;&lt;/span&gt;
+          &lt;svg class=&quot;viz-carousel-caret&quot; width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 20 21&quot; fill=&quot;none&quot; aria-hidden=&quot;true&quot; focusable=&quot;false&quot;&gt;
+            &lt;path d=&quot;M15.2793 7.71101C15.539 7.45131 15.961 7.45131 16.2207 7.71101C16.4804 7.97071 16.4804 8.39272 16.2207 8.65242L10.4707 14.4024C10.211 14.6621 9.78902 14.6621 9.52932 14.4024L3.77932 8.65242L3.69436 8.54792C3.52385 8.28979 3.55205 7.93828 3.77932 7.71101C4.00659 7.48374 4.3581 7.45554 4.61623 7.62605L4.72073 7.71101L10 12.9903L15.2793 7.71101Z&quot; fill=&quot;currentColor&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;0.6&quot; /&gt;
+          &lt;/svg&gt;
+        &lt;/summary&gt;
+        &lt;div class=&quot;viz-carousel-options&quot;&gt;&lt;/div&gt;
+      &lt;/details&gt;
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-next cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;`;
+      const previous = controls.querySelector(&quot;.viz-carousel-previous&quot;);
+      const next = controls.querySelector(&quot;.viz-carousel-next&quot;);
+      const picker = controls.querySelector(&quot;.viz-carousel-picker&quot;);
+      const summary = picker.querySelector(&quot;summary&quot;);
+      const count = controls.querySelector(&quot;.viz-carousel-count&quot;);
+      const name = controls.querySelector(&quot;.viz-carousel-name&quot;);
+      const options = controls.querySelector(&quot;.viz-carousel-options&quot;);
+      const status = document.createElement(&quot;span&quot;);
+      status.className = &quot;sr-only&quot;;
+      status.setAttribute(&quot;role&quot;, &quot;status&quot;);
+      status.setAttribute(&quot;aria-live&quot;, &quot;polite&quot;);
+      status.setAttribute(&quot;aria-atomic&quot;, &quot;true&quot;);
+      previous.setAttribute(
+        &quot;aria-label&quot;,
+        root.dataset.previousLabel ?? &quot;Previous variant&quot;,
+      );
+      next.setAttribute(&quot;aria-label&quot;, root.dataset.nextLabel ?? &quot;Next variant&quot;);
+
+      let active = 0;
+      const choices = panels.map((panel, index) =&gt; {
+        const choice = document.createElement(&quot;button&quot;);
+        choice.type = &quot;button&quot;;
+        choice.className = &quot;cursor-interaction&quot;;
+        choice.textContent = panel.dataset.variant;
+        choice.addEventListener(&quot;click&quot;, () =&gt; {
+          select(index);
+          summary.focus();
+        });
+        options.appendChild(choice);
+        return choice;
+      });
+      const select = (index) =&gt; {
+        const changed = active !== index;
+        active = index;
+        panels.forEach((panel, position) =&gt; {
+          panel.hidden = position !== active;
+          choices[position].setAttribute(
+            &quot;aria-current&quot;,
+            String(position === active),
+          );
+        });
+        root.dataset.activeVariant = panels[active].dataset.variant;
+        count.textContent = `${active + 1} / ${panels.length}`;
+        name.textContent = panels[active].dataset.variant;
+        picker.open = false;
+        if (changed) {
+          status.textContent = `${count.textContent}: ${name.textContent}`;
+        }
+      };
+      previous.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + panels.length - 1) % panels.length),
+      );
+      next.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + 1) % panels.length),
+      );
+      picker.addEventListener(&quot;keydown&quot;, (event) =&gt; {
+        if (event.key === &quot;Escape&quot; &amp;&amp; picker.open) {
+          event.preventDefault();
+          picker.open = false;
+          summary.focus();
+        }
+      });
+      const dismiss = (event) =&gt; {
+        if (!picker.contains(event.target)) {
+          picker.open = false;
+        }
+      };
+      const sizePicker = () =&gt; {
+        root.style.setProperty(
+          &quot;--viz-carousel-picker-height&quot;,
+          `${picker.open ? options.offsetHeight : 0}px`,
+        );
+      };
+      picker.addEventListener(&quot;toggle&quot;, sizePicker);
+      window.addEventListener(&quot;resize&quot;, sizePicker);
+      document.addEventListener(&quot;pointerdown&quot;, dismiss);
+      window.addEventListener(
+        &quot;pagehide&quot;,
+        () =&gt; {
+          document.removeEventListener(&quot;pointerdown&quot;, dismiss);
+          window.removeEventListener(&quot;resize&quot;, sizePicker);
+        },
+        { once: true },
+      );
+      root.append(controls, status);
+      select(0);
+    }
+  })();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+<script>(() => {
+  const frame = document.getElementById("codex-visualization");
+  if (!(frame instanceof HTMLIFrameElement)) {
+    return;
+  }
+  let viewportHeight = globalThis.innerHeight;
+  const storageKey = `codex:visualization-widget-state-v2:${JSON.stringify([
+    globalThis.location.pathname,
+    globalThis.location.search,
+  ])}`;
+  const parseState = (serializedState) => {
+    if (
+      typeof serializedState !== "string" ||
+      new TextEncoder().encode(serializedState).length > 16 * 1024
+    ) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    /** @type {unknown} */
+    const state = JSON.parse(serializedState);
+    if (
+      state == null ||
+      typeof state !== "object" ||
+      Array.isArray(state) ||
+      ("imageIds" in state &&
+        (!Array.isArray(state.imageIds) || state.imageIds.length > 0))
+    ) {
+      throw new TypeError("Widget state must be a JSON object");
+    }
+    const storedState = { modelContent: null, privateContent: null, ...state };
+    const canonicalState = JSON.stringify(
+      storedState,
+      (_key, /** @type {unknown} */ value) => {
+        if (typeof value === "number" && !Number.isFinite(value)) {
+          throw new TypeError("Widget state must contain finite numbers");
+        }
+        return value;
+      },
+    );
+    if (new TextEncoder().encode(canonicalState).length > 16 * 1024) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    return storedState;
+  };
+  let storage = null;
+  let state = null;
+  try {
+    const localStorage = globalThis.localStorage;
+    const probeKey = `${storageKey}:probe`;
+    localStorage.setItem(probeKey, "1");
+    localStorage.removeItem(probeKey);
+    storage = localStorage;
+    const savedState = storage.getItem(storageKey);
+    if (savedState != null) {
+      try {
+        state = parseState(savedState);
+      } catch {
+        // Invalid saved state does not disable future writes.
+      }
+    }
+  } catch {
+    storage = null;
+  }
+  const initialGlobals = {
+    widgetState: state,
+    statePersistence: storage == null ? "none" : "local",
+  };
+
+  const channel = new MessageChannel();
+  channel.port1.addEventListener("message", (event) => {
+    const data = event.data;
+    if (typeof data !== "object" || data == null) {
+      return;
+    }
+    if (data.type === "widget-state-write") {
+      if (!Number.isSafeInteger(data.id) || data.id <= 0) {
+        return;
+      }
+      let ok = false;
+      try {
+        if (storage != null) {
+          const state = parseState(data.state);
+          storage.setItem(storageKey, JSON.stringify(state));
+          ok = true;
+        }
+      } catch {
+        // Storage denial, quota limits, and invalid state return a failed receipt.
+      }
+      channel.port1.postMessage({
+        type: "widget-state-result",
+        id: data.id,
+        ok,
+      });
+      return;
+    }
+    if (data.type === "height") {
+      const height = data.height;
+      if (
+        typeof height === "number" &&
+        Number.isFinite(height) &&
+        height >= 0 &&
+        height <= 10_000
+      ) {
+        frame.style.height = Math.ceil(height) + "px";
+      }
+      return;
+    }
+    if (data.type === "scroll-to") {
+      const top = data.top;
+      if (
+        typeof top === "number" &&
+        Number.isFinite(top) &&
+        top >= 0 &&
+        globalThis.navigator.userActivation?.isActive === true
+      ) {
+        globalThis.scrollTo({
+          top: Math.ceil(
+            globalThis.scrollY + frame.getBoundingClientRect().top + top,
+          ),
+        });
+      }
+      return;
+    }
+    if (data.type === "open-external") {
+      const rawHref = data.href;
+      if (typeof rawHref !== "string") {
+        return;
+      }
+      let href;
+      try {
+        const url = new URL(rawHref, document.baseURI);
+        if (url.protocol !== "https:") {
+          return;
+        }
+        href = url.href;
+      } catch {
+        return;
+      }
+      if (globalThis.navigator.userActivation?.isActive === true) {
+        const anchor = document.createElement("a");
+        anchor.href = href;
+        anchor.rel = "noopener noreferrer";
+        anchor.target = "_blank";
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+      }
+      return;
+    }
+    if (data.type === "follow-up") {
+      const prompt = data.prompt;
+      if (
+        typeof prompt !== "string" ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      const title = data.title;
+      globalThis.prompt(typeof title === "string" ? title : prompt, prompt);
+    }
+  });
+  channel.port1.start();
+  const srcdoc = frame.dataset.srcdoc;
+  if (srcdoc == null) {
+    return;
+  }
+  globalThis.addEventListener("resize", () => {
+    const height = Number.parseFloat(frame.style.height);
+    if (!Number.isFinite(height) || height <= viewportHeight) {
+      frame.style.removeProperty("height");
+    }
+    viewportHeight = globalThis.innerHeight;
+    channel.port1.postMessage({ type: "measure" });
+  });
+  frame.addEventListener(
+    "load",
+    () => {
+      frame.contentWindow?.postMessage(
+        { type: "codex-visualization-initialize" },
+        "*",
+        [channel.port2],
+      );
+    },
+    { once: true },
+  );
+  // Match the trusted bootstrap element, not the same text in an authored title.
+  frame.srcdoc = srcdoc.replace(
+    '<script type="application/json" id="codex-visualization-widget-state">__CODEX_VISUALIZATION_WIDGET_STATE__<\/script>',
+    () =>
+      '<script type="application/json" id="codex-visualization-widget-state">' +
+      JSON.stringify(initialGlobals).replaceAll("<", "\\u003c") +
+      "<\/script>",
+  );
+  delete frame.dataset.srcdoc;
+})();
+</script>
+</body>
+</html>
