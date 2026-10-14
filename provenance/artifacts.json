@@ -37,6 +37,12 @@
       "message": "feat(canvas): introduce interactive v1 design preview",
       "date": "2026-10-14T18:21:03-05:00",
       "anchor": "outputs/lucide.js"
+    },
+    {
+      "number": 7,
+      "message": "build(canvas): automate v1 export generation",
+      "date": "2026-10-14T18:21:37-05:00",
+      "anchor": "outputs/kineo-export.html"
     }
   ],
   "artifacts": [
@@ -1056,6 +1062,33 @@
       "modifiedAt": "2026-10-14T18:21:03.162694-05:00",
       "mtimeNs": "1792020063162694095",
       "sha256": "fde878a4f7aebe548b071eaaf343d898f66d275e93970abe95d8ca5fda290b51"
+    },
+    {
+      "commit": 7,
+      "source": "outputs/export-kineo-v1.cjs",
+      "destination": "scripts/export-kineo-v1.cjs",
+      "bytes": 3224,
+      "modifiedAt": "2026-10-14T18:19:36.019834-05:00",
+      "mtimeNs": "1792019976019833840",
+      "sha256": "dd5efe911ede90b2e4561f696512a5c292fe0dfd9278ce3eb622f32b941d203c"
+    },
+    {
+      "commit": 7,
+      "source": "outputs/build-kineo-export.cjs",
+      "destination": "scripts/build-kineo-export.cjs",
+      "bytes": 4339,
+      "modifiedAt": "2026-10-14T18:21:24.844085-05:00",
+      "mtimeNs": "1792020084844085196",
+      "sha256": "6ffd0864b88a88cee138f82bcd3cf97c02a4d13f43f0d27fc4655625a317fa8f"
+    },
+    {
+      "commit": 7,
+      "source": "outputs/kineo-export.html",
+      "destination": "canvas/kineo-export.html",
+      "bytes": 65570,
+      "modifiedAt": "2026-10-14T18:21:37.974782-05:00",
+      "mtimeNs": "1792020097974781397",
+      "sha256": "b968c50ce6b437eaac3b179ffa9644ab7346196186eb299aa23c8a3ec7048c2c"
     }
   ]
 }
