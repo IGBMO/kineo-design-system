@@ -43,6 +43,12 @@
       "message": "build(canvas): automate v1 export generation",
       "date": "2026-10-14T18:21:37-05:00",
       "anchor": "outputs/kineo-export.html"
+    },
+    {
+      "number": 8,
+      "message": "test(canvas): add three-direction token and geometry verifier",
+      "date": "2026-10-17T00:29:03-05:00",
+      "anchor": "outputs/verify-kineo-pass3a.cjs"
     }
   ],
   "artifacts": [
@@ -1089,6 +1095,15 @@
       "modifiedAt": "2026-10-14T18:21:37.974782-05:00",
       "mtimeNs": "1792020097974781397",
       "sha256": "b968c50ce6b437eaac3b179ffa9644ab7346196186eb299aa23c8a3ec7048c2c"
+    },
+    {
+      "commit": 8,
+      "source": "outputs/verify-kineo-pass3a.cjs",
+      "destination": "verifiers/verify-kineo-pass3a.cjs",
+      "bytes": 8074,
+      "modifiedAt": "2026-10-17T00:29:03.611217-05:00",
+      "mtimeNs": "1792214943611216573",
+      "sha256": "bb94d578c5b49a1d5d5d7027bfbcb145723dbc515daeaf0c58951965aa443a4a"
     }
   ]
 }
