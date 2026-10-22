@@ -1,0 +1,1372 @@
+{
+  "result": "PASS — source/state/math only",
+  "screens": 82,
+  "collections": 10,
+  "compositions": 2952,
+  "contrastPairs": 150,
+  "minText": 4.861824022370067,
+  "minUI": 4.861824022370067,
+  "production": {
+    "files": 338,
+    "digest": "86315c4d862f6ecc61fa8866c410774c213114f5674af4142905399dc9de15c1",
+    "status": " M apps/mobile/src/ui/theme/tokens.ts\n?? docs/reviews/V1_1_DESIGN_CRITIQUE_AND_SPEC.md\n"
+  },
+  "contrast": [
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "ink / bg",
+      "fg": "#142A21",
+      "bg": "#F7F6F1",
+      "min": 4.5,
+      "ratio": 14.033866999937093
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "ink / surface",
+      "fg": "#142A21",
+      "bg": "#FFFFFF",
+      "min": 4.5,
+      "ratio": 15.18557500748209
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "ink / soft",
+      "fg": "#142A21",
+      "bg": "#EDF2EB",
+      "min": 4.5,
+      "ratio": 13.378772847818556
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "muted / bg",
+      "fg": "#52675C",
+      "bg": "#F7F6F1",
+      "min": 4.5,
+      "ratio": 5.6197565090309265
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "muted / surface",
+      "fg": "#52675C",
+      "bg": "#FFFFFF",
+      "min": 4.5,
+      "ratio": 6.08094932010239
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "muted / soft",
+      "fg": "#52675C",
+      "bg": "#EDF2EB",
+      "min": 4.5,
+      "ratio": 5.357428981955692
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "link / bg",
+      "fg": "#235C4B",
+      "bg": "#F7F6F1",
+      "min": 4.5,
+      "ratio": 7.177464031718926
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "link / surface",
+      "fg": "#235C4B",
+      "bg": "#FFFFFF",
+      "min": 4.5,
+      "ratio": 7.766492187624489
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "link / soft",
+      "fg": "#235C4B",
+      "bg": "#EDF2EB",
+      "min": 4.5,
+      "ratio": 6.842423467757383
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "on / action",
+      "fg": "#FFFFFF",
+      "bg": "#1D463B",
+      "min": 4.5,
+      "ratio": 10.545032082505214
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "safety / safety-soft",
+      "fg": "#8A431E",
+      "bg": "#FFF3E7",
+      "min": 4.5,
+      "ratio": 6.62453186657145
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "safety / bg",
+      "fg": "#8A431E",
+      "bg": "#F7F6F1",
+      "min": 4.5,
+      "ratio": 6.686956163919416
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "warnink / warn",
+      "fg": "#713C19",
+      "bg": "#FFF1DE",
+      "min": 4.5,
+      "ratio": 7.995225486838824
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "red / bg",
+      "fg": "#A43D3D",
+      "bg": "#F7F6F1",
+      "min": 4.5,
+      "ratio": 5.857247653072248
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "red / surface",
+      "fg": "#A43D3D",
+      "bg": "#FFFFFF",
+      "min": 4.5,
+      "ratio": 6.337930491540625
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "muted / soft",
+      "fg": "#52675C",
+      "bg": "#EDF2EB",
+      "min": 3,
+      "ratio": 5.357428981955692
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "muted / surface",
+      "fg": "#52675C",
+      "bg": "#FFFFFF",
+      "min": 3,
+      "ratio": 6.08094932010239
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "selection / soft",
+      "fg": "#1D463B",
+      "bg": "#EDF2EB",
+      "min": 3,
+      "ratio": 9.290368579081461
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "selection / surface",
+      "fg": "#1D463B",
+      "bg": "#FFFFFF",
+      "min": 3,
+      "ratio": 10.545032082505214
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "safety / warn",
+      "fg": "#8A431E",
+      "bg": "#FFF1DE",
+      "min": 4.5,
+      "ratio": 6.508333927305629
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "ink / bg",
+      "fg": "#142A21",
+      "bg": "#F7F6F1",
+      "min": 3,
+      "ratio": 14.033866999937093
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "ink / soft",
+      "fg": "#142A21",
+      "bg": "#EDF2EB",
+      "min": 3,
+      "ratio": 13.378772847818556
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": "ink / surface",
+      "fg": "#142A21",
+      "bg": "#FFFFFF",
+      "min": 3,
+      "ratio": 15.18557500748209
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": ".hero",
+      "fg": "#FFFFFF",
+      "bg": "#1D463B",
+      "min": 4.5,
+      "ratio": 10.545032082505214
+    },
+    {
+      "direction": "tactile",
+      "theme": "light",
+      "pair": ".hero .btn",
+      "fg": "#122118",
+      "bg": "#C7F36A",
+      "min": 4.5,
+      "ratio": 13.097821180630664
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "ink / bg",
+      "fg": "#F3F7F2",
+      "bg": "#0B130F",
+      "min": 4.5,
+      "ratio": 17.408073147185803
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "ink / surface",
+      "fg": "#F3F7F2",
+      "bg": "#192A22",
+      "min": 4.5,
+      "ratio": 13.898781690171312
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "ink / soft",
+      "fg": "#F3F7F2",
+      "bg": "#13201A",
+      "min": 4.5,
+      "ratio": 15.527731585007107
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "muted / bg",
+      "fg": "#B8C9BC",
+      "bg": "#0B130F",
+      "min": 4.5,
+      "ratio": 10.876023069514284
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "muted / surface",
+      "fg": "#B8C9BC",
+      "bg": "#192A22",
+      "min": 4.5,
+      "ratio": 8.683526833920908
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "muted / soft",
+      "fg": "#B8C9BC",
+      "bg": "#13201A",
+      "min": 4.5,
+      "ratio": 9.701244101393502
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "link / bg",
+      "fg": "#A9C9B7",
+      "bg": "#0B130F",
+      "min": 4.5,
+      "ratio": 10.5229196882551
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "link / surface",
+      "fg": "#A9C9B7",
+      "bg": "#192A22",
+      "min": 4.5,
+      "ratio": 8.40160552254498
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "link / soft",
+      "fg": "#A9C9B7",
+      "bg": "#13201A",
+      "min": 4.5,
+      "ratio": 9.386281355109467
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "on / action",
+      "fg": "#122118",
+      "bg": "#C7F36A",
+      "min": 4.5,
+      "ratio": 13.097821180630664
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "safety / safety-soft",
+      "fg": "#FFD19B",
+      "bg": "#2C2119",
+      "min": 4.5,
+      "ratio": 11.08969853872912
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "safety / bg",
+      "fg": "#FFD19B",
+      "bg": "#0B130F",
+      "min": 4.5,
+      "ratio": 13.322994268453032
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "warnink / warn",
+      "fg": "#FFE0B1",
+      "bg": "#342619",
+      "min": 4.5,
+      "ratio": 11.51407331682164
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "red / bg",
+      "fg": "#FFB6A4",
+      "bg": "#0B130F",
+      "min": 4.5,
+      "ratio": 11.199418141793153
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "red / surface",
+      "fg": "#FFB6A4",
+      "bg": "#192A22",
+      "min": 4.5,
+      "ratio": 8.941728730895807
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "muted / soft",
+      "fg": "#B8C9BC",
+      "bg": "#13201A",
+      "min": 3,
+      "ratio": 9.701244101393502
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "muted / surface",
+      "fg": "#B8C9BC",
+      "bg": "#192A22",
+      "min": 3,
+      "ratio": 8.683526833920908
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "selection / soft",
+      "fg": "#C7F36A",
+      "bg": "#13201A",
+      "min": 3,
+      "ratio": 13.173746345862597
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "selection / surface",
+      "fg": "#C7F36A",
+      "bg": "#192A22",
+      "min": 3,
+      "ratio": 11.79174327560045
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "safety / warn",
+      "fg": "#FFD19B",
+      "bg": "#342619",
+      "min": 4.5,
+      "ratio": 10.328771192528576
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "ink / bg",
+      "fg": "#F3F7F2",
+      "bg": "#0B130F",
+      "min": 3,
+      "ratio": 17.408073147185803
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "ink / soft",
+      "fg": "#F3F7F2",
+      "bg": "#13201A",
+      "min": 3,
+      "ratio": 15.527731585007107
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": "ink / surface",
+      "fg": "#F3F7F2",
+      "bg": "#192A22",
+      "min": 3,
+      "ratio": 13.898781690171312
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": ".hero",
+      "fg": "#F3F7F2",
+      "bg": "#192A22",
+      "min": 4.5,
+      "ratio": 13.898781690171312
+    },
+    {
+      "direction": "tactile",
+      "theme": "dark",
+      "pair": ".hero .btn",
+      "fg": "#122118",
+      "bg": "#C7F36A",
+      "min": 4.5,
+      "ratio": 13.097821180630664
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "ink / bg",
+      "fg": "#24372D",
+      "bg": "#F7F4ED",
+      "min": 4.5,
+      "ratio": 11.521155731015353
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "ink / surface",
+      "fg": "#24372D",
+      "bg": "#FFFEF9",
+      "min": 4.5,
+      "ratio": 12.532764898829512
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "ink / soft",
+      "fg": "#24372D",
+      "bg": "#EAEDE2",
+      "min": 4.5,
+      "ratio": 10.672868068451136
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "muted / bg",
+      "fg": "#576557",
+      "bg": "#F7F4ED",
+      "min": 4.5,
+      "ratio": 5.615764036934444
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "muted / surface",
+      "fg": "#576557",
+      "bg": "#FFFEF9",
+      "min": 4.5,
+      "ratio": 6.108853316923135
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "muted / soft",
+      "fg": "#576557",
+      "bg": "#EAEDE2",
+      "min": 4.5,
+      "ratio": 5.202282658883192
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "link / bg",
+      "fg": "#285347",
+      "bg": "#F7F4ED",
+      "min": 4.5,
+      "ratio": 7.904855270979467
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "link / surface",
+      "fg": "#285347",
+      "bg": "#FFFEF9",
+      "min": 4.5,
+      "ratio": 8.59893703231177
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "link / soft",
+      "fg": "#285347",
+      "bg": "#EAEDE2",
+      "min": 4.5,
+      "ratio": 7.3228310923915565
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "on / action",
+      "fg": "#FFFFFF",
+      "bg": "#285347",
+      "min": 4.5,
+      "ratio": 8.683023833643187
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "safety / safety-soft",
+      "fg": "#8A431E",
+      "bg": "#FFF3E7",
+      "min": 4.5,
+      "ratio": 6.62453186657145
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "safety / bg",
+      "fg": "#8A431E",
+      "bg": "#F7F4ED",
+      "min": 4.5,
+      "ratio": 6.587267363728382
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "warnink / warn",
+      "fg": "#713C19",
+      "bg": "#FFF1DE",
+      "min": 4.5,
+      "ratio": 7.995225486838824
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "red / bg",
+      "fg": "#A43D3D",
+      "bg": "#F7F4ED",
+      "min": 4.5,
+      "ratio": 5.7699281048887165
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "red / surface",
+      "fg": "#A43D3D",
+      "bg": "#FFFEF9",
+      "min": 4.5,
+      "ratio": 6.27655368176733
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "muted / soft",
+      "fg": "#576557",
+      "bg": "#EAEDE2",
+      "min": 3,
+      "ratio": 5.202282658883192
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "muted / surface",
+      "fg": "#576557",
+      "bg": "#FFFEF9",
+      "min": 3,
+      "ratio": 6.108853316923135
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "selection / soft",
+      "fg": "#1D463B",
+      "bg": "#EAEDE2",
+      "min": 3,
+      "ratio": 8.893156380020695
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "selection / surface",
+      "fg": "#1D463B",
+      "bg": "#FFFEF9",
+      "min": 3,
+      "ratio": 10.442913507830866
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "safety / warn",
+      "fg": "#8A431E",
+      "bg": "#FFF1DE",
+      "min": 4.5,
+      "ratio": 6.508333927305629
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "ink / bg",
+      "fg": "#24372D",
+      "bg": "#F7F4ED",
+      "min": 3,
+      "ratio": 11.521155731015353
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "ink / soft",
+      "fg": "#24372D",
+      "bg": "#EAEDE2",
+      "min": 3,
+      "ratio": 10.672868068451136
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": "ink / surface",
+      "fg": "#24372D",
+      "bg": "#FFFEF9",
+      "min": 3,
+      "ratio": 12.532764898829512
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": ".hero",
+      "fg": "#24372D",
+      "bg": "#EAEDE2",
+      "min": 4.5,
+      "ratio": 10.672868068451136
+    },
+    {
+      "direction": "editorial",
+      "theme": "light",
+      "pair": ".hero .btn",
+      "fg": "#FFFFFF",
+      "bg": "#285347",
+      "min": 4.5,
+      "ratio": 8.683023833643187
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "ink / bg",
+      "fg": "#F3F0E6",
+      "bg": "#171C18",
+      "min": 4.5,
+      "ratio": 15.14951163155122
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "ink / surface",
+      "fg": "#F3F0E6",
+      "bg": "#273129",
+      "min": 4.5,
+      "ratio": 11.824264794195058
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "ink / soft",
+      "fg": "#F3F0E6",
+      "bg": "#202820",
+      "min": 4.5,
+      "ratio": 13.290341229961227
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "muted / bg",
+      "fg": "#BFC8B9",
+      "bg": "#171C18",
+      "min": 4.5,
+      "ratio": 10.016707962589276
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "muted / surface",
+      "fg": "#BFC8B9",
+      "bg": "#273129",
+      "min": 4.5,
+      "ratio": 7.818087486669041
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "muted / soft",
+      "fg": "#BFC8B9",
+      "bg": "#202820",
+      "min": 4.5,
+      "ratio": 8.787442794289595
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "link / bg",
+      "fg": "#B8D0BC",
+      "bg": "#171C18",
+      "min": 4.5,
+      "ratio": 10.517683372978126
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "link / surface",
+      "fg": "#B8D0BC",
+      "bg": "#273129",
+      "min": 4.5,
+      "ratio": 8.209101141226812
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "link / soft",
+      "fg": "#B8D0BC",
+      "bg": "#202820",
+      "min": 4.5,
+      "ratio": 9.226937763752575
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "on / action",
+      "fg": "#122118",
+      "bg": "#C7F36A",
+      "min": 4.5,
+      "ratio": 13.097821180630664
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "safety / safety-soft",
+      "fg": "#FFD19B",
+      "bg": "#2C2119",
+      "min": 4.5,
+      "ratio": 11.08969853872912
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "safety / bg",
+      "fg": "#FFD19B",
+      "bg": "#171C18",
+      "min": 4.5,
+      "ratio": 12.21125176447069
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "warnink / warn",
+      "fg": "#FFE0B1",
+      "bg": "#342619",
+      "min": 4.5,
+      "ratio": 11.51407331682164
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "red / bg",
+      "fg": "#FFB6A4",
+      "bg": "#171C18",
+      "min": 4.5,
+      "ratio": 10.264878284068807
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "red / surface",
+      "fg": "#FFB6A4",
+      "bg": "#273129",
+      "min": 4.5,
+      "ratio": 8.011785585102992
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "muted / soft",
+      "fg": "#BFC8B9",
+      "bg": "#202820",
+      "min": 3,
+      "ratio": 8.787442794289595
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "muted / surface",
+      "fg": "#BFC8B9",
+      "bg": "#273129",
+      "min": 3,
+      "ratio": 7.818087486669041
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "selection / soft",
+      "fg": "#C7F36A",
+      "bg": "#202820",
+      "min": 3,
+      "ratio": 11.875388539825954
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "selection / surface",
+      "fg": "#C7F36A",
+      "bg": "#273129",
+      "min": 3,
+      "ratio": 10.565397546926727
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "safety / warn",
+      "fg": "#FFD19B",
+      "bg": "#342619",
+      "min": 4.5,
+      "ratio": 10.328771192528576
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "ink / bg",
+      "fg": "#F3F0E6",
+      "bg": "#171C18",
+      "min": 3,
+      "ratio": 15.14951163155122
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "ink / soft",
+      "fg": "#F3F0E6",
+      "bg": "#202820",
+      "min": 3,
+      "ratio": 13.290341229961227
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": "ink / surface",
+      "fg": "#F3F0E6",
+      "bg": "#273129",
+      "min": 3,
+      "ratio": 11.824264794195058
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": ".hero",
+      "fg": "#F3F0E6",
+      "bg": "#202820",
+      "min": 4.5,
+      "ratio": 13.290341229961227
+    },
+    {
+      "direction": "editorial",
+      "theme": "dark",
+      "pair": ".hero .btn",
+      "fg": "#122118",
+      "bg": "#C7F36A",
+      "min": 4.5,
+      "ratio": 13.097821180630664
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "ink / bg",
+      "fg": "#142A21",
+      "bg": "#DCE6D5",
+      "min": 4.5,
+      "ratio": 11.803294606012587
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "ink / surface",
+      "fg": "#142A21",
+      "bg": "#F2F5ED",
+      "min": 4.5,
+      "ratio": 13.782208885459843
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "ink / soft",
+      "fg": "#142A21",
+      "bg": "#C5D6BD",
+      "min": 4.5,
+      "ratio": 9.926676518772148
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "muted / bg",
+      "fg": "#435B46",
+      "bg": "#DCE6D5",
+      "min": 4.5,
+      "ratio": 5.780942005121487
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "muted / surface",
+      "fg": "#435B46",
+      "bg": "#F2F5ED",
+      "min": 4.5,
+      "ratio": 6.7501619614516315
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "muted / soft",
+      "fg": "#435B46",
+      "bg": "#C5D6BD",
+      "min": 4.5,
+      "ratio": 4.861824022370067
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "link / bg",
+      "fg": "#234E37",
+      "bg": "#DCE6D5",
+      "min": 4.5,
+      "ratio": 7.364538811759372
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "link / surface",
+      "fg": "#234E37",
+      "bg": "#F2F5ED",
+      "min": 4.5,
+      "ratio": 8.599261107745297
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "link / soft",
+      "fg": "#234E37",
+      "bg": "#C5D6BD",
+      "min": 4.5,
+      "ratio": 6.193643125457367
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "on / action",
+      "fg": "#FFFFFF",
+      "bg": "#142A21",
+      "min": 4.5,
+      "ratio": 15.18557500748209
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "safety / safety-soft",
+      "fg": "#8A431E",
+      "bg": "#FFF3E7",
+      "min": 4.5,
+      "ratio": 6.62453186657145
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "safety / bg",
+      "fg": "#8A431E",
+      "bg": "#DCE6D5",
+      "min": 4.5,
+      "ratio": 5.6241172600956295
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "warnink / warn",
+      "fg": "#713C19",
+      "bg": "#FFF1DE",
+      "min": 4.5,
+      "ratio": 7.995225486838824
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "red / bg",
+      "fg": "#A43D3D",
+      "bg": "#DCE6D5",
+      "min": 4.5,
+      "ratio": 4.926284368370988
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "red / surface",
+      "fg": "#A43D3D",
+      "bg": "#F2F5ED",
+      "min": 4.5,
+      "ratio": 5.752214314762496
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "muted / soft",
+      "fg": "#435B46",
+      "bg": "#C5D6BD",
+      "min": 3,
+      "ratio": 4.861824022370067
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "muted / surface",
+      "fg": "#435B46",
+      "bg": "#F2F5ED",
+      "min": 3,
+      "ratio": 6.7501619614516315
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "selection / soft",
+      "fg": "#1D463B",
+      "bg": "#C5D6BD",
+      "min": 3,
+      "ratio": 6.893194515948718
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "selection / surface",
+      "fg": "#1D463B",
+      "bg": "#F2F5ED",
+      "min": 3,
+      "ratio": 9.570519048067325
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "safety / warn",
+      "fg": "#8A431E",
+      "bg": "#FFF1DE",
+      "min": 4.5,
+      "ratio": 6.508333927305629
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "ink / bg",
+      "fg": "#142A21",
+      "bg": "#DCE6D5",
+      "min": 3,
+      "ratio": 11.803294606012587
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "ink / soft",
+      "fg": "#142A21",
+      "bg": "#C5D6BD",
+      "min": 3,
+      "ratio": 9.926676518772148
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": "ink / surface",
+      "fg": "#142A21",
+      "bg": "#F2F5ED",
+      "min": 3,
+      "ratio": 13.782208885459843
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": ".hero",
+      "fg": "#F2F5ED",
+      "bg": "#142A21",
+      "min": 4.5,
+      "ratio": 13.782208885459843
+    },
+    {
+      "direction": "sculptural",
+      "theme": "light",
+      "pair": ".hero .btn",
+      "fg": "#142A21",
+      "bg": "#DCE6D5",
+      "min": 4.5,
+      "ratio": 11.803294606012587
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "ink / bg",
+      "fg": "#F1F6EB",
+      "bg": "#0B130F",
+      "min": 4.5,
+      "ratio": 17.1609971070125
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "ink / surface",
+      "fg": "#F1F6EB",
+      "bg": "#192A22",
+      "min": 4.5,
+      "ratio": 13.701513680426311
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "ink / soft",
+      "fg": "#F1F6EB",
+      "bg": "#23392B",
+      "min": 4.5,
+      "ratio": 11.304148726150258
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "muted / bg",
+      "fg": "#B9CCB6",
+      "bg": "#0B130F",
+      "min": 4.5,
+      "ratio": 11.106296691573583
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "muted / surface",
+      "fg": "#B9CCB6",
+      "bg": "#192A22",
+      "min": 4.5,
+      "ratio": 8.867379623080668
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "muted / soft",
+      "fg": "#B9CCB6",
+      "bg": "#23392B",
+      "min": 4.5,
+      "ratio": 7.315847023072801
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "link / bg",
+      "fg": "#BAD1B9",
+      "bg": "#0B130F",
+      "min": 4.5,
+      "ratio": 11.584705173320343
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "link / surface",
+      "fg": "#BAD1B9",
+      "bg": "#192A22",
+      "min": 4.5,
+      "ratio": 9.249345794195904
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "link / soft",
+      "fg": "#BAD1B9",
+      "bg": "#23392B",
+      "min": 4.5,
+      "ratio": 7.630980263629507
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "on / action",
+      "fg": "#122118",
+      "bg": "#C7F36A",
+      "min": 4.5,
+      "ratio": 13.097821180630664
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "safety / safety-soft",
+      "fg": "#FFD19B",
+      "bg": "#2C2119",
+      "min": 4.5,
+      "ratio": 11.08969853872912
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "safety / bg",
+      "fg": "#FFD19B",
+      "bg": "#0B130F",
+      "min": 4.5,
+      "ratio": 13.322994268453032
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "warnink / warn",
+      "fg": "#FFE0B1",
+      "bg": "#342619",
+      "min": 4.5,
+      "ratio": 11.51407331682164
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "red / bg",
+      "fg": "#FFB6A4",
+      "bg": "#0B130F",
+      "min": 4.5,
+      "ratio": 11.199418141793153
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "red / surface",
+      "fg": "#FFB6A4",
+      "bg": "#192A22",
+      "min": 4.5,
+      "ratio": 8.941728730895807
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "muted / soft",
+      "fg": "#B9CCB6",
+      "bg": "#23392B",
+      "min": 3,
+      "ratio": 7.315847023072801
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "muted / surface",
+      "fg": "#B9CCB6",
+      "bg": "#192A22",
+      "min": 3,
+      "ratio": 8.867379623080668
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "selection / soft",
+      "fg": "#C7F36A",
+      "bg": "#23392B",
+      "min": 3,
+      "ratio": 9.728532397000265
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "selection / surface",
+      "fg": "#C7F36A",
+      "bg": "#192A22",
+      "min": 3,
+      "ratio": 11.79174327560045
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "safety / warn",
+      "fg": "#FFD19B",
+      "bg": "#342619",
+      "min": 4.5,
+      "ratio": 10.328771192528576
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "ink / bg",
+      "fg": "#F1F6EB",
+      "bg": "#0B130F",
+      "min": 3,
+      "ratio": 17.1609971070125
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "ink / soft",
+      "fg": "#F1F6EB",
+      "bg": "#23392B",
+      "min": 3,
+      "ratio": 11.304148726150258
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": "ink / surface",
+      "fg": "#F1F6EB",
+      "bg": "#192A22",
+      "min": 3,
+      "ratio": 13.701513680426311
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": ".hero",
+      "fg": "#142A21",
+      "bg": "#DCE6D5",
+      "min": 4.5,
+      "ratio": 11.803294606012587
+    },
+    {
+      "direction": "sculptural",
+      "theme": "dark",
+      "pair": ".hero .btn",
+      "fg": "#F2F5ED",
+      "bg": "#142A21",
+      "min": 4.5,
+      "ratio": 13.782208885459843
+    }
+  ],
+  "notVerified": [
+    "Browser overflow, computed targets and rendered compositing",
+    "Keyboard/VoiceOver/device behavior",
+    "PNG export and dimensions",
+    "Visual scores and motion feel"
+  ]
+}

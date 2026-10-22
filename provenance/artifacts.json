@@ -67,6 +67,12 @@
       "message": "feat(motion): specify live pacing and Reanimated choreography",
       "date": "2026-10-21T22:16:04-05:00",
       "anchor": "outputs/kineo-pass4-review.md"
+    },
+    {
+      "number": 12,
+      "message": "test(canvas): audit 82 screens across ten collections",
+      "date": "2026-10-22T12:56:43-05:00",
+      "anchor": "outputs/kineo-pass5-source-results.json"
     }
   ],
   "artifacts": [
@@ -1158,6 +1164,15 @@
       "modifiedAt": "2026-10-21T22:16:04.872595-05:00",
       "mtimeNs": "1792638964872594843",
       "sha256": "41e6b7a12a799e6e38401f01724012d050aa87128b09210300e36c031bf5ffb2"
+    },
+    {
+      "commit": 12,
+      "source": "outputs/kineo-pass5-source-results.json",
+      "destination": "reviews/kineo-pass5-source-results.json",
+      "bytes": 29896,
+      "modifiedAt": "2026-10-22T12:56:43.713958-05:00",
+      "mtimeNs": "1792691803713957609",
+      "sha256": "af84cdfafe181184506cd60881106fd472acf6b453116bd441cc285aefb6c5a4"
     }
   ]
 }
