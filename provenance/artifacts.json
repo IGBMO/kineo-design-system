@@ -61,6 +61,12 @@
       "message": "docs(design): specify flow twins and native choice semantics",
       "date": "2026-10-21T16:01:24-05:00",
       "anchor": "outputs/kineo-pass3c-review.md"
+    },
+    {
+      "number": 11,
+      "message": "feat(motion): specify live pacing and Reanimated choreography",
+      "date": "2026-10-21T22:16:04-05:00",
+      "anchor": "outputs/kineo-pass4-review.md"
     }
   ],
   "artifacts": [
@@ -1134,6 +1140,24 @@
       "modifiedAt": "2026-10-21T16:01:24.033670-05:00",
       "mtimeNs": "1792616484033669806",
       "sha256": "dbd989476e6bb682d302a850357a71b38789921e2110d92620a49d79e97ebdcf"
+    },
+    {
+      "commit": 11,
+      "source": "outputs/kineo-pass4-motion-spec.md",
+      "destination": "specs/kineo-pass4-motion-spec.md",
+      "bytes": 28652,
+      "modifiedAt": "2026-10-21T22:12:48.419959-05:00",
+      "mtimeNs": "1792638768419958841",
+      "sha256": "b46b77fc64d187c4009f92c5de60c0aa14728406f91d48547d770650fea87170"
+    },
+    {
+      "commit": 11,
+      "source": "outputs/kineo-pass4-review.md",
+      "destination": "reviews/kineo-pass4-review.md",
+      "bytes": 14737,
+      "modifiedAt": "2026-10-21T22:16:04.872595-05:00",
+      "mtimeNs": "1792638964872594843",
+      "sha256": "41e6b7a12a799e6e38401f01724012d050aa87128b09210300e36c031bf5ffb2"
     }
   ]
 }
