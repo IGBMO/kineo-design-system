@@ -79,6 +79,12 @@
       "message": "build(canvas): add multi-viewport stress export harness",
       "date": "2026-10-23T14:23:09-05:00",
       "anchor": "outputs/kineo-pass5-source-review-archive.md"
+    },
+    {
+      "number": 14,
+      "message": "test(layout): finalize notice and first-fold clearance evidence",
+      "date": "2026-10-25T17:42:59-05:00",
+      "anchor": "outputs/finalize-kineo-pass5d-evidence.cjs"
     }
   ],
   "artifacts": [
@@ -1206,6 +1212,42 @@
       "modifiedAt": "2026-10-23T09:34:54.768621-05:00",
       "mtimeNs": "1792766094768620638",
       "sha256": "e7fdd7689e1e5545a1251ba3e024e1911cd7e2481c12f016583a7a3d74522e9a"
+    },
+    {
+      "commit": 14,
+      "source": "outputs/finalize-kineo-pass5d-evidence.cjs",
+      "destination": "scripts/finalize-kineo-pass5d-evidence.cjs",
+      "bytes": 2905,
+      "modifiedAt": "2026-10-25T17:42:59.789038-05:00",
+      "mtimeNs": "1792968179789038489",
+      "sha256": "02e7824d88ed0eb9a92b0109c62e2fc16f76bb9ccb24a6678af816da96980d08"
+    },
+    {
+      "commit": 14,
+      "source": "outputs/kineo-pass5d-before/kineo-pass5-review.md",
+      "destination": "reviews/kineo-pass5d-layout-review.md",
+      "bytes": 18589,
+      "modifiedAt": "2026-10-25T17:33:00.359002-05:00",
+      "mtimeNs": "1792967580359001887",
+      "sha256": "8dcf339dca007d0309a9323d0f768e62a87b3352089914c766d1b292eacaeb14"
+    },
+    {
+      "commit": 14,
+      "source": "outputs/kineo-pass5d-notice-clearance.json",
+      "destination": "reviews/kineo-pass5d-notice-clearance.json",
+      "bytes": 981,
+      "modifiedAt": "2026-10-25T17:40:18.376302-05:00",
+      "mtimeNs": "1792968018376301810",
+      "sha256": "807ae0ebd178fc8882d6415b9209509fcfc7944f752083de4f9afeb496ab893a"
+    },
+    {
+      "commit": 14,
+      "source": "outputs/kineo-pass5d-before/inspection-04.jpg",
+      "destination": "proofs/pass5d-inspection-04.jpg",
+      "bytes": 266224,
+      "modifiedAt": "2026-10-25T17:33:00.350479-05:00",
+      "mtimeNs": "1792967580350478845",
+      "sha256": "bcef71bda02522d4cac2cee97d27cdaf2b59a9f4beeb76024d3099e9a3125609"
     }
   ]
 }

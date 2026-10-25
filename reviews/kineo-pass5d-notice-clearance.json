@@ -1,0 +1,68 @@
+[
+  {
+    "direction": "tactile",
+    "theme": "light",
+    "clearance": 27.46875,
+    "rowHeights": [
+      72,
+      72,
+      72
+    ],
+    "scrollTop": 0
+  },
+  {
+    "direction": "tactile",
+    "theme": "dark",
+    "clearance": 27.46875,
+    "rowHeights": [
+      72,
+      72,
+      72
+    ],
+    "scrollTop": 0
+  },
+  {
+    "direction": "editorial",
+    "theme": "light",
+    "clearance": 12.9765625,
+    "rowHeights": [
+      72,
+      72,
+      72
+    ],
+    "scrollTop": 0
+  },
+  {
+    "direction": "editorial",
+    "theme": "dark",
+    "clearance": 12.9765625,
+    "rowHeights": [
+      72,
+      72,
+      72
+    ],
+    "scrollTop": 0
+  },
+  {
+    "direction": "sculptural",
+    "theme": "light",
+    "clearance": 26.109375,
+    "rowHeights": [
+      72,
+      72,
+      72
+    ],
+    "scrollTop": 0
+  },
+  {
+    "direction": "sculptural",
+    "theme": "dark",
+    "clearance": 26.109375,
+    "rowHeights": [
+      72,
+      72,
+      72
+    ],
+    "scrollTop": 0
+  }
+]
