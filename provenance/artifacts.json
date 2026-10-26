@@ -85,6 +85,12 @@
       "message": "test(layout): finalize notice and first-fold clearance evidence",
       "date": "2026-10-25T17:42:59-05:00",
       "anchor": "outputs/finalize-kineo-pass5d-evidence.cjs"
+    },
+    {
+      "number": 15,
+      "message": "build(capture): finalize progressive-scroll proof captures",
+      "date": "2026-10-26T13:29:02-05:00",
+      "anchor": "outputs/finalize-kineo-pass5b-captures.cjs"
     }
   ],
   "artifacts": [
@@ -1248,6 +1254,33 @@
       "modifiedAt": "2026-10-25T17:33:00.350479-05:00",
       "mtimeNs": "1792967580350478845",
       "sha256": "bcef71bda02522d4cac2cee97d27cdaf2b59a9f4beeb76024d3099e9a3125609"
+    },
+    {
+      "commit": 15,
+      "source": "outputs/finalize-kineo-pass5b-captures.cjs",
+      "destination": "scripts/finalize-kineo-pass5b-captures.cjs",
+      "bytes": 3484,
+      "modifiedAt": "2026-10-26T13:29:02.782286-05:00",
+      "mtimeNs": "1793039342782286174",
+      "sha256": "d2ecad404fa4cc8f6871b9d8c352091201916e7718859d7b7faa1471caf38272"
+    },
+    {
+      "commit": 15,
+      "source": "outputs/kineo-pass5f-before/kineo-pass5-review.md",
+      "destination": "reviews/kineo-pass5f-layout-review.md",
+      "bytes": 24351,
+      "modifiedAt": "2026-10-26T13:29:02.715750-05:00",
+      "mtimeNs": "1793039342715750434",
+      "sha256": "31e1f952c576978aee3959abf78516925139cc331a25e3b2a2381e223a51779b"
+    },
+    {
+      "commit": 15,
+      "source": "outputs/kineo-pass5f-before/19 balanced standard plan dark.png",
+      "destination": "proofs/pass5f-plan-dark.png",
+      "bytes": 366514,
+      "modifiedAt": "2026-10-26T13:29:02.727353-05:00",
+      "mtimeNs": "1793039342727353147",
+      "sha256": "0918f7903f09bc4603e0388ca832434451fc24930f382a3dd08b7aa2107f8395"
     }
   ]
 }
