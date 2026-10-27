@@ -1,0 +1,56 @@
+{
+  "timer": {
+    "continueDisabled": true,
+    "exportMode": null,
+    "utilities": [
+      {
+        "display": "none",
+        "hidden": true
+      }
+    ]
+  },
+  "completed": {
+    "continueDisabled": false,
+    "controls": "Repeat step\nAlternative\nPause routine",
+    "label": "00:00",
+    "status": "Complete — ready for next step"
+  },
+  "repeated": {
+    "status": "remaining · 1 minute planned",
+    "time": "01:00"
+  },
+  "paused": {
+    "heading": "Your placeis saved.",
+    "screen": "phone screen-paused"
+  },
+  "tabs": [
+    {
+      "background": "linear-gradient(rgba(255, 255, 255, 0.98) 0%, rgba(235, 243, 234, 0.9) 100%)",
+      "current": "Today",
+      "index": "0",
+      "transition": "transform 0.22s cubic-bezier(0.22, 1.12, 0.36, 1)",
+      "variable": "0"
+    },
+    {
+      "background": "linear-gradient(rgba(255, 255, 255, 0.98) 0%, rgba(235, 243, 234, 0.9) 100%)",
+      "current": "History",
+      "index": "1",
+      "transition": "transform 0.22s cubic-bezier(0.22, 1.12, 0.36, 1)",
+      "variable": "1"
+    },
+    {
+      "background": "linear-gradient(rgba(255, 255, 255, 0.98) 0%, rgba(235, 243, 234, 0.9) 100%)",
+      "current": "You",
+      "index": "2",
+      "transition": "transform 0.22s cubic-bezier(0.22, 1.12, 0.36, 1)",
+      "variable": "2"
+    },
+    {
+      "background": "linear-gradient(rgba(255, 255, 255, 0.98) 0%, rgba(235, 243, 234, 0.9) 100%)",
+      "current": "Today",
+      "index": "0",
+      "transition": "transform 0.22s cubic-bezier(0.22, 1.12, 0.36, 1)",
+      "variable": "0"
+    }
+  ]
+}

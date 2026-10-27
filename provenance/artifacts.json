@@ -91,6 +91,12 @@
       "message": "build(capture): finalize progressive-scroll proof captures",
       "date": "2026-10-26T13:29:02-05:00",
       "anchor": "outputs/finalize-kineo-pass5b-captures.cjs"
+    },
+    {
+      "number": 16,
+      "message": "feat(canvas): refine plan rhythm and live navigation",
+      "date": "2026-10-27T16:04:01-05:00",
+      "anchor": "outputs/kineo-pass5j-live-smoke.json"
     }
   ],
   "artifacts": [
@@ -1281,6 +1287,42 @@
       "modifiedAt": "2026-10-26T13:29:02.727353-05:00",
       "mtimeNs": "1793039342727353147",
       "sha256": "0918f7903f09bc4603e0388ca832434451fc24930f382a3dd08b7aa2107f8395"
+    },
+    {
+      "commit": 16,
+      "source": "outputs/kineo-pass5j-before/kineo-v1.1-canvas.html",
+      "destination": "canvas/kineo-v1.1-canvas.html",
+      "bytes": 181676,
+      "modifiedAt": "2026-10-27T15:43:50.767020-05:00",
+      "mtimeNs": "1793133830767020341",
+      "sha256": "c3506f469b0834a4ae27e323ce2fcb8cd2f997eafe4fbcf7db0693dc2737c03d"
+    },
+    {
+      "commit": 16,
+      "source": "outputs/kineo-pass5j-before/kineo-tokens.css",
+      "destination": "canvas/kineo-tokens.css",
+      "bytes": 79546,
+      "modifiedAt": "2026-10-27T15:43:50.678451-05:00",
+      "mtimeNs": "1793133830678450789",
+      "sha256": "93674a91f3933200e75fb8a5a4084672c9165a2777cfc5264d9b6be1237985f7"
+    },
+    {
+      "commit": 16,
+      "source": "outputs/kineo-pass5j-visual-review.md",
+      "destination": "reviews/kineo-pass5j-visual-review.md",
+      "bytes": 4023,
+      "modifiedAt": "2026-10-27T16:02:18.818054-05:00",
+      "mtimeNs": "1793134938818054281",
+      "sha256": "3feeaa40c882e3a4413f624c18489a74fdd805858b1fc40d28d4c3ffa4ebdb70"
+    },
+    {
+      "commit": 16,
+      "source": "outputs/kineo-pass5j-live-smoke.json",
+      "destination": "reviews/kineo-pass5j-live-smoke.json",
+      "bytes": 1562,
+      "modifiedAt": "2026-10-27T16:04:01.773435-05:00",
+      "mtimeNs": "1793135041773434918",
+      "sha256": "6a0bfebf882d988dab950e7324a8ecd21295bdcbe69fe8cfcbbfabab5328d1fc"
     }
   ]
 }

@@ -1,0 +1,1390 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content"><title>Kineo v1.1 design canvas</title><script src="./lucide.js"></script><style>body{margin:0;background:#fff}</style></head><body><div id="kineo-studio" aria-label="Kineo redesign review canvas">
+  <a class="skip-preview" href="#ks-stage">Skip to design preview</a>
+  <div class="ks-bar"><div><b>Kineo</b><span>Design canvas / v1.1</span></div><span class="ks-version">Considered movement</span></div>
+  <div class="ks-tools"><label>Collection<select id="ks-group"></select></label><label>Screen<select id="ks-screen"></select></label><label>Appearance<select id="ks-theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label><label>Stress test<select id="ks-stress"><option value="default">402pt Reference (402×874)</option><option value="mini">375pt Mini (375×812)</option><option value="compact">320pt Compact (320×694)</option><option value="large-text">200% Dynamic Type (Large Text)</option><option value="rtl">RTL Layout</option><option value="long-copy">Long Copy + Two-Area Stress</option></select></label><label class="ks-direction">Direction<select id="ks-variant"><option value="tactile">B · Tactile Apple Craft</option><option value="editorial">A · Warm Editorial Sanctuary</option><option value="sculptural">C · Sculptural Botanical</option></select></label><button id="ks-device-chrome" type="button" aria-pressed="true" aria-label="Device Chrome: iPhone Frame">Device Chrome: iPhone Frame</button><button id="ks-reduce-motion" type="button" aria-pressed="false">Motion: Standard</button><button id="ks-shortcuts" type="button" aria-pressed="true">Keyboard shortcuts: On</button><button id="ks-board" type="button" aria-pressed="false">View flow board</button></div>
+  <div class="ks-meta"><span id="ks-position"></span><span id="ks-direction-note">Precise controls and a measured pace.</span><span>Design sample · not medical guidance · no account actions</span></div>
+  <main id="ks-stage" class="viz-dotted-background" tabindex="-1" aria-label="Design preview"></main>
+  <div class="ks-bottom"><button id="ks-prev" type="button">← Previous</button><span id="ks-label" aria-live="polite"></span><button id="ks-next" type="button">Next →</button></div>
+</div>
+<style id="kineo-v11-tokens">
+/* Shared canvas structure. No legacy v1 stylesheet is loaded underneath this file. */
+#kineo-studio { max-width: 100%; padding: 0 16px; border-radius: 16px; background: var(--ks-bg); font-size: 14px; line-height: 1.5; color-scheme: light dark; }
+#kineo-studio *, #kineo-studio *::before, #kineo-studio *::after { box-sizing: border-box; }
+#kineo-studio :is(button,select,input) { font: inherit; }
+#kineo-studio button { cursor: pointer; }
+#kineo-studio button:disabled { cursor: default; }
+#kineo-studio :is(button,select,input):focus-visible { outline: 3px solid var(--ks-ink); outline-offset: 4px; }
+#kineo-studio .ks-bar, #kineo-studio .ks-bottom { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; gap: 16px; }
+#kineo-studio .ks-bar { border-bottom: 1px solid var(--ks-line); }
+#kineo-studio .ks-bar b { font-size: 24px; letter-spacing: -.02em; }
+#kineo-studio .ks-bar span { margin-inline-start: 16px; }
+#kineo-studio .ks-bar span, #kineo-studio .ks-bottom span { color: var(--ks-muted); font-size: 12px; }
+#kineo-studio .ks-bottom span { text-align: center; }
+#kineo-studio .ks-tools { display: flex; flex-wrap: wrap; gap: 12px; padding: 16px 0; align-items: end; }
+#kineo-studio .ks-tools label { display: grid; gap: 4px; font-size: 12px; color: var(--ks-muted); flex: 1; min-width: 128px; }
+#kineo-studio select, #kineo-studio .ks-tools button, #kineo-studio .ks-bottom button { padding: 8px 12px; border: 1px solid var(--ks-line); border-radius: 12px; background: var(--ks-surface); color: var(--ks-ink); min-height: 44px; max-width: 100%; }
+#kineo-studio .ks-tools button[aria-pressed=true] { background: var(--ks-soft); color: var(--ks-ink); }
+#kineo-studio .ks-meta { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 12px; color: var(--ks-muted); margin: 0 0 16px; }
+#kineo-studio #ks-stage { padding: 24px 16px; display: grid; justify-content: center; gap: 32px; min-width: 0; }
+#kineo-studio .artboard { min-width: 0; }
+#kineo-studio .art-label { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 12px; color: var(--ks-muted); }
+#kineo-studio .art-label b { color: var(--ks-ink); font-weight: 500; }
+#kineo-studio .phone { overflow: hidden; display: flex; flex-direction: column; position: relative; }
+#kineo-studio .status { display: flex; justify-content: space-between; font-weight: 600; }
+#kineo-studio .status > span:nth-child(2) { display: flex; gap: 4px; align-items: center; }
+#kineo-studio .status svg { width: 13px; height: 13px; }
+#kineo-studio .content { min-width: 0; }
+#kineo-studio .topline, #kineo-studio .spread, #kineo-studio .sectiontitle { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+#kineo-studio .brand { font-weight: 650; font-size: 22px; display: flex; align-items: center; gap: 8px; }
+#kineo-studio .seed { width: 8px; height: 16px; border-radius: 12px 4px; transform: rotate(28deg); display: inline-block; }
+#kineo-studio h2 { font-weight: 600; margin: 0 0 12px; }
+#kineo-studio h3 { font-weight: 600; margin: 0 0 4px; }
+#kineo-studio p { margin: 0 0 16px; }
+#kineo-studio .small, #kineo-studio .fine { color: var(--ks-muted); }
+#kineo-studio .btn { display: flex; justify-content: center; align-items: center; gap: 8px; width: 100%; border: 0; font-weight: 600; text-decoration: none; }
+#kineo-studio .btn:disabled { background: var(--ks-soft); color: var(--ks-muted); }
+#kineo-studio .btn svg { width: 20px; height: 20px; }
+#kineo-studio .iconbutton { display: inline-flex; justify-content: center; align-items: center; color: var(--ks-ink); flex-shrink: 0; }
+#kineo-studio svg { width: 20px; height: 20px; stroke-width: 1.7; }
+#kineo-studio .panel p:last-child { margin-bottom: 0; }
+#kineo-studio .row { display: flex; align-items: center; border: 0; border-bottom: 1px solid var(--ks-line); width: 100%; color: var(--ks-ink); text-align: start; background: transparent; font-size: 14px; }
+#kineo-studio .row:last-child { border-bottom: 0; }
+#kineo-studio .row .grow { flex: 1; min-width: 0; }
+#kineo-studio .row .grow > b { display: block; font-weight: 550; }
+#kineo-studio .row .grow > small { display: block; color: var(--ks-muted); margin-top: 4px; }
+#kineo-studio .row > svg { width: 20px; flex-shrink: 0; color: var(--ks-muted); }
+#kineo-studio .row .end { font-size: 12px; color: var(--ks-muted); }
+#kineo-studio .pill { display: inline-flex; gap: 8px; align-items: center; border-radius: 999px; background: var(--ks-soft); color: var(--ks-ink); font-weight: 550; }
+#kineo-studio .pill svg { width: 16px; height: 16px; }
+#kineo-studio .sectiontitle h3 { margin: 0; }
+#kineo-studio .textlink { border: 0; background: none; padding: 4px 0; font-weight: 600; }
+#kineo-studio .tabs { display: flex; justify-content: space-around; }
+#kineo-studio .tabs button { position: relative; display: grid; justify-items: center; gap: 4px; border: 0; background: transparent; color: var(--ks-muted); }
+#kineo-studio .tabs button.active { font-weight: 700; }
+#kineo-studio .tabs button.active::before { content: ''; position: absolute; width: 32px; height: 3px; border-radius: 999px; inset-block-start: 0; }
+#kineo-studio .choice { display: flex; align-items: center; width: 100%; color: var(--ks-ink); text-align: start; }
+#kineo-studio .choice strong, #kineo-studio .choice small { display: block; }
+#kineo-studio .choice small { color: var(--ks-muted); margin-top: 4px; }
+#kineo-studio .field { display: grid; gap: 8px; font-size: 12px; margin: 16px 0; color: var(--ks-muted); }
+#kineo-studio .field input { border: 1px solid var(--ks-line); border-radius: 12px; padding: 12px; background: var(--ks-surface); color: var(--ks-ink); min-width: 0; width: 100%; font-size: 16px; }
+#kineo-studio .steps { display: flex; gap: 4px; margin: 0; }
+#kineo-studio .steps i { height: 4px; flex: 1; background: var(--ks-soft); border-radius: 4px; }
+#kineo-studio .steps i.on { background: var(--ks-link); }
+#kineo-studio .hero { position: relative; overflow: hidden; }
+#kineo-studio .hero p, #kineo-studio .hero .small { color: inherit; }
+#kineo-studio .hero h2 { max-width: 232px; position: relative; }
+#kineo-studio .day { display: grid; justify-items: center; font-size: 12px; color: var(--ks-muted); }
+#kineo-studio .day b { border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 500; color: var(--ks-ink); }
+#kineo-studio .day.now b { outline: 1px solid var(--ks-muted); }
+#kineo-studio .large { font-size: 48px; letter-spacing: -.02em; font-weight: 500; line-height: 1.1; }
+#kineo-studio .large small { font-size: 15px; letter-spacing: 0; color: var(--ks-muted); }
+#kineo-studio .number { height: 32px; width: 32px; border-radius: 8px; background: var(--ks-soft); font-size: 12px; display: grid; place-items: center; flex-shrink: 0; }
+#kineo-studio .seg { display: flex; background: var(--ks-soft); border-radius: 16px; }
+#kineo-studio .seg button { flex: 1; border: 0; background: none; border-radius: 12px; color: var(--ks-muted); font-size: 13px; }
+#kineo-studio .seg .active { background: var(--ks-surface); color: var(--ks-ink); font-weight: 600; }
+#kineo-studio .media { background: var(--ks-soft); position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; color: var(--ks-link); }
+#kineo-studio .timer { text-align: center; }
+#kineo-studio .timer p { font-size: 12px; margin: 8px 0 0; }
+#kineo-studio .duo { display: flex; gap: 12px; }
+#kineo-studio .duo > * { flex: 1; min-width: 0; }
+#kineo-studio .track { height: 4px; background: var(--ks-soft); border-radius: 8px; overflow: hidden; }
+#kineo-studio .track > i { display: block; background: var(--ks-link); height: 100%; border-radius: inherit; }
+#kineo-studio .bigmark { width: 64px; height: 64px; background: var(--ks-soft); border-radius: 50%; display: grid; place-items: center; }
+#kineo-studio .bigmark svg { width: 28px; height: 28px; }
+#kineo-studio .spacer { height: 32px; }
+#kineo-studio .divider { height: 1px; background: var(--ks-line); }
+#kineo-studio .checkline { display: flex; gap: 12px; font-size: 13px; color: var(--ks-muted); margin: 16px 0; align-items: start; }
+#kineo-studio .checkline svg { width: 20px; flex-shrink: 0; color: var(--ks-link); }
+#kineo-studio .skeleton { height: 16px; background: var(--ks-soft); border-radius: 4px; margin: 12px 0; }
+#kineo-studio .timeline { border-inline-start: 1px solid var(--ks-line); margin-inline-start: 8px; padding-inline-start: 20px; }
+#kineo-studio .event { position: relative; margin: 24px 0; }
+#kineo-studio .event::before { content: ''; width: 8px; height: 8px; position: absolute; inset-inline-start: -24px; top: 8px; background: var(--ks-link); border-radius: 50%; }
+#kineo-studio .event p { font-size: 12px; margin: 4px 0; }
+#kineo-studio .reviewflag { font-size: 12px; color: var(--ks-muted); padding: 8px 12px; border: 1px dashed var(--ks-line); border-radius: 12px; margin-top: 12px; }
+#kineo-studio .keyline { display: flex; gap: 8px; flex-wrap: wrap; }
+#kineo-studio .error { font-size: 12px; color: var(--ks-red); margin: 8px 0; }
+#kineo-studio .center { text-align: center; }
+#kineo-studio .center .bigmark { margin-inline: auto; }
+#kineo-studio .center p { max-width: 280px; margin-inline: auto; }
+
+:root {
+  --kineo-ease-out-quart: cubic-bezier(0.23, 1, 0.32, 1);
+  --kineo-ease-spring: cubic-bezier(0.22, 1.12, 0.36, 1);
+  --kineo-ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --kineo-dur-press: 140ms;
+  --kineo-dur-select: 180ms;
+  --kineo-dur-pill: 220ms;
+  --kineo-dur-stage: 180ms;
+  --kineo-dur-progress: 260ms;
+  --kineo-dur-reduced: 150ms;
+  --kineo-space-1: 4px;
+  --kineo-space-2: 8px;
+  --kineo-space-3: 12px;
+  --kineo-space-4: 16px;
+  --kineo-space-5: 20px;
+  --kineo-space-6: 24px;
+  --kineo-space-7: 32px;
+  --kineo-font-product: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  --kineo-radius-control: 16px;
+  --kineo-radius-focal: 24px;
+  --kineo-shadow-sm: 0px 2px 3px -1px rgba(0,0,0,.1), 0px 1px 0px 0px rgba(25,28,33,.02), 0px 0px 0px 1px rgba(25,28,33,.08);
+  --kineo-shadow-md: 0px 0px 0px 1px rgba(0,0,0,.06), 0px 1px 1px -.5px rgba(0,0,0,.06), 0px 3px 3px -1.5px rgba(0,0,0,.06), 0px 6px 6px -3px rgba(0,0,0,.06), 0px 12px 12px -6px rgba(0,0,0,.06), 0px 24px 24px -12px rgba(0,0,0,.06);
+  --kineo-shadow-lg: 0 2.8px 2.2px rgba(0,0,0,.034), 0 6.7px 5.3px rgba(0,0,0,.048), 0 12.5px 10px rgba(0,0,0,.06), 0 22.3px 17.9px rgba(0,0,0,.072), 0 41.8px 33.4px rgba(0,0,0,.086), 0 100px 80px rgba(0,0,0,.12);
+}
+
+/* v1.1 semantic roles are resolved by the canvas Appearance control. */
+#kineo-studio {
+  --ks-bg: light-dark(#F7F6F1, #0B130F);
+  --ks-surface: light-dark(#FFFFFF, #192A22);
+  --ks-soft: light-dark(#EDF2EB, #13201A);
+  --ks-ink: light-dark(#142A21, #F3F7F2);
+  --ks-muted: light-dark(#52675C, #B8C9BC);
+  --ks-line: light-dark(#D4DED4, #3C5144);
+  --ks-action: light-dark(#1D463B, #C7F36A);
+  --ks-on: light-dark(#FFFFFF, #122118);
+  --ks-link: light-dark(#235C4B, #A9C9B7);
+  --ks-tab-active: light-dark(#1D463B, #DCE9DC);
+  --ks-selection: light-dark(#1D463B, #C7F36A);
+  --ks-selected-surface: light-dark(var(--ks-surface), #263E33);
+  --ks-selected-highlight: light-dark(rgba(255,255,255,.9), rgba(255,255,255,.18));
+  --ks-warn: light-dark(#FFF1DE, #342619);
+  --ks-warnink: light-dark(#713C19, #FFE0B1);
+  --ks-safety: light-dark(#8A431E, #FFD19B);
+  --ks-safety-soft: light-dark(#FFF3E7, #2C2119);
+  --ks-safety-line: light-dark(#BE815A, #A97752);
+  --ks-red: light-dark(#A43D3D, #FFB6A4);
+  --ks-shadow-sm: var(--kineo-shadow-sm);
+  --ks-shadow-md: var(--kineo-shadow-md);
+  --ks-shadow-lg: var(--kineo-shadow-lg);
+  color: var(--ks-ink);
+  font-family: var(--kineo-font-product);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+#kineo-studio #ks-stage,
+#kineo-studio #ks-stage.board { grid-template-columns: repeat(auto-fit, 402px); }
+#kineo-studio .phone { width: 402px; height: 874px; min-height: 0; border-radius: 32px; background: var(--ks-bg); box-shadow: var(--ks-shadow-lg); }
+#kineo-studio .phone.safe-area-only { border: 0; border-radius: 0; box-shadow: none; }
+#kineo-studio .status { position: relative; flex: 0 0 60px; align-items: flex-start; padding: 16px 24px 0; font-size: .875rem; line-height: 1.2; letter-spacing: 0; font-variant-numeric: tabular-nums; z-index: 3; background: color-mix(in srgb, var(--ks-bg) 88%, transparent); backdrop-filter: blur(12px) saturate(1.12); -webkit-backdrop-filter: blur(12px) saturate(1.12); }
+#kineo-studio .dynamic-island { position: absolute; width: 122px; height: 35px; border-radius: 999px; background: linear-gradient(160deg, #101713, #020403 70%); box-shadow: inset 0 1px 1px rgba(255,255,255,.13), inset 0 -1px 2px rgba(0,0,0,.8), 0 1px 2px rgba(0,0,0,.16); inset-block-start: 8px; inset-inline-start: 50%; transform: translateX(-50%); pointer-events: none; }
+#kineo-studio .dynamic-island::before { content: ''; position: absolute; width: 8px; height: 8px; right: 12px; top: 13px; border-radius: 50%; background: radial-gradient(circle at 40% 40%, #213a3f, #080d10 65%, #030505); box-shadow: inset 0 0 0 1px rgba(94,135,142,.18); }
+#kineo-studio .content { position: relative; z-index: 1; flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 16px 20px 20px; scroll-padding-block: 16px 24px; scrollbar-width: none; }
+#kineo-studio .content::-webkit-scrollbar { display: none; }
+#kineo-studio .content:has(.head-question) { display: flex; flex-direction: column; }
+#kineo-studio .content:has(.head-question) > .row:last-child,
+#kineo-studio .content:has(.head-question) > .btn.quiet:last-child,
+#kineo-studio .content:has(.head-question) > .question-tail:last-child { margin-top: auto; }
+#kineo-studio .question-tail { color: var(--ks-muted); font-size: .8125rem; line-height: 1.45; padding-block-start: 24px; }
+#kineo-studio .topline { margin-block-end: 20px; gap: 8px; }
+#kineo-studio .topline .micro { color: var(--ks-muted); font-size: .75rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
+#kineo-studio .phone:has(.head-question .step-count) .topline > .micro { visibility: hidden; }
+#kineo-studio .iconbutton { width: 44px; height: 44px; border-radius: 16px; background: var(--ks-soft); border: 0; }
+#kineo-studio .head { margin-block: 0 24px; }
+#kineo-studio .head-context { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-block-end: 12px; color: var(--ks-muted); font-size: .8125rem; line-height: 1.3; font-weight: 600; }
+#kineo-studio .head-context:empty { display: none; }
+#kineo-studio .head-context .area-pill { background: var(--ks-soft); border-radius: 999px; color: var(--ks-ink); padding: 8px 12px; }
+#kineo-studio .head-context .step-count { font-variant-numeric: tabular-nums; }
+#kineo-studio .head-notice .head-context { color: var(--ks-safety); }
+#kineo-studio .head-notice h1 { max-width: 11ch; }
+#kineo-studio .head-routine .head-context { color: var(--ks-link); }
+#kineo-studio h1, #kineo-studio .head h1 { color: var(--ks-ink); font-size: 2.125rem; line-height: 1.14; letter-spacing: -.02em; font-weight: 700; margin: 0 0 12px; text-wrap: balance; }
+#kineo-studio .head h1 { margin-block-end: 8px; }
+#kineo-studio h2 { font-size: 1.4375rem; line-height: 1.22; letter-spacing: -.015em; }
+#kineo-studio h3 { font-size: 1.0625rem; line-height: 1.3; letter-spacing: -.01em; }
+#kineo-studio p { color: var(--ks-muted); font-size: .9375rem; line-height: 1.53; margin-block-end: 16px; text-wrap: pretty; }
+#kineo-studio .head p { max-width: 36ch; margin-block-end: 0; }
+#kineo-studio .small, #kineo-studio .fine { font-size: .8125rem; line-height: 1.5; }
+#kineo-studio .fine { margin-block-start: 12px; }
+#kineo-studio .brand { letter-spacing: -.02em; }
+#kineo-studio .seed { background: var(--ks-action); }
+#kineo-studio .btn { min-height: 52px; padding: 12px 16px; border-radius: 16px; background: var(--ks-action); color: var(--ks-on); font-size: 1rem; line-height: 1.25; margin-block-start: 12px; }
+#kineo-studio .btn.secondary { background: transparent; border: 1px solid var(--ks-line); color: var(--ks-ink); }
+#kineo-studio .btn.quiet { min-height: 48px; background: transparent; color: var(--ks-link); }
+#kineo-studio .btn[data-go="stop"] { min-height: 48px; background: var(--ks-safety-soft); border: 1px solid var(--ks-safety-line); color: var(--ks-safety); }
+#kineo-studio .btn[data-go="stop"] svg { width: 18px; height: 18px; }
+#kineo-studio .btn.danger { background: var(--ks-red); color: var(--ks-bg); }
+#kineo-studio .textlink { color: var(--ks-link); font-size: .8125rem; }
+#kineo-studio .panel { padding: 0; margin: 24px 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+#kineo-studio .panel.soft { padding: 20px; background: var(--ks-soft); border-radius: 20px; }
+#kineo-studio .panel.focal { padding: 20px; background: var(--ks-surface); border: 1px solid var(--ks-line); border-radius: 24px; box-shadow: var(--ks-shadow-md); }
+#kineo-studio .plan-focal { padding: 20px; margin: 20px 0 16px; background: var(--ks-surface); border: 1px solid var(--ks-line); border-radius: 24px; box-shadow: var(--ks-shadow-md); }
+#kineo-studio .plan-level { display: block; color: var(--ks-link); font-size: .8125rem; line-height: 1.3; font-weight: 700; margin-block-end: 12px; }
+#kineo-studio .plan-focal h2 { font-size: 1.875rem; line-height: 1.14; letter-spacing: -.02em; margin-block-end: 12px; }
+#kineo-studio .plan-focal p { color: var(--ks-ink); font-size: .9375rem; line-height: 1.5; margin-block-end: 16px; }
+#kineo-studio .plan-meta { display: block; border-top: 1px solid var(--ks-line); padding-block-start: 12px; color: var(--ks-muted); font-size: .8125rem; font-variant-numeric: tabular-nums; }
+#kineo-studio .hero { padding: 24px; margin: 24px 0; border-radius: 24px; background: light-dark(#1D463B, #192A22); color: light-dark(#FFFFFF, #F3F7F2); box-shadow: var(--ks-shadow-md); }
+#kineo-studio .hero h2 { color: inherit; margin: 16px 0; }
+#kineo-studio .hero .btn { background: #C7F36A; color: #122118; }
+#kineo-studio .hero .pill { background: rgba(255,255,255,.12); color: inherit; }
+#kineo-studio .choice { margin: 0; min-height: 60px; padding: 12px 0; border: 0; border-bottom: 1px solid var(--ks-line); border-radius: 0; background: transparent; gap: 12px; }
+#kineo-studio .choice > svg { display: none; }
+#kineo-studio .choice strong { font-size: 1rem; line-height: 1.3; font-weight: 650; }
+#kineo-studio .choice small { font-size: .8125rem; line-height: 1.45; }
+#kineo-studio .row { gap: 12px; padding: 16px 0; min-height: 56px; border-color: var(--ks-line); }
+#kineo-studio .row .grow > b { font-size: .9375rem; }
+#kineo-studio .row .grow > small { font-size: .8125rem; }
+#kineo-studio .row > svg:first-child { color: var(--ks-link); }
+#kineo-studio .row[data-go="delete"] { color: var(--ks-red); }
+#kineo-studio .row[data-go="delete"] > svg:first-child,
+#kineo-studio .row[data-go="delete"] .grow > b { color: var(--ks-red); }
+#kineo-studio .section { margin-block-start: 32px; }
+#kineo-studio .sectiontitle { margin: 32px 0 8px; }
+#kineo-studio .sectiontitle h3 { font-size: 1.125rem; }
+#kineo-studio .notice { margin: 18px 0; padding: 14px 16px; border-radius: 18px; background: var(--ks-warn); color: var(--ks-warnink); border: 1px solid color-mix(in srgb, var(--ks-safety-line) 35%, transparent); box-shadow: inset 0 1px 0 rgba(255,255,255,.35); }
+#kineo-studio .notice-head { display: flex; align-items: center; gap: 8px; margin-block-end: 4px; }
+#kineo-studio .notice-head svg { width: 17px; height: 17px; color: var(--ks-safety); flex-shrink: 0; }
+#kineo-studio .notice h3 { color: inherit; font-size: .875rem; line-height: 1.3; font-weight: 650; margin: 0; }
+#kineo-studio .notice p { color: inherit; margin: 0; font-size: .84375rem; line-height: 1.48; }
+#kineo-studio .pill { padding: 8px 12px; font-size: .75rem; }
+#kineo-studio .steps { margin-block-end: 24px; }
+#kineo-studio .seg { margin: 16px 0; padding: 4px; gap: 4px; }
+#kineo-studio .seg button { min-height: 48px; padding: 12px 8px; }
+#kineo-studio .seg .active { box-shadow: var(--ks-shadow-sm); }
+#kineo-studio .media { height: 224px; margin: 16px 0; border-radius: 24px; }
+#kineo-studio .media .caption { inset-inline: 16px; bottom: 12px; }
+#kineo-studio .large, #kineo-studio .timer, #kineo-studio .status, #kineo-studio .step-count, #kineo-studio .day b { font-variant-numeric: tabular-nums; }
+#kineo-studio .timer { padding: 12px 0 8px; }
+#kineo-studio .timer .large { font-size: 3.25rem; }
+#kineo-studio .track { margin: 16px 0; }
+#kineo-studio .bigmark { margin: 24px 0 20px; color: var(--ks-safety); }
+#kineo-studio .divider { margin: 24px 0; }
+#kineo-studio .bottomactions { margin-block-start: 24px; }
+#kineo-studio .tabs { position: relative; z-index: 3; flex: 0 0 auto; padding: 8px 20px 4px; gap: 8px; border: 0; background: color-mix(in srgb, var(--ks-bg) 82%, transparent); backdrop-filter: blur(12px) saturate(1.12); -webkit-backdrop-filter: blur(12px) saturate(1.12); }
+#kineo-studio .tabs button { min-height: 52px; min-width: 0; flex: 1; font-size: .75rem; padding: 4px 8px; }
+#kineo-studio .tabs button.active { color: var(--ks-tab-active); }
+#kineo-studio .tabs button.active:before { background: var(--ks-tab-active); }
+#kineo-studio .homebar { position: relative; z-index: 3; flex: 0 0 auto; width: 134px; height: 5px; border-radius: 999px; opacity: .28; margin: 8px auto 8px; background: var(--ks-ink); }
+#kineo-studio .phone.safe-area-only .homebar { visibility: hidden; }
+#kineo-studio .action-zone { position: relative; z-index: 3; flex: 0 0 auto; padding: 8px 20px 4px; background: color-mix(in srgb, var(--ks-bg) 82%, transparent); border: 0; backdrop-filter: blur(12px) saturate(1.12); -webkit-backdrop-filter: blur(12px) saturate(1.12); }
+#kineo-studio .action-zone .btn { margin-block-start: 0; }
+#kineo-studio .action-zone .btn + .btn { margin-block-start: 8px; }
+#kineo-studio .action-zone + .tabs { border-top: 0; }
+/* Progressive scroll-edge treatment: six masked blur steps, never over controls. */
+#kineo-studio .gradient-blur { position: absolute; left: 0; right: 0; height: 32px; z-index: 2; pointer-events: none; opacity: 0; transition: opacity var(--kineo-dur-stage) var(--kineo-ease-standard); isolation: isolate; }
+#kineo-studio .gradient-blur.top { top: 60px; --edge-direction: to bottom; }
+#kineo-studio .gradient-blur.bottom { bottom: var(--ks-bottom-chrome-height, 21px); --edge-direction: to top; }
+#kineo-studio .phone.has-top-edge .gradient-blur.top,
+#kineo-studio .phone.has-bottom-edge .gradient-blur.bottom { opacity: 1; }
+#kineo-studio .gradient-blur::before { content: ''; position: absolute; inset: 0; background: linear-gradient(var(--edge-direction), var(--ks-bg) 0%, color-mix(in srgb, var(--ks-bg) 72%, transparent) 30%, transparent 100%); }
+#kineo-studio .gradient-blur > i { position: absolute; inset: 0; display: block; pointer-events: none; backdrop-filter: blur(var(--edge-blur)); -webkit-backdrop-filter: blur(var(--edge-blur)); mask-image: linear-gradient(var(--edge-direction), #000 0%, transparent var(--edge-fade)); -webkit-mask-image: linear-gradient(var(--edge-direction), #000 0%, transparent var(--edge-fade)); }
+#kineo-studio .gradient-blur > i:nth-child(1) { --edge-blur: 32px; --edge-fade: 22%; }
+#kineo-studio .gradient-blur > i:nth-child(2) { --edge-blur: 16px; --edge-fade: 34%; }
+#kineo-studio .gradient-blur > i:nth-child(3) { --edge-blur: 8px; --edge-fade: 48%; }
+#kineo-studio .gradient-blur > i:nth-child(4) { --edge-blur: 4px; --edge-fade: 62%; }
+#kineo-studio .gradient-blur > i:nth-child(5) { --edge-blur: 2px; --edge-fade: 78%; }
+#kineo-studio .gradient-blur > i:nth-child(6) { --edge-blur: .5px; --edge-fade: 100%; }
+#kineo-studio .phone .focal-surface { padding: 20px; border-radius: 24px; background: var(--ks-surface); box-shadow: var(--ks-shadow-md); }
+@media (prefers-color-scheme: dark) {
+  #kineo-studio[data-appearance="system"] .phone .focal-surface,
+  #kineo-studio[data-appearance="system"] .phone .panel.focal,
+  #kineo-studio[data-appearance="system"] .phone .plan-focal,
+  #kineo-studio[data-appearance="system"] .phone .hero { border-top: 1px solid rgba(255,255,255,.08); }
+}
+#kineo-studio[data-appearance="dark"] .phone .focal-surface,
+#kineo-studio[data-appearance="dark"] .phone .panel.focal,
+#kineo-studio[data-appearance="dark"] .phone .plan-focal,
+#kineo-studio[data-appearance="dark"] .phone .hero { border-top: 1px solid rgba(255,255,255,.08); }
+@media (max-width: 500px) {
+  #kineo-studio #ks-stage, #kineo-studio #ks-stage.board { overflow-x: auto; justify-content: start; padding-inline: 8px; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  #kineo-studio .gradient-blur { display: none; }
+  #kineo-studio .status, #kineo-studio .action-zone, #kineo-studio .tabs { background: var(--ks-bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
+  #kineo-studio .action-zone, #kineo-studio .tabs { border-top: 1px solid var(--ks-line); }
+}
+
+
+/* Pass 3A — one visual-emphasis axis, three complete directions.
+   Shared geometry is illustrative/NTS; semantic safety roles remain invariant. */
+#kineo-studio { --ks-art-fill: light-dark(#B5CEBA, #4F7160); --ks-art-hairline: var(--ks-line); --ks-accent: #C7F36A; }
+#kineo-studio .phone { border: 0; outline: 1px solid var(--ks-line); }
+#kineo-studio .phone.safe-area-only { outline: 0; }
+#kineo-studio .ks-art { display: block; width: 100%; height: auto; flex-shrink: 0; stroke-width: initial; overflow: visible; }
+#kineo-studio .ks-art text { font-family: var(--kineo-font-product); font-variant-numeric: tabular-nums; }
+#kineo-studio .welcome-art { margin: 16px 0 24px; }
+#kineo-studio .welcome-preview { aspect-ratio: 322 / 196; }
+#kineo-studio .choice.area-choice > .area-emblem { display: block; width: 44px; height: 44px; flex: 0 0 44px; }
+#kineo-studio .row > .area-emblem { width: 40px; height: 40px; flex: 0 0 40px; }
+#kineo-studio .area-choice { min-height: 80px; gap: 16px; }
+#kineo-studio .media { height: 224px; min-height: 224px; flex-shrink: 0; padding: 0; background: var(--ks-soft); color: var(--ks-ink); }
+#kineo-studio .media .movement-stage { width: 100%; height: 224px; }
+#kineo-studio .media-review { position: absolute; left: 16px; bottom: 12px; display: flex; align-items: center; gap: 8px; max-width: calc(100% - 32px); padding: 8px 12px; border-radius: 999px; background: var(--ks-surface); color: var(--ks-muted); font-size: 11px; line-height: 1.25; box-shadow: var(--ks-shadow-sm); }
+#kineo-studio .review-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ks-muted); flex-shrink: 0; }
+#kineo-studio .timer-instrument { width: 100%; height: 144px; margin: 0 auto 8px; }
+#kineo-studio .hero { isolation: isolate; }
+#kineo-studio .hero-contour { position: absolute; width: 144px; height: 260px; right: -8px; top: -12px; opacity: .36; z-index: -1; pointer-events: none; }
+#kineo-studio .hero-content { position: relative; }
+#kineo-studio .hero-content p { max-width: 28ch; }
+#kineo-studio .hero-content .pill { background: transparent; padding-inline: 0; }
+#kineo-studio .phone:has(.head-routine) .topline { margin-bottom: 12px; }
+#kineo-studio .phone .head-routine { margin-bottom: 12px; }
+#kineo-studio .phone .head-routine .head-context { margin-bottom: 8px; font-size: 12px; }
+#kineo-studio .phone .head-routine h1 { font-size: 28px; line-height: 1.15; }
+#kineo-studio .phone:has(.head-routine) .media { margin: 8px 0; }
+#kineo-studio .phone:has(.head-routine) .duo .btn { min-height: 44px; font-size: 14px; }
+#kineo-studio .phone button:focus-visible { outline: 3px solid var(--ks-ink); outline-offset: 4px; }
+#kineo-studio .ks-tools .ks-direction { font: 500 11px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; }
+#kineo-studio .ks-tools .ks-direction select { min-height: 44px; color-scheme: dark; background: #202020; border: 1px solid #555; color: #FAFAFA; font: 500 13px/1.3 -apple-system, BlinkMacSystemFont, sans-serif; border-radius: 12px; }
+#kineo-studio .ks-tools .ks-direction select:focus-visible { outline: 2px solid #777; outline-offset: 3px; }
+#kineo-studio .ks-tools[hidden] { display: none; }
+
+/* A — Warm Editorial Sanctuary: type and open paper carry the hierarchy. */
+#kineo-studio[data-variant="editorial"] {
+  --ks-bg: light-dark(#F7F4ED, #171C18);
+  --ks-surface: light-dark(#FFFEF9, #273129);
+  --ks-soft: light-dark(#EAEDE2, #202820);
+  --ks-ink: light-dark(#24372D, #F3F0E6);
+  --ks-muted: light-dark(#576557, #BFC8B9);
+  --ks-line: light-dark(#CDD4C7, #4A594B);
+  --ks-action: light-dark(#285347, #C7F36A);
+  --ks-link: light-dark(#285347, #B8D0BC);
+  --ks-tab-active: light-dark(#24372D, #F3F0E6);
+  --ks-art-fill: light-dark(#FFFEF9, #273129);
+}
+#kineo-studio[data-variant="editorial"] .phone .content { padding-block: 24px; }
+#kineo-studio[data-variant="editorial"] .phone h1,
+#kineo-studio[data-variant="editorial"] .phone h2 { font-family: "New York", "Iowan Old Style", "Instrument Serif", Georgia, serif; font-weight: 400; letter-spacing: -.025em; }
+#kineo-studio[data-variant="editorial"] .phone h1 { font-size: 42px; line-height: 1.06; }
+#kineo-studio[data-variant="editorial"] .phone h2 { font-size: 30px; line-height: 1.12; }
+#kineo-studio[data-variant="editorial"] .phone .head { margin-bottom: 32px; }
+#kineo-studio[data-variant="editorial"] .phone .head-context { font-weight: 450; }
+#kineo-studio[data-variant="editorial"] .phone p { font-size: 16px; line-height: 1.6; }
+#kineo-studio[data-variant="editorial"] .phone .sectiontitle { margin-top: 32px; padding-bottom: 8px; border-bottom: 1px solid var(--ks-line); }
+#kineo-studio[data-variant="editorial"] .phone .hero { border-radius: 8px; padding: 24px; background: var(--ks-soft); color: var(--ks-ink); box-shadow: none; border: 1px solid var(--ks-line); }
+#kineo-studio[data-variant="editorial"] .phone .hero h2 { font-size: 34px; max-width: 10ch; }
+#kineo-studio[data-variant="editorial"] .phone .hero .btn { background: var(--ks-action); color: var(--ks-on); }
+#kineo-studio[data-variant="editorial"] .phone .hero-contour { opacity: .3; right: 0; }
+#kineo-studio[data-variant="editorial"] .phone .plan-focal,
+#kineo-studio[data-variant="editorial"] .phone .panel.focal,
+#kineo-studio[data-variant="editorial"] .phone .focal-surface { padding: 24px 0; border: 0; border-block: 1px solid var(--ks-line); border-radius: 0; background: transparent; box-shadow: none; }
+#kineo-studio[data-variant="editorial"] .phone .plan-level { font-weight: 500; }
+#kineo-studio[data-variant="editorial"] .phone .plan-meta { border: 0; padding-top: 0; }
+#kineo-studio[data-variant="editorial"] .phone .panel.soft { background: var(--ks-soft); border-radius: 8px; padding: 24px; }
+#kineo-studio[data-variant="editorial"] .phone .btn,
+#kineo-studio[data-variant="editorial"] .phone .field input { border-radius: 8px; box-shadow: none; }
+#kineo-studio[data-variant="editorial"] .phone .choice { padding-block: 20px; }
+#kineo-studio[data-variant="editorial"] .phone .seg { border-radius: 8px; background: transparent; border: 1px solid var(--ks-line); }
+#kineo-studio[data-variant="editorial"] .phone .seg button { border-radius: 4px; }
+#kineo-studio[data-variant="editorial"] .phone .seg .active { background: var(--ks-soft); box-shadow: none; }
+#kineo-studio[data-variant="editorial"] .phone .media { background: transparent; border-block: 1px solid var(--ks-line); border-radius: 0; }
+#kineo-studio[data-variant="editorial"] .phone .media-review { background: var(--ks-bg); border-radius: 4px; box-shadow: none; padding-inline: 0; }
+#kineo-studio[data-variant="editorial"] .phone .stage-botanical { opacity: .35; }
+#kineo-studio[data-variant="editorial"] .phone .notice { border-radius: 10px; background: var(--ks-soft); color: var(--ks-ink); border: 1px solid var(--ks-line); }
+#kineo-studio[data-variant="editorial"] .phone .notice h3,
+#kineo-studio[data-variant="editorial"] .phone .notice p { color: var(--ks-ink); }
+#kineo-studio[data-variant="editorial"] .phone .event { margin-block: 32px; }
+#kineo-studio[data-variant="editorial"] .phone .head-routine { margin-bottom: 12px; }
+#kineo-studio[data-variant="editorial"] .phone .head-routine h1 { font-size: 32px; }
+#kineo-studio[data-variant="editorial"] .phone .head-routine .head-context { font-family: var(--kineo-font-product); }
+
+/* B — Tactile Apple Craft: precise controls and neutral layered elevation. */
+#kineo-studio[data-variant="tactile"] {
+  --ks-bg: light-dark(#F7F6F1, #0B130F);
+  --ks-surface: light-dark(#FFFFFF, #192A22);
+  --ks-soft: light-dark(#EDF2EB, #13201A);
+  --ks-ink: light-dark(#142A21, #F3F7F2);
+  --ks-muted: light-dark(#52675C, #B8C9BC);
+  --ks-line: light-dark(#D4DED4, #3C5144);
+  --ks-action: light-dark(#1D463B, #C7F36A);
+  --ks-art-fill: light-dark(#B5CEBA, #4F7160);
+}
+#kineo-studio[data-variant="tactile"] .phone h1,
+#kineo-studio[data-variant="tactile"] .phone h2 { font-family: -apple-system, "SF Pro Display", BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+#kineo-studio[data-variant="tactile"] .phone h1 { font-size: 36px; line-height: 1.1; font-weight: 650; letter-spacing: -.032em; }
+#kineo-studio[data-variant="tactile"] .phone .btn { border-radius: 18px; }
+#kineo-studio[data-variant="tactile"] .phone .btn:not(.quiet):not(.secondary):not(.destructive-outline):not(:disabled) { box-shadow: var(--ks-shadow-sm); }
+#kineo-studio[data-variant="tactile"] .phone .field input { background: var(--ks-surface); box-shadow: var(--ks-shadow-sm); border: 0; border-radius: 16px; }
+#kineo-studio[data-variant="tactile"] .phone .plan-focal,
+#kineo-studio[data-variant="tactile"] .phone .panel.focal,
+#kineo-studio[data-variant="tactile"] .phone .focal-surface { border: 0; border-top: 1px solid light-dark(rgba(255,255,255,.85), rgba(255,255,255,.08)); border-radius: 24px; box-shadow: var(--ks-shadow-md); }
+#kineo-studio[data-variant="tactile"] .phone .hero { border-top: 1px solid rgba(255,255,255,.08); box-shadow: var(--ks-shadow-md); }
+#kineo-studio[data-variant="tactile"] .phone .seg { padding: 4px; border-radius: 999px; gap: 4px; }
+#kineo-studio[data-variant="tactile"] .phone .seg button { border-radius: 999px; font-weight: 550; }
+#kineo-studio[data-variant="tactile"] .phone .seg .active { border-top: 1px solid light-dark(rgba(255,255,255,.9), rgba(255,255,255,.08)); box-shadow: var(--ks-shadow-sm); }
+#kineo-studio[data-variant="tactile"] .phone .plan-level { display: inline-flex; padding: 8px 12px; border-radius: 999px; background: var(--ks-soft); font-size: 12px; }
+#kineo-studio[data-variant="tactile"] .phone .media { border: 1px solid light-dark(rgba(255,255,255,.9),rgba(255,255,255,.08)); border-radius: 24px; }
+#kineo-studio[data-variant="tactile"] .phone .stage-botanical { opacity: .75; }
+#kineo-studio[data-variant="tactile"] .phone .tabs button.active::before { display: none; }
+#kineo-studio[data-variant="tactile"] .phone .notice { border-radius: 18px; }
+#kineo-studio[data-variant="tactile"] .phone .head-routine h1 { font-size: 28px; }
+
+/* C — Sculptural Botanical: filled masses, quiet secondary rows, bold silhouettes. */
+#kineo-studio[data-variant="sculptural"] {
+  --ks-bg: light-dark(#DCE6D5, #0B130F);
+  --ks-surface: light-dark(#F2F5ED, #192A22);
+  --ks-soft: light-dark(#C5D6BD, #23392B);
+  --ks-ink: light-dark(#142A21, #F1F6EB);
+  --ks-muted: light-dark(#435B46, #B9CCB6);
+  --ks-line: light-dark(#A5B9A1, #48664F);
+  --ks-action: light-dark(#142A21, #C7F36A);
+  --ks-link: light-dark(#234E37, #BAD1B9);
+  --ks-tab-active: light-dark(#142A21, #F1F6EB);
+  --ks-art-fill: light-dark(#6A9276, #729878);
+}
+#kineo-studio[data-variant="sculptural"] .phone h1 { font-size: 38px; line-height: 1.06; letter-spacing: -.045em; font-weight: 750; }
+#kineo-studio[data-variant="sculptural"] .phone h2 { font-size: 28px; line-height: 1.12; letter-spacing: -.03em; font-weight: 700; }
+#kineo-studio[data-variant="sculptural"] .phone .head-context { font-weight: 500; }
+#kineo-studio[data-variant="sculptural"] .phone .hero { background: light-dark(#16261F, #1B3024); color: #F4F7F0; border: 1px solid light-dark(transparent, rgba(199,243,106,.22)); border-radius: 32px 8px 32px 32px; box-shadow: none; padding: 24px; }
+#kineo-studio[data-variant="sculptural"] .phone .hero h2 { font-size: 32px; font-weight: 700; max-width: 10ch; }
+#kineo-studio[data-variant="sculptural"] .phone .hero .btn { background: light-dark(#DCE6D5, #C7F36A); color: #10241B; }
+#kineo-studio[data-variant="sculptural"] .phone .hero-contour { width: 160px; opacity: .5; right: -16px; }
+#kineo-studio[data-variant="sculptural"] .phone .plan-focal,
+#kineo-studio[data-variant="sculptural"] .phone .panel.focal,
+#kineo-studio[data-variant="sculptural"] .phone .focal-surface { border: 0; border-radius: 8px 32px 32px 32px; box-shadow: none; padding: 24px; background: var(--ks-surface); }
+#kineo-studio[data-variant="sculptural"] .phone .plan-level { font-size: 14px; font-weight: 700; }
+#kineo-studio[data-variant="sculptural"] .phone .plan-meta { border: 0; background: var(--ks-soft); padding: 12px 16px; border-radius: 12px; }
+#kineo-studio[data-variant="sculptural"] .phone .panel.soft { border-radius: 24px 8px 24px 24px; }
+#kineo-studio[data-variant="sculptural"] .phone .row { border: 0; padding-block: 16px; }
+#kineo-studio[data-variant="sculptural"] .phone .row + .row { margin-top: 4px; }
+#kineo-studio[data-variant="sculptural"] .phone .choice { border: 0; border-radius: 16px; padding: 16px; background: var(--ks-soft); margin-bottom: 8px; }
+#kineo-studio[data-variant="sculptural"] .phone .btn,
+#kineo-studio[data-variant="sculptural"] .phone .seg,
+#kineo-studio[data-variant="sculptural"] .phone .seg button { border-radius: 999px; box-shadow: none; }
+#kineo-studio[data-variant="sculptural"] .phone .field input { background: var(--ks-surface); border: 0; border-radius: 16px; }
+#kineo-studio[data-variant="sculptural"] .phone .media { border: 0; border-radius: 32px 8px 32px 8px; background: var(--ks-soft); }
+#kineo-studio[data-variant="sculptural"] .phone .media-review { box-shadow: none; }
+#kineo-studio[data-variant="sculptural"] .phone .sectiontitle { margin-top: 32px; }
+#kineo-studio[data-variant="sculptural"] .phone .timeline { border-left: 0; padding-left: 24px; margin-left: 0; }
+#kineo-studio[data-variant="sculptural"] .phone .event { padding: 16px; background: var(--ks-soft); border-radius: 16px; }
+#kineo-studio[data-variant="sculptural"] .phone .event::before { left: -20px; top: 24px; width: 8px; height: 8px; }
+#kineo-studio[data-variant="sculptural"] .phone .notice { border-radius: 18px; }
+#kineo-studio[data-variant="sculptural"] .phone .tabs button.active::before { display: none; }
+#kineo-studio[data-variant="sculptural"] .phone .tabs button.active { background: transparent; }
+#kineo-studio[data-variant="sculptural"] .phone .head-routine h1 { font-size: 28px; letter-spacing: -.025em; }
+@media (prefers-reduced-motion: reduce) {
+  #kineo-studio .phone button { transition: none; }
+  #kineo-studio .phone button:active:not(:disabled) { transform: none; }
+}
+
+/* Pass 3B — task-specific composition. Shared rails: 20 outer / 16 row /
+   12 within controls / 24 between decisions / 32 between unrelated sections. */
+#kineo-studio .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+#kineo-studio .phone .content { scrollbar-width: thin; scrollbar-color: var(--ks-line) transparent; scroll-padding-block: 24px; overscroll-behavior: contain; }
+#kineo-studio .phone .content::-webkit-scrollbar { display: block; width: 4px; }
+#kineo-studio .phone .content::-webkit-scrollbar-thumb { background: var(--ks-line); border-radius: 999px; }
+#kineo-studio .phone .content > * { flex-shrink: 0; }
+#kineo-studio .phone :is(button,label,p,h1,h2,h3,small,strong) { overflow-wrap: anywhere; }
+#kineo-studio .phone .row { text-align: start; }
+#kineo-studio .phone .textlink { min-height: 44px; text-decoration: underline; text-underline-offset: 4px; flex-shrink: 0; }
+#kineo-studio .phone input { caret-color: var(--ks-ink); }
+#kineo-studio .phone ::selection { background: var(--ks-ink); color: var(--ks-bg); }
+
+/* Answers stay put while selected: 362 - 32 inset - 12 gap - 24 ring = 294. */
+#kineo-studio .phone .answer-list { margin: 0 0 24px; padding: 0; border: 0; min-inline-size: 0; display: grid; gap: 8px; }
+#kineo-studio .phone .answer-list .radio-choice { position: relative; display: flex; min-height: 60px; padding: 16px; gap: 12px; margin: 0; border: 0; border-radius: 16px; background: var(--ks-soft); box-shadow: none; text-align: start; cursor: pointer; }
+#kineo-studio .phone .radio-choice input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+#kineo-studio .phone .radio-choice .choice-copy { flex: 1 1 0%; min-width: 0; }
+#kineo-studio .phone .radio-choice .radio-ring { flex: 0 0 24px; width: 24px; height: 24px; border: 2px solid var(--ks-muted); border-radius: 50%; display: grid; place-items: center; }
+#kineo-studio .phone .radio-choice:has(input:checked) { outline: 2px solid var(--ks-selection); outline-offset: -2px; }
+#kineo-studio .phone .radio-choice input:checked ~ .radio-ring { border-color: var(--ks-selection); }
+#kineo-studio .phone .radio-choice input:checked ~ .radio-ring::after { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--ks-selection); }
+#kineo-studio .phone .radio-choice:has(input:focus-visible) { outline: 3px solid var(--ks-ink); outline-offset: 4px; }
+#kineo-studio .phone .radio-choice:has(input:disabled) { opacity: .55; cursor: not-allowed; }
+#kineo-studio .phone .answer-list .area-choice { min-height: 80px; }
+#kineo-studio .phone .answer-continue { margin-block-start: 0; }
+#kineo-studio .phone:is(.screen-adult,.screen-goal,.screen-checkin,.screen-movement,.screen-checkin-second,.screen-second-movement,.screen-safety-check,.screen-recheck,.screen-feedback,.screen-feedback-back,.screen-areas,.screen-second,.screen-edit-goal,.screen-appearance,.screen-reminders) .head { margin-block-end: 24px; }
+#kineo-studio .phone:is(.screen-adult,.screen-goal,.screen-checkin,.screen-movement,.screen-checkin-second,.screen-second-movement,.screen-safety-check,.screen-recheck,.screen-feedback,.screen-feedback-back,.screen-areas,.screen-second,.screen-edit-goal,.screen-appearance,.screen-reminders) .head h1 { font-size: 32px; line-height: 1.15; }
+#kineo-studio .phone:is(.screen-adult,.screen-goal,.screen-checkin,.screen-movement,.screen-checkin-second,.screen-second-movement,.screen-safety-check,.screen-recheck,.screen-feedback,.screen-feedback-back,.screen-areas,.screen-second,.screen-edit-goal,.screen-appearance,.screen-reminders) .content > .btn.quiet:last-child { margin-block-start: 12px; }
+#kineo-studio .phone .question-help { margin-block-start: 16px; align-self: flex-start; }
+#kineo-studio[data-variant="editorial"] .phone .answer-list .radio-choice { border-radius: 8px; }
+#kineo-studio[data-variant="sculptural"] .phone .answer-list .radio-choice { border-radius: 16px; }
+
+#kineo-studio .screen-welcome .head { margin-block-end: 16px; }
+#kineo-studio .screen-welcome .head h1 { font-size: 36px; line-height: 1.1; max-width: 16ch; }
+#kineo-studio .screen-welcome .welcome-art { margin: 16px 0 24px; }
+#kineo-studio .screen-welcome figcaption { font-size: 12px; line-height: 1.4; color: var(--ks-muted); margin-block-start: 8px; }
+#kineo-studio .screen-welcome .welcome-actions .btn:first-child { margin-block-start: 0; }
+#kineo-studio .screen-welcome .welcome-actions .fine { margin-block-end: 0; }
+#kineo-studio .phone:is(.screen-today,.screen-ready) .head { margin-block-end: 24px; }
+#kineo-studio .phone:is(.screen-today,.screen-ready) .hero { margin-block: 0 24px; }
+#kineo-studio .phone:is(.screen-today,.screen-ready) .hero h2 { margin-block: 0 12px; max-width: 12ch; font-size: 30px; }
+#kineo-studio .phone .rhythm .sectiontitle { margin: 0; border: 0; padding: 0; }
+#kineo-studio .phone .rhythm p { margin: 8px 0 0; }
+#kineo-studio .phone .week { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); list-style: none; padding: 0; gap: 4px; margin: 12px 0; }
+#kineo-studio .phone .day { gap: 8px; }
+#kineo-studio .phone .day b { width: 32px; height: 32px; background: transparent; font-variant-numeric: tabular-nums; }
+#kineo-studio .phone .day.done b { background: var(--ks-soft); color: var(--ks-ink); }
+#kineo-studio .phone .day.done svg { width: 16px; height: 16px; }
+#kineo-studio .phone .day.now b { outline-color: var(--ks-muted); outline-offset: 0; }
+#kineo-studio .phone .focus-summary { display: flex; align-items: center; gap: 12px; margin-block-start: 24px; }
+#kineo-studio .phone .focus-summary > .area-emblem { width: 40px; height: 40px; }
+#kineo-studio .phone .focus-summary > div { flex: 1; min-width: 0; }
+#kineo-studio .phone .focus-summary p { margin: 4px 0 0; font-size: 14px; color: var(--ks-ink); }
+
+#kineo-studio .phone:is(.screen-plan,.screen-standard,.screen-balanced) .topline { margin-block-end: 16px; }
+#kineo-studio .phone .plan-focal { margin: 0 0 24px; padding: 20px; }
+#kineo-studio .phone .plan-focal h1 { font-size: 30px; line-height: 1.12; margin: 12px 0 20px; }
+#kineo-studio .phone .plan-focal .plan-reason h2 { font-family: var(--kineo-font-product); font-size: 14px; font-weight: 650; letter-spacing: 0; margin: 0 0 8px; }
+#kineo-studio .phone .plan-focal .plan-reason p { font-size: 15px; line-height: 1.5; margin: 0 0 16px; }
+#kineo-studio .phone .plan-focal .plan-meta { margin: 0; font-size: 13px; color: var(--ks-muted); font-variant-numeric: tabular-nums; }
+#kineo-studio .phone .plan-level { margin: 0; }
+#kineo-studio .phone .duration-choice { margin-block-end: 24px; }
+#kineo-studio .phone .duration-choice .seg { margin: 0 0 8px; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+#kineo-studio .phone .duration-choice .seg button { min-height: 52px; min-width: 0; padding: 8px; font-variant-numeric: tabular-nums; }
+#kineo-studio .phone .duration-choice p { margin: 0; text-align: center; }
+#kineo-studio .phone .sequence-disclosure { margin-block-end: 16px; }
+#kineo-studio .phone .sequence-disclosure summary { cursor: pointer; min-height: 44px; padding-block: 8px; font-size: 17px; font-weight: 600; }
+#kineo-studio .phone .sequence-disclosure summary span { font-weight: 400; font-size: 13px; color: var(--ks-muted); margin-inline-start: 8px; }
+#kineo-studio .phone .movement-sequence { list-style: none; padding: 0; margin: 8px 0 0; }
+#kineo-studio .phone .movement-sequence li { display: flex; gap: 12px; align-items: center; padding-block: 12px; }
+#kineo-studio .phone .sequence-number { flex: 0 0 24px; color: var(--ks-muted); font-variant-numeric: tabular-nums; }
+#kineo-studio .phone .movement-sequence li > div { flex: 1; min-width: 0; }
+#kineo-studio .phone .movement-sequence strong { display: block; font-size: 15px; font-weight: 550; }
+#kineo-studio .phone .movement-sequence small { display: block; font-size: 12px; color: var(--ks-muted); margin-block-start: 4px; }
+#kineo-studio[data-variant="editorial"] .phone .plan-focal { padding-inline: 0; }
+
+#kineo-studio .phone .safety-focal { background: var(--ks-safety-soft); color: var(--ks-safety); padding: 24px; border-radius: 24px; margin-block-end: 24px; }
+#kineo-studio .phone .safety-focal > svg { width: 24px; height: 24px; margin-block-end: 16px; }
+#kineo-studio .phone .safety-focal h2 { color: var(--ks-safety); font-size: 24px; line-height: 1.2; }
+#kineo-studio .phone .safety-focal h3 { margin-block: 24px 8px; font-size: 16px; }
+#kineo-studio .phone .safety-focal p { color: var(--ks-safety); font-size: 15px; margin-block-end: 0; }
+#kineo-studio .phone .safety-return { font-size: 14px; margin-block-end: 24px; }
+#kineo-studio .screen-withheld .head h1 { max-width: none; font-size: 32px; }
+#kineo-studio .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content { padding-block: 12px; }
+#kineo-studio .phone .pacing-state { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-block: 6px; }
+#kineo-studio .phone .pacing-state .timer-instrument { width: 120px; height: 120px; margin: 0; }
+#kineo-studio .phone .timer-state-pill { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; text-align: center; margin-block-start: 4px; padding: 4px 12px; border-radius: 999px; background: var(--ks-soft); color: var(--ks-ink); font-size: .8125rem; line-height: 1.35; font-weight: 600; letter-spacing: -.01em; overflow-wrap: anywhere; }
+#kineo-studio .phone .routine-caption { font-size: 14px; line-height: 1.4; font-weight: 500; color: var(--ks-muted); text-align: center; margin: 4px 0 12px; }
+#kineo-studio .phone .routine-controls { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+#kineo-studio .phone .routine-controls .btn { margin: 0; min-height: 48px; padding: 12px 4px; font-size: 13px; border-radius: 12px; }
+#kineo-studio .phone .action-zone { max-height: 45%; overflow-y: auto; overscroll-behavior: contain; }
+#kineo-studio .phone .action-zone .btn[data-go="stop"] { font-weight: 650; }
+
+#kineo-studio .screen-history .head { margin-block-end: 16px; }
+#kineo-studio .phone .consistency { margin-block-end: 32px; }
+#kineo-studio .phone .consistency p { margin: 0 0 8px; }
+#kineo-studio .phone .consistency strong { font-size: 17px; color: var(--ks-ink); font-variant-numeric: tabular-nums; }
+#kineo-studio .phone .consistency .fine { margin: 0; font-size: 12px; }
+#kineo-studio .phone .history-timeline > h2 { font: 600 15px/1.4 var(--kineo-font-product); margin: 32px 0 16px; color: var(--ks-muted); letter-spacing: 0; }
+#kineo-studio .phone .history-timeline > h2:first-child { margin-block-start: 0; }
+#kineo-studio .phone .history-entry { display: grid; grid-template-columns: 44px minmax(0,1fr); gap: 12px; margin-block: 16px 24px; }
+#kineo-studio .phone .history-entry h3 { font-size: 16px; }
+#kineo-studio .phone .history-entry p { font-size: 13px; margin: 4px 0; }
+#kineo-studio .phone .event-time { color: var(--ks-muted); font-size: 12px; padding-block-start: 4px; font-variant-numeric: tabular-nums; }
+#kineo-studio .phone .data-tools { margin-block-end: 32px; }
+#kineo-studio .phone .reset-group .row { border: 0; padding-block-end: 8px; }
+#kineo-studio .phone .retention-note { display: flex; gap: 8px; align-items: flex-start; padding: 12px 0; margin: 0; color: var(--ks-safety); font-size: 13px; }
+#kineo-studio .phone .retention-note svg { flex: 0 0 20px; }
+#kineo-studio .phone .destructive-section { margin-block-start: 32px; padding-block-start: 24px; border-block-start: 1px solid var(--ks-line); }
+#kineo-studio .phone .destructive-section h2 { font-size: 20px; color: var(--ks-red); }
+#kineo-studio .phone .destructive-section p { font-size: 14px; }
+#kineo-studio .phone .btn.destructive-outline { color: var(--ks-red); background: transparent; border: 1px solid var(--ks-red); box-shadow: none; }
+
+/* Stable controls, touch-safe feedback; nothing animates on theme changes. */
+#kineo-studio .phone button { transition: none; -webkit-tap-highlight-color: transparent; }
+#kineo-studio .phone button:active:not(:disabled) { transform: none; }
+
+@media (hover: hover) and (pointer: fine) {
+  #kineo-studio .phone .radio-choice:hover:not(:has(input:focus-visible)) { outline: 1px solid var(--ks-muted); outline-offset: -1px; }
+  #kineo-studio .phone .radio-choice:has(input:checked):hover:not(:has(input:focus-visible)) { outline: 2px solid var(--ks-selection); outline-offset: -2px; }
+}
+@media (forced-colors: active) {
+  #kineo-studio .phone :is(.btn,.plan-focal,.hero,.radio-choice,.safety-focal) { border: 1px solid ButtonText; }
+  #kineo-studio .phone .radio-choice input:checked ~ .radio-ring::after { background: Highlight; forced-color-adjust: none; }
+}
+/* 402 × 874 is the master, not a minimum width. A narrow review window reflows. */
+@media (max-width: 480px) {
+  #kineo-studio { padding-inline: 0; }
+  #kineo-studio #ks-stage, #kineo-studio #ks-stage.board { padding-inline: 0; grid-template-columns: minmax(0,1fr); overflow-x: visible; }
+  #kineo-studio .phone { width: min(402px,100%); }
+  #kineo-studio .ks-tools, #kineo-studio .ks-meta, #kineo-studio .ks-bar, #kineo-studio .ks-bottom { padding-inline: 12px; }
+  #kineo-studio .ks-tools label { min-width: 0; flex-basis: 44%; }
+  #kineo-studio .art-label { flex-wrap: wrap; gap: 8px; padding-inline: 12px; }
+}
+
+/* Pass 3C: stable native selection, honest save boundaries, unboxed explanation. */
+#kineo-studio .phone .content:has(.answer-list) > .question-tail:last-child { margin-block-start: 0; padding-block-start: 24px; }
+#kineo-studio .phone .area-selection .checkbox-ring { border-radius: 8px; }
+#kineo-studio .phone .area-selection input:checked ~ .checkbox-ring::after { width: 12px; height: 7px; border: solid var(--ks-selection); border-width: 0 0 2px 2px; border-radius: 0; background: transparent; transform: rotate(-45deg); margin-block-start: -4px; }
+#kineo-studio .phone .selection-status { color: var(--ks-safety); font-size: .8125rem; line-height: 1.5; margin: 8px 0 0; }
+#kineo-studio .phone .selection-status:empty { margin: 0; }
+/* Pass 5C: recover initial-fold clearance without shrinking focus-area targets. */
+#kineo-studio .phone.screen-change-areas .head-question { margin-block-end: 18px; }
+#kineo-studio[data-variant="editorial"] .phone.screen-change-areas .head-question { margin-block-end: 18px; }
+#kineo-studio[data-variant="editorial"] .phone.screen-change-areas .content { padding-block-start: 16px; }
+#kineo-studio .phone.screen-change-areas .head-question p { max-width: none; }
+#kineo-studio .phone.screen-change-areas .fine { font-size: .8125rem; line-height: 1.5; }
+#kineo-studio .phone.screen-change-areas .notice p { font-size: .875rem; line-height: 1.5; }
+#kineo-studio .phone.screen-change-areas .area-selection { gap: 8px; margin-block-end: 16px; }
+#kineo-studio .phone.screen-change-areas .area-selection .radio-choice { min-height: 72px; padding-block: 12px; }
+#kineo-studio .phone.screen-change-areas .question-tail { margin-block: 8px; padding-block-start: 0; }
+#kineo-studio .phone.screen-change-areas .notice { margin-block-start: 8px; padding: 12px 14px; }
+#kineo-studio .phone .why-breakdown { margin-block-end: 24px; }
+#kineo-studio .phone .why-breakdown > div { padding-block: 16px; }
+#kineo-studio .phone .why-breakdown > div + div { border-block-start: 1px solid var(--ks-line); }
+#kineo-studio .phone .why-breakdown h3 { margin-block-end: 8px; }
+#kineo-studio .phone .why-breakdown p:last-child { margin-block-end: 0; }
+#kineo-studio .phone :is(.panel,.content) > .plan-level { margin-block-end: 8px; }
+@media (forced-colors: active) {
+  #kineo-studio .phone .area-selection input:checked ~ .checkbox-ring::after { border-color: Highlight; background: transparent; }
+}
+
+/* Pass 4: state feedback, not decorative navigation. */
+#kineo-studio .phone .radio-choice { outline: 2px solid transparent; outline-offset: -2px; }
+#kineo-studio .phone .radio-choice .radio-ring::after { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--ks-selection); transform: scale(0.5); opacity: 0; }
+#kineo-studio .phone .radio-choice input:checked ~ .radio-ring::after { transform: scale(1); opacity: 1; }
+#kineo-studio .phone .area-selection .checkbox-ring::after { width: 12px; height: 7px; border: solid var(--ks-selection); border-width: 0 0 2px 2px; border-radius: 0; background: transparent; transform: rotate(-45deg) scale(0.5); margin-block-start: -4px; }
+#kineo-studio .phone .area-selection input:checked ~ .checkbox-ring::after { transform: rotate(-45deg) scale(1); opacity: 1; }
+#kineo-studio .phone .radio-choice:has(input:focus-visible) { outline: 3px solid var(--ks-ink); outline-offset: 4px; transition: none; }
+#kineo-studio .phone .duration-choice .seg { position: relative; isolation: isolate; gap: 0; }
+#kineo-studio .phone .duration-choice .seg::before { content: ''; position: absolute; inline-size: calc(50% - 4px); inset-block: 4px; inset-inline-start: 4px; border-radius: 999px; background: var(--ks-selected-surface); border: 2px solid var(--ks-selection); box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); z-index: 0; pointer-events: none; transform: translate3d(0%, 0, 0); }
+#kineo-studio .phone .duration-choice .seg[data-active-index="1"]::before { transform: translate3d(100%, 0, 0); }
+#kineo-studio .phone .duration-choice .seg[data-active-index="1"]:dir(rtl)::before { transform: translate3d(-100%, 0, 0); }
+#kineo-studio[data-variant] .phone .duration-choice .seg button { position: relative; z-index: 1; background: transparent; box-shadow: none; border: 0; font-weight: 500; color: var(--ks-muted); }
+#kineo-studio[data-variant] .phone .duration-choice .seg button.active { font-weight: 700; color: var(--ks-ink); }
+#kineo-studio[data-variant="tactile"] .phone .duration-choice .seg::before { box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); }
+#kineo-studio[data-variant="editorial"] .phone .duration-choice .seg::before { --ks-selected-surface: light-dark(var(--ks-surface), #2A362D); border-radius: 4px; box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); }
+#kineo-studio[data-variant="sculptural"] .phone .duration-choice .seg::before { border-radius: 999px; box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); }
+#kineo-studio[data-appearance="dark"] .phone .duration-choice .seg::before { box-shadow: 0 2px 8px rgba(0,0,0,.36), inset 0 1px 0 rgba(255,255,255,.18); }
+@media (prefers-color-scheme: dark) {
+  #kineo-studio[data-appearance="system"] .phone .duration-choice .seg::before { box-shadow: 0 2px 8px rgba(0,0,0,.36), inset 0 1px 0 rgba(255,255,255,.18); }
+}
+#kineo-studio .phone .flow-progress { position: relative; block-size: 4px; margin-block: 0 16px; border-radius: 999px; background: var(--ks-soft); overflow: hidden; contain: layout paint; }
+#kineo-studio .phone .flow-progress-fill { position: absolute; inset-block: 0; inset-inline-start: 0; border-radius: inherit; background: var(--ks-ink); }
+#kineo-studio .phone .timer-controls { display: none !important; }
+#kineo-studio .phone .timer-controls button { min-height: 44px; padding: 8px 12px; border: 1px solid var(--ks-line); border-radius: 999px; color: var(--ks-ink); background: var(--ks-soft); font-size: 12px; font-variant-numeric: tabular-nums; }
+#kineo-studio .phone .timer-instrument text { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: no-preference) {
+  #kineo-studio:not([data-motion="reduced"]) .phone :is(.btn,.row,.seg button,.iconbutton) { transition: transform var(--kineo-dur-press) var(--kineo-ease-out-quart); }
+  #kineo-studio:not([data-motion="reduced"]) .phone .btn:not(.static):not(:disabled):active { transform: scale(0.97); }
+  #kineo-studio:not([data-motion="reduced"]) .phone .radio-choice:not(:has(input:disabled)):active { transform: scale(0.98); }
+  #kineo-studio:not([data-motion="reduced"]) .phone .row:not(:disabled):active { transform: scale(0.985); }
+  #kineo-studio:not([data-motion="reduced"]) .phone .seg button:not(:disabled):active { transform: scale(0.97); }
+  #kineo-studio:not([data-motion="reduced"]) .phone .iconbutton:not(:disabled):active { transform: scale(0.94); }
+  #kineo-studio:not([data-motion="reduced"]) .phone .radio-choice { transition: transform var(--kineo-dur-press) var(--kineo-ease-out-quart), background-color var(--kineo-dur-select) var(--kineo-ease-out-quart), outline-color var(--kineo-dur-select) var(--kineo-ease-out-quart); }
+  #kineo-studio:not([data-motion="reduced"]) .phone :is(.radio-ring,.checkbox-ring)::after { transition: transform var(--kineo-dur-select) var(--kineo-ease-spring), opacity var(--kineo-dur-select) var(--kineo-ease-out-quart); }
+  #kineo-studio:not([data-motion="reduced"]) .phone :is(.answer-continue,[data-save-areas]) { transition: background-color var(--kineo-dur-select) var(--kineo-ease-out-quart), color var(--kineo-dur-select) var(--kineo-ease-out-quart), transform var(--kineo-dur-press) var(--kineo-ease-out-quart); }
+  #kineo-studio:not([data-motion="reduced"]) .phone :is(.answer-continue,[data-save-areas]):disabled { transform: scale(0.985); }
+  #kineo-studio:not([data-motion="reduced"]) .phone .duration-choice .seg::before { transition: transform var(--kineo-dur-pill) var(--kineo-ease-out-quart); }
+  /* Deliberately isolated, childless fill: inline-size is required to retain rounded ends. */
+  #kineo-studio:not([data-motion="reduced"]) .phone .flow-progress-fill { transition: inline-size var(--kineo-dur-progress) var(--kineo-ease-out-quart); }
+}
+#kineo-studio[data-motion="reduced"] .phone :is(.btn,.row,.radio-choice,.seg button,.iconbutton,.content,.movement-sequence,.selection-status) { transform: none !important; transition: opacity var(--kineo-dur-reduced) var(--kineo-ease-standard), color var(--kineo-dur-reduced) var(--kineo-ease-standard), background-color var(--kineo-dur-reduced) var(--kineo-ease-standard); }
+#kineo-studio[data-motion="reduced"] .phone :is(.radio-ring,.checkbox-ring)::after { transition: opacity var(--kineo-dur-reduced) var(--kineo-ease-standard); }
+#kineo-studio[data-motion="reduced"] .phone .duration-choice .seg::before { transform: none !important; transition: none; }
+#kineo-studio[data-motion="reduced"] .phone .duration-choice .seg[data-active-index="1"]::before { inset-inline-start: 50%; }
+#kineo-studio[data-motion="reduced"] .phone .flow-progress-fill { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  #kineo-studio .phone :is(.btn,.row,.radio-choice,.seg button,.iconbutton,.content,.movement-sequence,.selection-status) { transform: none !important; transition: opacity var(--kineo-dur-reduced) var(--kineo-ease-standard), color var(--kineo-dur-reduced) var(--kineo-ease-standard), background-color var(--kineo-dur-reduced) var(--kineo-ease-standard); }
+  #kineo-studio .phone :is(.radio-ring,.checkbox-ring)::after { transition: opacity var(--kineo-dur-reduced) var(--kineo-ease-standard); }
+  #kineo-studio .phone .duration-choice .seg::before { transform: none !important; transition: none; }
+  #kineo-studio .phone .duration-choice .seg[data-active-index="1"]::before { inset-inline-start: 50%; }
+  #kineo-studio .phone .flow-progress-fill { transition: none; }
+}
+#kineo-studio[data-input="keyboard"] .phone *, #kineo-studio[data-input="keyboard"] .phone *::before, #kineo-studio[data-input="keyboard"] .phone *::after { transition: none !important; }
+#kineo-studio[data-input="keyboard"] .phone :is(.btn,.row,.radio-choice,.seg button,.iconbutton):active { transform: none !important; }
+@media (forced-colors: active) {
+  #kineo-studio .phone .duration-choice .seg::before { border: 2px solid Highlight; }
+  #kineo-studio .phone .radio-ring::after { background: Highlight; }
+  #kineo-studio .phone .area-selection .checkbox-ring::after { border-color: Highlight; background: transparent; }
+}
+
+/* Pass 5 — family completion, robust measures, and review-only environment fixtures. */
+html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+#kineo-studio :is(button,a,summary,label.radio-choice) { touch-action: manipulation; }
+#kineo-studio button { user-select: none; -webkit-user-select: none; }
+#kineo-studio :is(select,input) { font-size: 16px; }
+#kineo-studio :is(button,summary,select) { min-inline-size: 44px; }
+#kineo-studio .phone :is(h1,h2,h3,p,small,strong,.btn,.row,.notice,.area-pill,.plan-level) { overflow-wrap: anywhere; }
+#kineo-studio .phone :is(.btn,.row,.radio-choice,.tabs button,.pill) { flex-shrink: 0; white-space: normal; }
+#kineo-studio .phone :is(.textlink,.timer-controls button) { min-width: 44px; min-height: 44px; }
+#kineo-studio .phone .textlink { display: inline-flex; align-items: center; justify-content: center; padding: 8px 4px; flex-shrink: 0; text-align: start; }
+#kineo-studio .phone .focus-summary > svg { flex-shrink: 0; }
+#kineo-studio .phone .field input { min-height: 52px; }
+#kineo-studio .phone .field input::placeholder { color: var(--ks-muted); opacity: 1; }
+#kineo-studio .phone .routine-controls .btn { min-height: 52px; }
+#kineo-studio .phone .timer-controls { gap: 4px; padding: 0; margin-block: 0 4px; }
+#kineo-studio .phone .timer-controls button { border: 0; background: transparent; color: var(--ks-muted); padding: 8px; font-size: 12px; text-decoration: underline; text-underline-offset: 4px; }
+#kineo-studio[data-export="true"] .phone .timer-controls { display: none !important; }
+#kineo-studio .phone .area-history-heading { display: flex; align-items: flex-start; gap: 16px; margin-block-end: 24px; }
+#kineo-studio .phone .area-history-heading .area-emblem { flex: 0 0 44px; height: 44px; }
+#kineo-studio .phone .area-consistency h2 { font: 600 15px/1.4 var(--kineo-font-product); margin: 0 0 12px; }
+#kineo-studio .phone .response-strip { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin: 0; padding: 16px 0; border-block: 1px solid var(--ks-line); }
+#kineo-studio .phone .response-strip dt { color: var(--ks-muted); font-size: 13px; }
+#kineo-studio .phone .response-strip dd { margin: 4px 0 0; font-size: 20px; font-variant-numeric: tabular-nums; }
+#kineo-studio .phone .history-entry .btn.quiet { justify-content: flex-start; width: fit-content; margin: 0; padding-inline: 0; font-size: 13px; }
+#kineo-studio .phone .content :focus-visible { scroll-margin-block: 20px; }
+#kineo-studio .phone .status, #kineo-studio .phone .homebar { flex-shrink: 0; }
+#kineo-studio .phone .row .end { flex-shrink: 0; }
+#kineo-studio .skip-preview { position: absolute; inset-inline-start: -10000px; }
+#kineo-studio .skip-preview:focus { position: relative; inset-inline-start: 0; display: inline-flex; min-height: 44px; align-items: center; color: var(--ks-link); }
+#kineo-studio .phone .btn:focus-visible { outline-color: var(--ks-ink); outline-offset: 4px; }
+#kineo-studio .phone .hero .btn:focus-visible { outline-color: currentColor; outline-offset: -4px; }
+#kineo-studio .ks-tools .ks-direction select:focus-visible { outline-color: var(--ks-ink); }
+#kineo-studio .phone :is(.sectiontitle,.spread,.keyline) { flex-wrap: wrap; }
+#kineo-studio .phone .head-context > span { min-width: 0; }
+#kineo-studio[data-stress="mini"] .phone { width: 375px; height: 812px; }
+#kineo-studio[data-stress="mini"] :is(#ks-stage,#ks-stage.board) { grid-template-columns: repeat(auto-fit,375px); }
+#kineo-studio[data-stress="compact"] .phone { width: 320px; height: 694px; }
+#kineo-studio[data-stress="compact"] :is(#ks-stage,#ks-stage.board) { grid-template-columns: repeat(auto-fit,320px); }
+#kineo-studio[data-stress="compact"] .phone :is(.content,.action-zone,.tabs) { padding-inline: 16px; }
+#kineo-studio[data-stress="compact"] .phone .routine-controls { grid-template-columns: 1fr; gap: 8px; }
+#kineo-studio[data-stress="compact"] .phone .movement-sequence li { flex-wrap: wrap; }
+#kineo-studio[data-stress="compact"] .phone .history-entry { grid-template-columns: 1fr; gap: 4px; }
+#kineo-studio[data-stress="compact"] .phone .hero h2 { max-width: none; }
+/* True 200% text enlargement is applied from computed normal sizes by applyTextStress.
+   No fixed-height text boxes. Actions join the content scroller; chrome stays stable. */
+#kineo-studio[data-stress="large-text"] .phone :is(.btn,.row,.radio-choice,.seg button,.tabs button) { min-height: 60px; height: auto; }
+#kineo-studio[data-stress="large-text"] .phone .content { min-height: 55%; display: block; }
+#kineo-studio[data-stress="large-text"] .phone .content > .action-zone { position: static; max-height: none; overflow: visible; padding: 16px 0; background: transparent; backdrop-filter: none; }
+#kineo-studio[data-stress="large-text"] .phone :is(.duration-choice .seg,.routine-controls,.response-strip,.history-entry) { display: grid; grid-template-columns: 1fr; gap: 12px; }
+#kineo-studio[data-stress="large-text"] .phone .duration-choice .seg::before { display: none; }
+#kineo-studio[data-stress="large-text"] .phone .duration-choice .seg button.active { background: var(--ks-surface); outline: 2px solid var(--ks-selection); }
+#kineo-studio[data-stress="large-text"] .phone .tabs { flex: 0 0 auto; min-height: 96px; }
+#kineo-studio[data-stress="large-text"] .phone .tabs button { flex: 1; min-width: 0; padding: 8px 4px; }
+#kineo-studio[data-stress="large-text"] .phone :is(.focus-summary,.movement-sequence li,.area-history-heading,.topline) { flex-wrap: wrap; }
+#kineo-studio[data-stress="large-text"] .phone :is(.head h1,.hero h2,.center p) { max-width: none; }
+#kineo-studio[data-stress="large-text"] .phone .day b { width: auto; min-width: 32px; height: auto; min-height: 44px; }
+#kineo-studio[data-stress="large-text"] .phone .week { gap: 0; }
+#kineo-studio[data-stress="large-text"] .phone .head br { display: none; }
+#kineo-studio .phone[dir="rtl"] :is([data-lucide="arrow-left"],[data-lucide="chevron-right"],.lucide-arrow-left,.lucide-chevron-right) { transform: scaleX(-1); }
+#kineo-studio .phone[dir="rtl"] .dynamic-island { inset-inline-start: auto; left: 50%; }
+#kineo-studio .phone[dir="rtl"] .event-time { direction: ltr; text-align: start; }
+#kineo-studio[data-stress="long-copy"] .phone .head h1 { max-width: none; }
+@media (max-width: 430px) {
+ #kineo-studio[data-stress] :is(#ks-stage,#ks-stage.board) { grid-template-columns: minmax(0,1fr); }
+ #kineo-studio[data-stress] .phone { max-width: 100%; }
+}
+/* Pass 5I restores the owner-preferred pre-5G plan rhythm. Large text remains adaptive. */
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .content { padding-block: 8px 16px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .plan-focal { padding: 14px 16px; margin-block: 10px 8px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .plan-focal h1 { margin-block: 6px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .plan-reason { margin-block-start: 8px; padding-block-start: 8px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .plan-reason p { margin-block-end: 8px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .plan-meta { margin-block-start: 8px; padding-block-start: 8px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .duration-choice { margin-block: 8px 6px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .seg-note { margin-block-start: 4px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .sequence-disclosure summary { padding-block: 4px; margin-block-end: 4px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .sequence-step { padding-block: 8px; min-height: 48px; }
+/* Owner-directed Pass 5I: keep the disclosure gap and restore the natural blur peek. */
+#kineo-studio .phone .sequence-disclosure summary { list-style: none; }
+#kineo-studio .phone .sequence-disclosure summary::-webkit-details-marker { display: none; }
+#kineo-studio .phone .sequence-disclosure summary::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-inline: 2px 8px; border-inline-end: 1.5px solid currentColor; border-block-end: 1.5px solid currentColor; transform: rotate(-45deg); vertical-align: .12em; }
+#kineo-studio .phone .sequence-disclosure[open] summary::before { transform: rotate(45deg); }
+#kineo-studio .phone[dir="rtl"] .sequence-disclosure:not([open]) summary::before { transform: rotate(135deg); }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) .head-editorial h1 { font-size: 2.0625rem; letter-spacing: -.03em; }
+#kineo-studio .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media { height: 204px; min-height: 204px; }
+#kineo-studio .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media .movement-stage { height: 204px; }
+
+#kineo-studio .phone.screen-history .head-editorial { margin-block-end: 10px; }
+#kineo-studio .phone.screen-history .consistency { padding-block: 10px; margin-block-end: 8px; }
+#kineo-studio .phone.screen-history .consistency p { margin-block-end: 4px; }
+#kineo-studio .phone.screen-history .consistency .small { font-size: .8125rem; line-height: 1.5; }
+#kineo-studio .phone.screen-history .consistency .fine { font-size: .75rem; line-height: 1.5; margin: 0; }
+#kineo-studio .phone.screen-history .history-group { margin: 8px 0 6px; }
+#kineo-studio .phone.screen-history .history-entry { padding-block: 8px; margin: 0; }
+#kineo-studio .phone.screen-history .history-entry p { font-size: .8125rem; line-height: 1.5; }
+#kineo-studio .phone.screen-history .tail { font-size: .8125rem; line-height: 1.5; margin-block: 8px; }
+#kineo-studio .phone.screen-history .section-title { font: 600 1.0625rem/1.3 var(--kineo-font-product); letter-spacing: -.01em; margin: 8px 0 6px; }
+#kineo-studio .phone .area-browse-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+#kineo-studio .phone .area-browse-choice { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 0; min-height: 56px; padding: 8px 10px; border: 1px solid var(--ks-line); border-radius: 12px; background: var(--ks-soft); color: var(--ks-ink); text-align: start; }
+#kineo-studio .phone .area-browse-choice > span { min-width: 0; }
+#kineo-studio .phone .area-browse-choice strong { display: block; font-size: .8125rem; line-height: 1.35; font-weight: 600; }
+#kineo-studio .phone .area-browse-choice small { display: block; font-size: .75rem; line-height: 1.5; color: var(--ks-muted); font-variant-numeric: tabular-nums; }
+#kineo-studio .phone .area-browse-choice > svg { flex: 0 0 16px; width: 16px; height: 16px; }
+#kineo-studio[data-stress="compact"] .phone .area-browse-grid,
+#kineo-studio[data-stress="large-text"] .phone .area-browse-grid { grid-template-columns: minmax(0,1fr); }
+#kineo-studio[data-stress="large-text"] .phone .area-browse-choice { min-height: 60px; }
+
+/* Pass 5I: persistent selection lenses; CSS rendering of a glass-like dock, not native UIKit. */
+#kineo-studio .phone .tabs { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); position: relative; isolation: isolate; margin: 4px 20px; padding: 4px; gap: 0; border: 1px solid transparent; }
+#kineo-studio .phone .tabs button { position: relative; z-index: 1; border-radius: 999px; min-height: 52px; }
+#kineo-studio .phone .tabs button.active::before { display: none; }
+#kineo-studio .phone .tabs::before { content: ''; position: absolute; z-index: 0; inset-block: 4px; inset-inline-start: 4px; width: calc((100% - 8px) / 3); border-radius: 16px; pointer-events: none; transform: translate3d(calc(var(--tab-index, 0) * 100%),0,0); }
+#kineo-studio .phone[dir="rtl"] .tabs::before { transform: translate3d(calc(var(--tab-index, 0) * -100%),0,0); }
+#kineo-studio[data-variant="tactile"] .phone .tabs { border-radius: 999px; background: light-dark(rgba(255,255,255,.72),rgba(20,34,27,.76)); backdrop-filter: blur(24px) saturate(1.85); -webkit-backdrop-filter: blur(24px) saturate(1.85); border-color: light-dark(rgba(255,255,255,.88),rgba(255,255,255,.14)); box-shadow: 0 10px 26px -6px light-dark(rgba(20,42,33,.14),rgba(0,0,0,.48)), inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.16)); }
+#kineo-studio[data-variant="tactile"] .phone .tabs::before { border-radius: 999px; background: linear-gradient(180deg,light-dark(rgba(255,255,255,.98),rgba(44,72,58,.95)) 0%,light-dark(rgba(235,243,234,.90),rgba(28,48,38,.90)) 100%); border: 1px solid light-dark(rgba(29,70,59,.14),rgba(199,243,106,.30)); box-shadow: 0 3px 10px light-dark(rgba(20,42,33,.10),rgba(0,0,0,.36)), inset 0 1.5px 0 light-dark(rgba(255,255,255,1),rgba(255,255,255,.24)), inset 0 -1px 0 light-dark(rgba(29,70,59,.06),rgba(199,243,106,.12)); }
+#kineo-studio[data-variant="sculptural"] .phone .tabs::before { background: var(--ks-soft); border-radius: 16px; }
+#kineo-studio[data-variant="editorial"] .phone .tabs { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+#kineo-studio[data-variant="editorial"] .phone .tabs::before { height: 2.5px; inset-block-end: auto; border-radius: 0; background: linear-gradient(var(--ks-tab-active),var(--ks-tab-active)) center / 32px 2.5px no-repeat; }
+@media (prefers-reduced-motion: no-preference) {
+ #kineo-studio:not([data-motion="reduced"]):not([data-input="keyboard"]) .phone .tabs::before { transition: transform var(--kineo-dur-pill) var(--kineo-ease-spring); }
+}
+#kineo-studio[data-motion="reduced"] .phone .tabs::before,
+#kineo-studio[data-input="keyboard"] .phone .tabs::before { transition: none; }
+@media (prefers-reduced-motion: reduce) { #kineo-studio .phone .tabs::before { transition: none; } }
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+ #kineo-studio[data-variant="tactile"] .phone .tabs { background: var(--ks-bg); backdrop-filter: none; -webkit-backdrop-filter: none; border: 1px solid var(--ks-muted); }
+ #kineo-studio[data-variant="tactile"] .phone .tabs::before { background: var(--ks-surface); border-color: var(--ks-selection); box-shadow: none; }
+}
+#kineo-studio[data-stress="compact"] .phone .tabs { margin-inline: 16px; padding-inline: 4px; }
+#kineo-studio[data-stress="large-text"] .phone .tabs { padding: 4px; min-height: 96px; }
+#kineo-studio[data-stress="large-text"] .phone .tabs button { min-height: 84px; padding: 8px 4px; }
+#kineo-studio .phone .timer-preview-dial { display: block; flex-shrink: 0; width: 120px; height: 120px; padding: 0; border: 0; border-radius: 50%; color: var(--ks-ink); background: transparent; }
+#kineo-studio[data-export="true"] .phone .timer-preview-dial { pointer-events: none; }
+#kineo-studio[data-variant="sculptural"] .phone .media.diagram { background: light-dark(#F7FAF4,#14221B); border: 1.5px solid light-dark(rgba(16,36,27,.15),rgba(244,247,240,.14)); box-shadow: 0 8px 20px light-dark(rgba(16,36,27,.05),rgba(0,0,0,.28)); }
+#kineo-studio[data-variant="sculptural"] .phone .routine-controls .btn { background: light-dark(#F7FAF4,#14221B); border: 1.5px solid light-dark(rgba(16,36,27,.16),rgba(244,247,240,.16)); }
+
+@media (forced-colors: active) {
+ #kineo-studio .phone :is(button,input,select,summary):focus-visible,
+ #kineo-studio .phone .radio-choice:has(input:focus-visible) { outline: 3px solid Highlight; }
+ #kineo-studio .phone .checkbox-ring::after { border-color: Highlight; }
+ #kineo-studio[data-variant] .phone .tabs { background: Canvas; border-color: ButtonText; backdrop-filter: none; -webkit-backdrop-filter: none; }
+ #kineo-studio[data-variant] .phone .tabs::before { display: none; }
+ #kineo-studio[data-variant] .phone .tabs button.active { color: ButtonText; outline: 2px solid Highlight; outline-offset: -2px; }
+}
+</style>
+<script>
+(()=>{
+const root=document.getElementById('kineo-studio');
+
+// Illustration evidence: human-region silhouettes and movement concept studies, NTS.
+// No clinical accuracy, measured range or reviewed exercise instruction is represented.
+// Coordinates share explicit axes; geometry is themed through semantic tokens.
+const escapeSvg=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const artSvg=(name,box,label,body,decorative=false)=>'<svg xmlns="http://www.w3.org/2000/svg" class="ks-art '+name+'" viewBox="'+box+'" fill="none" '+(decorative?'aria-hidden="true"':'role="img" aria-label="'+escapeSvg(label)+'"')+' focusable="false"><title>'+escapeSvg(label)+'</title>'+body+'</svg>';
+function areaEmblemSvg(kind) {
+ const tile='<rect x="4" y="4" width="48" height="48" rx="14" fill="var(--ks-action)" fill-opacity=".08" stroke="currentColor" stroke-opacity=".14" stroke-width="1.2"/>';
+ const figure='<circle cx="28" cy="12" r="4.3" fill="currentColor" fill-opacity=".10" stroke="currentColor" stroke-width="1.75"/><path d="M25.2 16.2V19.5C19.5 20.2 15.5 23.5 15.5 28.5C15.5 30.5 17 31.5 18.8 31.5L20.5 36.5L19.2 44H36.8L35.5 36.5L37.2 31.5C39 31.5 40.5 30.5 40.5 28.5C40.5 23.5 36.5 20.2 30.8 19.5V16.2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 16.5V43" stroke="currentColor" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="2 2" stroke-linecap="round"/>';
+ const zones={
+  neck:'<rect x="22.5" y="15.5" width="11" height="5.2" rx="2.6" fill="var(--ks-accent)" fill-opacity=".78" stroke="currentColor" stroke-width="1.6"/><circle cx="28" cy="18.1" r="7.2" stroke="var(--ks-action)" stroke-opacity=".45" stroke-width="1.3" stroke-dasharray="2.5 2.5"/>',
+  upper:'<path d="M18.5 22.5C22 21 34 21 37.5 22.5C38 27.5 35 31.2 28 31.2C21 31.2 18 27.5 18.5 22.5Z" fill="var(--ks-accent)" fill-opacity=".72" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
+  lower:'<path d="M20.2 34C23.5 33 32.5 33 35.8 34L36.5 41.8C32.5 43 23.5 43 19.5 41.8Z" fill="var(--ks-accent)" fill-opacity=".75" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>'
+ };
+ return artSvg('area-emblem','0 0 56 56',kind==='upper'?'Upper and mid back focus region':kind==='lower'?'Lower back focus region':'Neck focus region',tile+'<g class="area-figure">'+figure+'</g><g class="area-focus">'+(zones[kind]||zones.neck)+'</g>',true);
+}
+const areaKey=text=>/lower/i.test(text)?'lower':/upper|back/i.test(text)&&!/neck/i.test(text)?'upper':'neck';
+function welcomePreviewSvg() {
+  const grid='<g stroke="var(--ks-line)" stroke-width=".7" opacity=".6"><path d="M24 16V180M80 16V180M136 16V180M192 16V180M248 16V180M304 16V180M12 24H310M12 72H310M12 120H310M12 168H310"/></g>';
+  const ribbon='<path d="M129 122C159 150 185 131 190 101C195 70 217 59 235 72C255 86 236 109 226 126C214 145 221 163 248 170L259 152C244 150 240 142 248 130C263 109 274 83 253 65C226 41 184 52 177 90C172 119 156 126 142 111Z" fill="var(--ks-ink)" opacity=".1" transform="translate(0 5)"/><path d="M129 122C159 150 185 131 190 101C195 70 217 59 235 72C255 86 236 109 226 126C214 145 221 163 248 170L259 152C244 150 240 142 248 130C263 109 274 83 253 65C226 41 184 52 177 90C172 119 156 126 142 111Z" fill="var(--ks-action)" opacity=".84"/><path d="M136 116C158 139 178 126 183 96C191 54 226 53 246 69" stroke="var(--ks-surface)" stroke-width="1.5" stroke-linecap="round" opacity=".7"/><path d="M245 70C260 85 249 104 238 121" stroke="var(--ks-ink)" stroke-width="1.6" stroke-linecap="round" opacity=".4"/>';
+  const card='<rect x="16" y="48" width="132" height="108" rx="16" fill="var(--ks-ink)" opacity=".08"/><rect x="10" y="42" width="132" height="108" rx="16" fill="var(--ks-surface)" stroke="var(--ks-line)" stroke-width="1"/><path d="M26 73H126" stroke="var(--ks-line)" stroke-width="1"/><text x="26" y="64" fill="var(--ks-muted)" font-size="11" font-weight="550">Your check-in</text><text x="26" y="96" fill="var(--ks-ink)" font-size="13" font-weight="650">Neck · Limited</text><path d="M27 119H48M58 119H79M89 119H110" stroke="var(--ks-soft)" stroke-width="8" stroke-linecap="round"/><path d="M27 119H48" stroke="var(--ks-action)" stroke-width="8" stroke-linecap="round"/><path d="m32 119 3 3 7-7" stroke="var(--ks-on)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="139" fill="var(--ks-muted)" font-size="9.5">A plan starts with you.</text>';
+  const pillArt='<path d="M144 63H157Q163 63 163 57V39" stroke="var(--ks-muted)" stroke-width="1" stroke-dasharray="3 3"/><path d="m159 43 4-4 4 4" stroke="var(--ks-muted)" stroke-width="1" stroke-linecap="round"/><rect x="163" y="20" width="147" height="32" rx="16" fill="var(--ks-ink)" opacity=".08"/><rect x="159" y="16" width="147" height="32" rx="16" fill="var(--ks-surface)" stroke="var(--ks-line)"/><path d="M175 33C175 27 180 24 184 25C184 30 181 34 175 33ZM175 33L173 36" fill="var(--ks-action)" stroke="var(--ks-action)" stroke-width="1" stroke-linecap="round"/><text x="192" y="37" fill="var(--ks-ink)" font-size="12" font-weight="650">Gentle · 5 min</text>';
+  const ticks=Array.from({length:13},(_,i)=>{const a=(145+i*20)*Math.PI/180;const r=40;return '<path d="M'+(267+Math.cos(a)*r).toFixed(2)+' '+(139+Math.sin(a)*r).toFixed(2)+'L'+(267+Math.cos(a)*(r-4)).toFixed(2)+' '+(139+Math.sin(a)*(r-4)).toFixed(2)+'"/>';}).join('');
+  const dial='<circle cx="269" cy="143" r="45" fill="var(--ks-ink)" opacity=".08"/><circle cx="267" cy="139" r="44" fill="var(--ks-surface)" stroke="var(--ks-line)" stroke-width=".7"/><g stroke="var(--ks-muted)" stroke-width="1" opacity=".65">'+ticks+'</g><path d="M242 164A35 35 0 1 1 292 164" stroke="var(--ks-line)" stroke-width="3" stroke-linecap="round"/><path d="M242 164A35 35 0 0 1 246 111" stroke="var(--ks-action)" stroke-width="3" stroke-linecap="round"/><text x="267" y="141" fill="var(--ks-ink)" font-size="14" text-anchor="middle" font-weight="600">00:42</text><text x="267" y="155" fill="var(--ks-muted)" font-size="9.5" text-anchor="middle">Your pace</text>';
+  return artSvg('welcome-preview','0 0 322 196','Example: Neck, Limited check-in; Gentle five-minute plan; movement at your pace.',grid+'<path d="M166 14C226 4 309 60 305 125C302 165 277 188 221 182C181 177 164 138 164 101C164 66 142 40 166 14Z" fill="var(--ks-soft)"/>'+ribbon+card+pillArt+dial+'<path d="M18 180H172" stroke="var(--ks-line)" stroke-width="1"/><path d="M18 177V183M172 177V183" stroke="var(--ks-muted)" stroke-width="1"/>');
+}
+// Movement-specific concept studies, not reviewed exercise instruction or measured ranges.
+function routineDiagramSvg(kind='neck-glide') {
+ const variants={
+  'neck-glide':{label:'Neck mobility: side profile and a gentle backward glide',body:'<circle cx="144" cy="58" r="19" stroke="currentColor" stroke-opacity=".28" stroke-width="1.6" stroke-dasharray="4 4"/><path d="M137 77C137 88 132 96 114 106" stroke="currentColor" stroke-opacity=".24" stroke-width="1.6" stroke-dasharray="4 4" stroke-linecap="round"/><path d="M104 144C112 114 134 98 155 92V76H173V92C194 98 214 114 222 144Z" fill="var(--ks-action)" fill-opacity=".15" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="164" cy="56" r="20" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M144 54H153" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="153" y="76" width="22" height="14" rx="7" fill="var(--ks-accent)" fill-opacity=".62" stroke="currentColor" stroke-width="1.8"/><path d="M106 56H134M128 50L135 56L128 62" stroke="var(--ks-action)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>'},
+  'seated-nod':{label:'Seated chin nod: supported upright bust and a short downward arc',body:'<path d="M196 34V144" stroke="currentColor" stroke-opacity=".26" stroke-width="1.8" stroke-dasharray="5 4" stroke-linecap="round"/><path d="M112 144C120 114 140 98 157 92V76H175V92C186 96 192 112 194 144Z" fill="var(--ks-action)" fill-opacity=".15" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="164" cy="56" r="20" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M164 56L122 50A43 43 0 0 0 126 82Z" fill="var(--ks-accent)" fill-opacity=".38"/><path d="M122 50A43 43 0 0 0 126 82" stroke="var(--ks-action)" stroke-width="2.4" stroke-linecap="round"/><path d="M120 77L126 83L132 76" stroke="var(--ks-action)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'},
+  'thoracic-open':{label:'Upper-back opening: rear-view shoulders, highlighted mid back and outward arcs',body:'<path d="M98 144C102 104 122 78 152 72V62H168V72C198 78 218 104 222 144Z" fill="var(--ks-action)" fill-opacity=".12" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="160" cy="46" r="16" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M153 82C136 80 120 88 116 108C128 118 143 118 153 110Z" fill="var(--ks-accent)" fill-opacity=".62" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M167 82C184 80 200 88 204 108C192 118 177 118 167 110Z" fill="var(--ks-accent)" fill-opacity=".62" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M160 64V142" stroke="currentColor" stroke-opacity=".32" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M92 98C76 92 72 74 84 60M77 61L85 59L86 67M228 98C244 92 248 74 236 60M243 61L235 59L234 67" stroke="var(--ks-action)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'}
+ };
+ const key=Object.hasOwn(variants,kind)?kind:'neck-glide',v=variants[key];
+ const stage='<circle cx="160" cy="96" r="64" fill="var(--ks-action)" fill-opacity=".07"/><path d="M56 144H264" stroke="currentColor" stroke-opacity=".16" stroke-width="1.2"/>';
+ return artSvg('movement-stage routine-diagram','0 0 320 190',v.label+' — illustrative study',stage+v.body).replace('class="ks-art movement-stage routine-diagram"','class="ks-art movement-stage routine-diagram" data-diagram-kind="'+key+'"');
+}
+// Keep the Pass 3A primitive API while routing legacy region keys to the new drawings.
+function movementStageSvg(kind='neck',stepLabel='Neck mobility') {
+  return routineDiagramSvg(({neck:'neck-glide',upper:'thoracic-open',lower:'thoracic-open'})[kind]||kind);
+}
+function timerArcSvg(progress,label,sublabel) {
+  const p=Math.max(0,Math.min(1,Number(progress)||0));
+  const point=(angle,r)=>[60+Math.cos(angle*Math.PI/180)*r,56+Math.sin(angle*Math.PI/180)*r];
+  const xy=a=>a.map(n=>n.toFixed(2)).join(' ');
+  const start=point(135,45),end=point(405,45),current=point(135+270*p,45);
+  const ticks=Array.from({length:28},(_,i)=>'<path d="M'+xy(point(135+i*10,53))+'L'+xy(point(135+i*10,i%3===0?48:50))+'" opacity="'+(i/27<=p?'.85':'.3')+'"/>').join('');
+  const track='M'+xy(start)+'A45 45 0 1 1 '+xy(end);
+  const active='<path class="timer-progress" d="'+track+'" pathLength="100" stroke-dasharray="100" stroke-dashoffset="'+(100*(1-p))+'" stroke="var(--ks-action)" stroke-width="3" stroke-linecap="round"/>';
+  return artSvg('timer-instrument','0 0 120 120',label+' — '+sublabel,'<path d="M14 88A55 55 0 1 1 106 88" stroke="var(--ks-line)" stroke-width=".6" opacity=".6"/><g class="timer-ticks" stroke="var(--ks-muted)" stroke-width="1" stroke-linecap="round">'+ticks+'</g><path d="'+track+'" stroke="var(--ks-soft)" stroke-width="4" stroke-linecap="round"/>'+active+'<circle class="timer-node" cx="'+current[0].toFixed(2)+'" cy="'+current[1].toFixed(2)+'" r="3" fill="var(--ks-surface)" stroke="var(--ks-action)" stroke-width="1.5"/><path d="M56 22H64" stroke="var(--ks-line)" stroke-width="1.2" stroke-linecap="round"/><text class="timer-label" data-timer-text="" x="60" y="62" text-anchor="middle" fill="var(--ks-ink)" font-size="22" font-weight="700" letter-spacing="-.03em">'+escapeSvg(label)+'</text><text x="60" y="80" text-anchor="middle" fill="var(--ks-muted)" font-size="11.5" font-weight="600">Your pace</text>');
+}
+function heroContourSvg() {
+  return artSvg('hero-contour','0 0 160 260','Botanical architectural contour','<g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M148-12C93 25 139 66 95 104C54 140 106 173 73 211C51 235 61 251 51 273" stroke-width="1.6"/><path d="M103 96C89 65 97 43 131 38C132 63 125 86 103 96Z" fill="currentColor" fill-opacity=".12" stroke-width="1"/><path d="M92 110C58 104 41 85 48 61C76 67 94 83 92 110Z" fill="currentColor" fill-opacity=".07" stroke-width="1"/><path d="M86 174C101 144 126 139 149 151C131 175 109 181 86 174Z" fill="currentColor" fill-opacity=".1" stroke-width="1"/><path d="M73 210C43 195 33 175 46 153C72 168 81 186 73 210Z" fill="currentColor" fill-opacity=".08" stroke-width="1"/><path d="M103 96L126 47M92 110L53 68M86 174L141 155M73 210L49 161" stroke-width=".6"/><path d="M28 235H151M139 12V241" stroke-width=".7" opacity=".5"/><path d="M133 23H145M133 235H145" stroke-width="1"/></g>',true);
+}
+const icon=n=>`<i data-lucide="${n}" aria-hidden="true"></i>`;
+const button=(text,to,kind='',ico='')=>`<button type="button" class="btn ${kind}" ${to?`data-go="${to}"`:''}>${to==='stop'?icon('shield-alert'):(ico?icon(ico):'')}${text}</button>`;
+const row=(title,sub='',to='',ico='',end='')=>'<'+(to?'button type="button"':'div')+' class="row" '+(to?'data-go="'+to+'"':'')+'>'+(ico==='area'?areaEmblemSvg(areaKey(title+' '+sub)):ico?icon(ico):'')+'<span class="grow"><b>'+title+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</span>'+(end?'<span class="end">'+end+'</span>':'')+(to?icon('chevron-right'):'')+'</'+(to?'button':'div')+'>';
+const field=(label,placeholder='',type='text')=>{const auto=type==='email'?'email':type==='password'?(/new|again|15 characters/i.test(label+' '+placeholder)?'new-password':'current-password'):'off';return `<label class="field">${label}<input name="${label.toLowerCase().replace(/[^a-z0-9]+/g,'-')}" type="${type}" placeholder="${placeholder}" autocomplete="${auto}" ${type==='email'?'inputmode="email" autocapitalize="none" spellcheck="false"':''} aria-label="${label}"></label>`;};
+const choice=(title,sub,to,selected=false,ico='',group='')=>`<label class="choice radio-choice ${ico==='area'?'area-choice':''}"><input type="radio" name="${group}" value="${escapeSvg(title)}" data-next="${to}" ${selected?'checked':''}>${ico==='area'?areaEmblemSvg(areaKey(title)):''}<span class="choice-copy"><strong>${title}</strong>${sub?`<small>${sub}</small>`:''}</span><span class="radio-ring" aria-hidden="true"></span></label>`;
+const answerMemory={
+ goal:{value:'3 days a week',next:'boundary'},
+ 'edit-goal':{value:'3 days a week',next:'you'},
+ 'reminders-pref':{value:'No reminder',next:'you'}
+};
+const preferences={areas:['Neck','Upper & mid back'],goal:'3 days a week',reminder:'No reminder'};
+let reminderDraft={label:'Morning',time:'8:00 AM'};
+let areaDraft=[...preferences.areas],areaSelectionMessage='';
+const areaNames=['Neck','Upper & mid back','Lower back'];
+const areaRole=area=>{const index=areaDraft.indexOf(area);return index===0?'Main focus':index===1?'Second area':'Not selected';};
+const areaSelectionList=()=>'<fieldset class="answer-list area-selection" aria-describedby="area-selection-help"><legend class="sr-only">Choose up to two focus areas</legend>'+areaNames.map(area=>'<label class="choice radio-choice area-choice"><input type="checkbox" name="focus-areas" value="'+escapeSvg(area)+'" data-area-select '+(areaDraft.includes(area)?'checked':'')+'>'+areaEmblemSvg(areaKey(area))+'<span class="choice-copy"><strong>'+area+'</strong><small data-area-role="'+escapeSvg(area)+'">'+areaRole(area)+'</small></span><span class="radio-ring checkbox-ring" aria-hidden="true"></span></label>').join('')+'</fieldset><p id="area-selection-help" class="fine">Choose one or two areas. To replace an area, deselect it first. Your first selection is your main focus.</p><p class="selection-status" role="status" aria-live="polite" data-area-status>'+areaSelectionMessage+'</p>';
+function updateAreaSelection(area,checked){
+ if(!areaNames.includes(area))return;
+ if(checked&&!areaDraft.includes(area)){
+  if(areaDraft.length===2){areaSelectionMessage='Two areas are already selected. Deselect an area before choosing another.';return;}
+  areaDraft.push(area);
+ }else if(!checked)areaDraft=areaDraft.filter(a=>a!==area);
+ areaSelectionMessage=areaDraft.length?areaDraft.length+' of 2 areas selected.':'Choose at least one area before saving.';
+}
+const answerList=(name,legend,options,cta='Continue')=>`<fieldset class="answer-list"><legend class="sr-only">${legend}</legend>${options.map(([title,sub,to,ico=''])=>choice(title,sub,to,answerMemory[name]?.value===title,ico,name)).join('')}</fieldset><button type="button" class="btn answer-continue" data-choice-next="${name}" ${answerMemory[name]?'':'disabled'}>${cta}</button>`;
+const headerBody=(kind,context,title,sub='')=>`<header class="head head-${kind}"><div class="head-context">${context}</div><h1>${title}</h1>${sub?`<p>${sub}</p>`:''}</header>`;
+const headEditorial=(dateContext,title,sub='')=>headerBody('editorial',dateContext?`<span>${dateContext}</span>`:'',title,sub);
+const headQuestion=(areaPill,stepCurrent,stepTotal,questionTitle,helper='')=>{if(questionTitle===undefined){helper=stepTotal||'';questionTitle=stepCurrent;stepCurrent=null;stepTotal=null;}const context=`<span class="area-pill">${areaPill}</span>${stepCurrent&&stepTotal?`<span class="step-count">${stepCurrent} of ${stepTotal}</span>`:''}`;return headerBody('question',context,questionTitle,helper);};
+const headRoutine=(stepCurrent,stepTotal,areaName,levelName,movementTitle,helper='')=>{if(movementTitle===undefined){helper=areaName||'';movementTitle=stepTotal;levelName='';areaName=stepCurrent;stepCurrent=null;stepTotal=null;}const context=`<span>${areaName}</span>${levelName?`<span>${levelName}</span>`:''}${stepCurrent&&stepTotal?`<span class="step-count">${stepCurrent} of ${stepTotal}</span>`:''}`;return headerBody('routine',context,movementTitle,helper);};
+const headNotice=(statusKind,title,sub='')=>headerBody('notice',`<span>${statusKind}</span>`,title,sub);
+const top=(to='today',label='')=>`<div class="topline"><button type="button" class="iconbutton" data-go="${to}" aria-label="Back">${icon('arrow-left')}</button><span class="micro">${label}</span><span style="width:44px"></span></div>`;
+const brand=()=>`<div class="topline"><div class="brand"><span class="seed"></span>Kineo</div><span class="micro">Your daily movement</span></div>`;
+const panel=(html,soft=false)=>`<div class="panel ${soft?'soft':'focal'}">${html}</div>`;
+const notice=(title,text,ico='info')=>`<div class="notice"><div class="notice-head">${icon(ico)}<h3>${title}</h3></div><p>${text}</p></div>`;
+const pill=(text,ico='')=>`<span class="pill">${ico?icon(ico):''}${text}</span>`;
+const steps=(on,total)=>`<div class="steps">${Array.from({length:total},(_,i)=>`<i class="${i<on?'on':''}"></i>`).join('')}</div>`;
+const mark=n=>`<div class="bigmark">${icon(n)}</div>`;
+const check=t=>`<div class="checkline">${icon('check')}<span>${t}</span></div>`;
+const media=(label='Neck mobility',kind='neck')=>'<figure class="media diagram">'+movementStageSvg(kind,label)+'<figcaption class="media-review"><span class="review-dot" aria-hidden="true"></span>Sample media · pending review</figcaption></figure>';
+const week=()=>'<ol class="week" aria-label="Participation this week, 12–18 October">'+['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'].map((d,i)=>'<li class="day '+(i===0?'done ':'')+(i===1?'now':'')+'" aria-label="'+d+' '+(12+i)+' October'+(i===0?', participated':i===1?', today':'')+'"><span aria-hidden="true">'+d.slice(0,1)+'</span><b aria-hidden="true">'+(i===0?icon('check'):12+i)+'</b></li>').join('')+'</ol>';
+const rhythm=()=>'<section class="rhythm" aria-label="This week">'+section('Your rhythm','<button type="button" class="textlink" data-go="history">View history</button>')+week()+'<p class="small">1 of 3 days this week. No streak to protect.</p></section>';
+const focusRow=()=>'<div class="focus-summary">'+areaEmblemSvg('neck')+'<div><span class="small">Your focus areas</span><p>Neck and upper & mid back</p></div><button type="button" class="textlink" data-go="change-areas">Edit</button></div>';
+const section=(t,extra='')=>`<div class="sectiontitle"><h3>${t}</h3>${extra}</div>`;
+const nav=active=>`<nav class="tabs" aria-label="Primary" data-active-index="${active==='history'?1:active==='you'?2:0}" style="--tab-index:${active==='history'?1:active==='you'?2:0}">${[['today','sun','Today'],['history','chart-no-axes-column','History'],['you','user-round','You']].map(([id,ic,label])=>`<button type="button" class="${id===active?'active':''}" ${id===active?'aria-current="page"':''} data-go="${id}">${icon(ic)}${label}</button>`).join('')}</nav>`;
+const hero=(title,sub,cta,to)=>'<section class="hero">'+heroContourSvg()+'<div class="hero-content"><h2>'+title+'</h2><p>'+sub+'</p>'+button(cta,to)+'</div></section>';
+const planFocal=(level,title,reason,meta)=>'<section class="plan-focal" aria-label="Recommended plan"><span class="plan-level">'+level+'</span><h1>'+title+'</h1><div class="plan-reason"><h2>Why this plan today</h2><p>'+reason+'</p></div><p class="plan-meta">'+meta+'</p></section>';
+const movements=(length='quick')=>{const sequence=length==='standard'?[['Neck mobility','2 min'],['A moment to settle','30 sec'],['Upper-back mobility','2 min'],['A moment to settle','30 sec'],['Neck mobility','2 min'],['A moment to settle','30 sec'],['Upper-back mobility','2 min 30 sec']]:[['Neck mobility','1 min'],['A moment to settle','15 sec'],['Upper-back mobility','2 min'],['A moment to settle','15 sec'],['Neck mobility','90 sec']];return '<ol class="movement-sequence">'+sequence.map(([name,time],i)=>'<li class="sequence-step"><span class="sequence-number" aria-hidden="true">'+(i+1)+'</span><div><strong>'+name+'</strong><small>'+time+(name==='A moment to settle'?' · transition':' · sample movement')+'</small></div>'+(name==='A moment to settle'?'':'<button type="button" class="textlink" data-go="preview" aria-label="Preview '+name+'">Preview</button>')+'</li>').join('')+'</ol>';};
+const planLengths={plan:'quick',standard:'standard',balanced:'quick'};
+const planScreen=(id,fixture={})=>{const level=id==='plan'?'Gentle':'Balanced',length=planLengths[id],long=length==='standard';return top('ready','Your plan')+planFocal(level,fixture.title||(level==='Gentle'?'Keep it gentle.':'A steady starting point.'),fixture.reason||(level==='Gentle'?'You described limited movement in your neck. Your check-in supports a Gentle option.':'Your neck check-in supports a Balanced option today.'),(long?'10 min · 7':'5 min · 5')+' guided steps')+'<section class="duration-choice" aria-label="Routine duration"><div class="seg" data-active-index="'+(length==='standard'?1:0)+'" role="group" aria-label="Choose a duration">'+['quick','standard'].map(v=>'<button type="button" class="'+(v===length?'active':'')+'" aria-pressed="'+(v===length)+'" data-plan-length="'+v+'" data-plan-id="'+id+'">'+(v==='quick'?'Quick · 5 min':'Standard · 10 min')+'</button>').join('')+'</div><p class="small seg-note">Same level, different length</p></section><details class="sequence-disclosure" open><summary>Your sequence <span>'+(long?'7':'5')+' steps</span></summary>'+movements(length)+'</details>'+(level==='Balanced'?button('Choose Gentle instead','plan','quiet'):'')+'<button type="button" class="btn" data-go="player" data-plan-start="'+id+'">'+icon('play')+'Begin routine</button>'+sampleNote;};
+const routineSample={level:'Gentle',steps:5};
+const routineControls=(next=false,complete=false)=>complete?'<div class="routine-controls" role="group" aria-label="Completed movement options">'+button('Repeat step','player','secondary').replace('data-go="player"','data-go="player" data-repeat-step=""')+button('Alternative','alternative','secondary')+button('Pause routine','paused','secondary')+'</div>':'<div class="routine-controls" role="group" aria-label="Movement options">'+button('Alternative','alternative','secondary')+button('Skip',next?'player-back':'skip','secondary')+button('Pause','paused','secondary')+'</div>';
+const activeRoutineScreens=new Set(['player','player-done','transition','player-back','last-step','alternative-active']);
+const routineScreen=(id,fixture={})=>{
+ const stages={
+  player:{step:1,area:'Neck',title:'Neck mobility',kind:'neck-glide',progress:.3,label:'00:42',sub:'remaining · 1 minute planned'},
+  'player-done':{step:1,area:'Neck',title:'Neck mobility',kind:'neck-glide',progress:1,label:'00:00',sub:'Complete — ready for next step',caption:'The timer ended. Continue when you choose.',cta:'Continue',next:'transition'},
+  transition:{step:2,area:'Upper & mid back',title:'Upper-back mobility',media:'Next: upper-back mobility',kind:'thoracic-open',progress:0,label:'Ready',sub:'Begin when you’re ready',caption:'A short transition before your next movement.',cta:'Continue to movement',next:'player-back'},
+  'player-back':{step:3,area:'Upper & mid back',title:'Upper-back mobility',kind:'thoracic-open',progress:23/120,label:'01:37',sub:'remaining · 2 minutes planned'},
+  'last-step':{step:routineSample.steps,area:'Neck',title:'Your sequence is complete.',media:'Upper-back mobility',kind:'thoracic-open',progress:1,label:'Done',sub:routineSample.steps+' of '+routineSample.steps+' guided steps',caption:'Take a moment before you move on.',cta:'Finish routine',next:'feedback',final:true},
+  'alternative-active':{step:1,area:'Neck',title:'Alternative movement',media:'Alternative neck movement',kind:'seated-nod',progress:0,label:'01:00',sub:'Alternative · illustrative timing'}
+ };
+ const s=stages[id];if(!s)throw new Error('Unknown routine screen: '+id);
+ return headRoutine(s.step,routineSample.steps,s.area,routineSample.level,fixture.title||s.title)+media(s.media||s.title,s.kind)+'<div class="pacing-state">'+(!s.next?'<button type="button" class="timer-preview-dial" data-timer-preview-complete aria-label="Complete preview timer" title="Click dial to fast-forward preview timer">'+timerArcSvg(s.progress,s.label,s.sub)+'</button>':timerArcSvg(s.progress,s.label,s.sub))+'<div class="timer-state-pill" data-timer-sub>'+escapeSvg(s.sub)+'</div></div>'+(!s.next?'<div class="timer-controls" hidden role="group" aria-label="Preview timer controls"><button type="button" data-timer-toggle>Pause timer</button><button type="button" data-timer-complete>Complete timer · 00:00</button></div><span class="sr-only" data-timer-announcement aria-live="polite"></span>':'')+'<p class="routine-caption">'+(s.caption||'Take your time. Continue when you’re ready.')+'</p>'+(s.final?'':routineControls(id==='transition',id==='player-done'))+(s.next?button(s.cta,s.next,'',s.final?'check':''):'<button type="button" class="btn" disabled>Continue when timer ends</button>')+button('Something feels wrong','stop','quiet');
+};
+const sampleNote=`<div class="reviewflag">Illustrative movement labels and timings. Final instruction and media require content review.</div>`;
+
+const areaBrowseGrid=()=>'<section class="area-browse" aria-labelledby="history-areas"><h2 class="section-title" id="history-areas">Browse by area</h2><div class="area-browse-grid">'+[['Neck','2','area-history'],['Upper & mid back','1','back-history']].map(([area,count,to])=>'<button type="button" class="area-browse-choice" data-go="'+to+'" aria-label="'+area+' · '+count+' this week"><span><strong>'+area+'</strong><small>'+count+' this week</small></span>'+icon('chevron-right')+'</button>').join('')+'</div></section>';
+const historyEntry=(time,title,description,response='',to='session',cta='View session')=>'<article class="history-entry"><div class="event-time">'+time+'</div><div><h3>'+title+'</h3><p>'+description+'</p>'+(response?'<p class="small">'+response+'</p>':'')+(to?button(cta,to,'quiet'):'')+'</div></article>';
+const areaHistoryScreen=area=>{const neck=area==='Neck';return top('history','Area history')+headEditorial(neck?'Main focus area':'Second focus area',area)+
+ '<section class="consistency area-consistency" aria-label="Participation and reported responses"><div class="area-history-heading">'+areaEmblemSvg(neck?'neck':'upper')+'<p><strong>2 participation choices</strong><br><span class="small">3 check-ins · 1 after-routine response</span></p></div><h2>What you reported afterward</h2><dl class="response-strip"><div><dt>Better</dt><dd>'+(neck?'1':'0')+'</dd></div><div><dt>Same</dt><dd>'+(neck?'0':'1')+'</dd></div><div><dt>Worse</dt><dd>0</dd></div></dl></section>'+
+ '<section class="history-timeline" aria-label="Dated area history"><h2><time datetime="2026-10-13">Today, 13 October</time></h2>'+historyEntry('9:41','Gentle routine completed',neck?'Better than usual · Limited movement':'Similar to usual · Okay movement',neck?'Afterward: Better':'Afterward: About the same')+
+ '<h2><time datetime="2026-10-12">Yesterday, 12 October</time></h2>'+historyEntry('18:12','Balanced routine ended early',neck?'Similar to usual · Okay movement':'Similar to usual · Good movement','No after-routine response')+'</section><p class="fine">Events appear together as history. Kineo does not claim one caused another.</p><p class="fine">Reported feelings are not measured recovery. No response is not the same as “about the same.”</p>'+button('About available levels','active-locked','quiet');};
+
+const screens=[];const add=(id,group,name,html,tab='')=>screens.push({id,group,name,html,tab});
+add('welcome','01 · Welcome & account','Welcome',brand()+headEditorial('','Make room for how you feel today.','A short check-in. A considered plan. The freedom to take it gently.')+'<figure class="welcome-art">'+welcomePreviewSvg()+'<figcaption>One example of how your check-in shapes a plan.</figcaption></figure><div class="welcome-actions">'+button('Find your starting point','adult')+button('I already have an account','signin','quiet')+'<p class="fine center">For adults · General wellness, not medical care</p></div>');
+add('adult','01 · Welcome & account','Adult eligibility',top('welcome','Before we begin')+headEditorial('A quick check','Are you 18<br>or older?','Kineo is currently available to adults.')+answerList('adult','Confirm adult eligibility',[['Yes, I’m 18 or older','Continue to account setup','account'],['No, I’m under 18','Kineo is currently for adults only','underage']],'Continue')+'<p class="fine">We only need confirmation—not your date of birth.</p>');
+add('underage','01 · Welcome & account','Not available',top('adult')+mark('leaf')+headNotice('Not available yet','Kineo is for<br>adults right now.','We can’t continue with setup.')+button('I answered by mistake','adult','secondary')+`<div class="fine">You haven’t created an account.</div>`);
+add('account','01 · Welcome & account','Create account',top('adult')+headEditorial('Your space','Keep your<br>history with you.','An account saves your check-ins, routines, and preferences across signed-in devices.')+button('Continue with Apple','areas','secondary','apple')+button('Continue with Google','areas','secondary')+`<div class="divider"></div>`+button('Continue with email','email','','mail')+`<div class="fine">By continuing, you agree to the Terms and acknowledge the Privacy Notice.</div>`+row('Terms & Privacy','Read before you continue','privacy','shield-check')+button('Already a member? Sign in','signin','quiet'));
+add('email','01 · Welcome & account','Email sign-up',top('account')+headEditorial('Create account','A private place<br>to begin.')+field('Email','you@example.com','email')+field('Password','At least 15 characters','password')+field('Confirm password','Enter it again','password')+button('Create account','areas')+`<p class="fine">Your password is never used to personalize your routine.</p>`+button('Back to sign-in options','account','quiet'));
+add('signin','01 · Welcome & account','Sign in',top('welcome')+headEditorial('Welcome back','Pick up<br>where you are.')+field('Email','you@example.com','email')+field('Password','Your password','password')+button('Sign in','today')+button('Forgot password?','forgot','quiet')+`<div class="divider"></div>`+button('Continue with Apple','today','secondary','apple')+button('Continue with Google','today','secondary'));
+add('signin-error','01 · Welcome & account','Sign-in error',top('signin')+headNotice('Welcome back','Let’s try that<br>again.')+field('Email','you@example.com','email')+field('Password','Your password','password')+`<div class="error" role="alert">We couldn’t sign you in. Check your email and password.</div>`+button('Try again','today')+button('Reset password','forgot','quiet'));
+add('forgot','01 · Welcome & account','Password recovery',top('signin')+headEditorial('Account access','Forgot your<br>password?','Enter your email to request a reset link.')+field('Email','you@example.com','email')+button('Send reset link','reset-sent')+button('Back to sign in','signin','quiet'));
+add('reset-sent','01 · Welcome & account','Reset link sent',top('signin')+mark('mail')+headEditorial('Check your inbox','Your next step<br>is in your email.','If an account exists for that address, we’ll send instructions to reset your password.')+button('Back to sign in','signin')+button('Use a different email','forgot','quiet'));
+add('privacy','01 · Welcome & account','Privacy overview',top('account')+headEditorial('Before you decide','Your information.<br>Your choices.','A plain-language overview. Full policies remain available.')+row('What you share','Check-ins, routine activity, and optional feedback','','notebook-pen')+row('Why it is saved','To maintain your history and preferences','','archive')+row('Your controls','Export, reset history, or delete your data','','sliders-horizontal')+notice('A safety exception','Resetting history does not clear a current safety restriction.','lock')+button('Back to account options','account')+`<div class="fine">Policy copy must be matched to the production data practices before release.</div>`);
+add('areas','02 · Getting started','Focus area',top('account')+headQuestion('Focus area',1,4,'Where would you like to focus?','Choose one area to check in with regularly.')+answerList('areas','Choose your main focus area',[['Neck','','second','area'],['Upper & mid back','','second','area'],['Lower back','','second','area']])+'<p class="fine">You can change your focus areas later.</p>');
+add('second','02 · Getting started','Optional second area',top('areas')+headQuestion('Your areas',2,4,'One more area?','Neck is your main focus. A second area is optional.')+answerList('second','Choose an optional second area',[['Upper & mid back','','goal','area'],['Lower back','','goal','area']],'Add this area')+button('Just neck for now','goal','quiet'));
+add('goal','02 · Getting started','Weekly intention',top('second')+headQuestion('Your rhythm',3,4,'What feels realistic this week?','A gentle intention—not a streak to protect.')+answerList('goal','Choose a weekly intention',[['2 days a week','A little space to begin','boundary'],['3 days a week','Room for movement and rest','boundary'],['4 days a week','A more regular check-in','boundary']],'Set my intention')+'<p class="question-tail"><strong>Listening counts, too.</strong> Eligible rest choices and intentional stops count alongside completed routines.</p>');
+add('boundary','02 · Getting started','Safety boundary',top('goal','4 of 4')+steps(4,4)+headEditorial('You stay in control','Guidance.<br>Not medical care.')+notice('Know the boundary','Kineo is not intended for a new injury, sudden or unusual symptoms, postoperative rehabilitation, or emergencies.','shield-check')+check('Stop if you feel worse or something feels wrong.')+check('Seek appropriate professional help when needed.')+check('Some answers mean Kineo will not offer a routine.')+button('I understand','product-preview')+`<div class="fine">You can pause, stop, or choose a gentler option at any time.</div>`);
+add('product-preview','02 · Getting started','Truthful product preview',top('boundary')+headEditorial('Here’s how it works','A small loop.<br>Built around you.')+panel(`<span class="plan-level">Example — not your plan yet</span><h2>Check in.<br>See your options.<br>Move at your pace.</h2>`+row('1 · Tell us how you feel','A short check-in for each area','','message-circle')+row('2 · Review your plan','See movements, timing, and the reason','','list-ordered')+row('3 · Make your choice','Move, adapt, or stop','','play'))+button('Go to Today','today')+`<div class="fine center">No wearable or health score needed.</div>`);
+add('today','03 · Today & plan','Today / needs check-in',headEditorial('Tuesday, 13 October','Start with how you feel.')+hero('A few minutes for yourself.','Check in with your neck and upper back before choosing a routine.','Check in','checkin')+rhythm()+focusRow(),'today');
+add('ready','03 · Today & plan','Today / plan ready',headEditorial('Tuesday, 13 October','A little space to move.','Your check-in is saved.')+hero('Your gentle 5-minute plan.','Your neck check-in supports a Gentle option today.','Review your plan','plan')+rhythm()+focusRow(),'today');
+add('plan','03 · Today & plan','Gentle / Quick plan',planScreen('plan'));
+add('standard','03 · Today & plan','Balanced / Standard plan',planScreen('standard'));
+add('balanced','03 · Today & plan','Balanced / Quick plan',planScreen('balanced'));
+add('why','03 · Today & plan','Plan explanation',top('plan','Why this plan')+headEditorial('Your answers → your options','Nothing<br>mysterious here.')+'<section class="why-breakdown" aria-label="Your check-in by area"><div><h3>Neck</h3><p>Better than usual · Limited movement</p><p>Your movement answer supports a Gentle option today.</p></div><div><h3>Upper & mid back</h3><p>Similar to usual · Okay movement</p><p>This area is included in your routine.</p></div></section>'+check('Quick and Standard change duration—not level.')+check('You can always choose a gentler available option.')+'<p class="small">These answers guide a wellness routine. They do not diagnose a condition or measure recovery.</p>'+button('Back to my plan','plan'));
+add('preview','03 · Today & plan','Movement preview',top('plan','Movement 1')+headEditorial('Neck · Gentle','Neck mobility.')+media('Demonstration preview','neck-glide')+`<div class="keyline">${pill('1 min','clock-3')}${pill('No equipment')}</div>`+section('Before you begin')+`<p>Get comfortable before you begin. You can pause or stop whenever you choose.</p>`+row('About this guidance','How movement content is prepared','content-info','badge-info')+button('Back to sequence','plan'));
+add('today-paused','03 · Today & plan','Today / paused',brand()+headEditorial('Your place is saved','Come back<br>at your pace.')+hero('Step 1 is<br>waiting for you.','Neck mobility · 00:42 remaining<br>Your timer is paused.','Resume routine','paused')+button('End routine','end','secondary')+rhythm()+focusRow()+`<p class="small">There’s no need to make up time.</p>`,'today');
+add('today-done','03 · Today & plan','Today / after participation',headEditorial('Tuesday, 13 October','You made space for yourself.')+'<section class="plan-focal" aria-label="Completed session">'+pill('Saved','check')+'<h2>Today’s routine</h2><p>Gentle · Quick · Neck + upper back</p>'+row('See session','Completed today at 9:41','session','list-checks')+'</section>'+rhythm()+focusRow()+'<p class="small">Multiple sessions today still count as one participation day.</p>'+button('Start another check-in','checkin','secondary'),'today');
+add('checkin','04 · Check-in & safety','Usual pattern question',top('today')+headQuestion('Neck',1,2,'Compared with your usual pattern…','Choose the closest answer for right now.')+answerList('checkin','How does your neck compare with its usual pattern?',[['Better','Feels easier than usual','movement'],['Similar','About your usual pattern','movement'],['Worse','Feels worse than usual','safety-check']])+'<button type="button" class="textlink question-help" data-go="checkin-help">Why we ask</button>');
+add('movement','04 · Check-in & safety','Movement question',top('checkin')+headQuestion('Neck',2,2,'How does movement feel?','Answer for this area, not your whole body.')+answerList('movement','How does neck movement feel?',[['Limited','Less comfortable or more restricted','safety-check'],['Okay','Manageable today','checkin-second'],['Good','Comfortable today','checkin-second']])+'<p class="fine">There is no right answer. Choose what feels closest.</p>');
+add('checkin-second','04 · Check-in & safety','Second-area question',top('movement')+headQuestion('Upper & mid back',1,2,'And how is this area today?','Compared with your usual pattern for upper & mid back.')+answerList('checkin-second','How does your upper and mid back compare with its usual pattern?',[['Better','Feels easier than usual','second-movement'],['Similar','About your usual pattern','second-movement'],['Worse','Feels worse than usual','safety-check']],'Continue'));
+add('second-movement','04 · Check-in & safety','Second-area movement',top('checkin-second')+headQuestion('Upper & mid back',2,2,'How does movement feel?','Answer for upper & mid back right now.')+answerList('second-movement','How does upper and mid back movement feel?',[['Limited','Less comfortable or more restricted','safety-check'],['Okay','Manageable today','ready'],['Good','Comfortable today','ready']],'Continue')+'<p class="fine">There is no right answer. Choose what feels closest.</p>');
+add('checkin-help','04 · Check-in & safety','Why we ask',top('checkin')+headEditorial('A little context','Your usual<br>pattern is personal.')+panel(`<h3>Compare with what is familiar to you.</h3><p>We use your answer alongside how movement feels today to choose an available routine level.</p>`)+`<p>This is not a medical assessment. A new, sudden, unusual, or uncertain change needs a different next step.</p>`+button('Back to my check-in','checkin'));
+add('safety-check','04 · Check-in & safety','Safety clarification',top('movement')+headQuestion('Neck · Pause and check',null,null,'Is this a new or unusual change?','Including a sudden change—or something you’re unsure about.')+answerList('safety-check','Is this a new or unusual change?',[['Yes, or I’m not sure','Kineo won’t offer a routine right now','withheld'],['No, it’s my usual recurring pattern','Continue the check-in','checkin-second']],'Continue')+notice('You don’t need to push through','If something feels wrong, stop and seek appropriate professional help when needed.','heart-handshake'));
+add('withheld','04 · Check-in & safety','Routine withheld',headNotice('Attention required','No routine right now.')+'<section class="safety-focal" aria-label="Safety boundary">'+icon('shield-alert')+'<h2>Kineo cannot assess this change.</h2><p>Your neck answer described a new, sudden, unusual, or uncertain change.</p><h3>Your next step</h3><p>Seek appropriate professional help if needed. Use urgent or emergency services when the situation may be an emergency.</p></section><p class="safety-return">On your next visit, we’ll ask whether this area has returned to its usual recurring pattern.</p>'+button('Safety & support','support','secondary')+button('View my history','history','quiet'),'today');
+add('recheck','04 · Check-in & safety','Return after restriction',brand()+headQuestion('Before another routine','Has your neck<br>returned to its<br>usual pattern?','Last time, you reported a new or uncertain change.')+answerList('recheck','Has your neck returned to its usual pattern?',[['Yes, my usual recurring pattern','Start today’s check-in','checkin'],['No, or I’m not sure','Keep routines paused for now','withheld']],'Continue')+'<p class="fine">This question does not confirm that movement is medically safe.</p>','today');
+add('rest','04 · Check-in & safety','Pause today',top('today')+mark('leaf')+headEditorial('A valid choice','Make room<br>for rest today.','You can return when you’re ready. There’s no routine to complete right now.')+button('Save today’s choice','rest-saved')+button('Back','today','quiet')+`<div class="fine">Participation credit follows the existing eligibility rules.</div>`);
+add('rest-saved','04 · Check-in & safety','Rest saved',brand()+mark('check')+headEditorial('Choice saved','Today can<br>be a quieter day.','Your eligible pause choice is recorded in your history.')+button('Back to Today','today-done')+button('View history','history','quiet'));
+add('player','05 · Routine player','Movement / running',routineScreen('player'));
+add('player-done','05 · Routine player','Movement / timer complete',routineScreen('player-done'));
+add('transition','05 · Routine player','Between movements',routineScreen('transition'));
+add('player-back','05 · Routine player','Upper-back movement',routineScreen('player-back'));
+add('last-step','05 · Routine player','Final movement complete',routineScreen('last-step'));
+add('paused','05 · Routine player','Paused',top('player','Routine paused')+mark('pause')+headRoutine('No rush','Your place<br>is saved.','Your timer stays still while you’re paused.')+panel(`<span class="plan-level">Step 1 of 5</span><h3>Neck mobility</h3><div class="spread"><span class="small">Time remaining</span><span style="font-size:24px;font-variant-numeric:tabular-nums">00:42</span></div>`,true)+button('Resume routine','player','','play')+button('End routine','end','secondary')+button('Something feels wrong','stop','quiet'));
+add('alternative','05 · Routine player','Alternative preview',top('player','Alternative')+headRoutine('Alternative neck movement · Keep the choice in your hands','Seated chin nod')+media('Alternative demonstration','seated-nod')+panel(`<h3>Supported short-arc option</h3><p>Sit tall with your upper back supported and nod gently through a comfortable, micro-range arc.</p>`,true)+button('Use this alternative','alternative-active')+button('Keep original movement','player','secondary'));
+add('alternative-active','05 · Routine player','Alternative active',routineScreen('alternative-active'));
+add('skip','05 · Routine player','Skip step',top('player')+mark('skip-forward')+headRoutine('Your routine, your choice','Move past<br>this step?','It will be recorded as skipped, not completed.')+panel(`<span class="plan-level">Up next</span><h3>A short transition</h3><p>Then upper-back mobility.</p>`,true)+button('Skip this step','transition')+button('Stay on this step','player','secondary'));
+add('stop','05 · Routine player','Something feels wrong',top('paused','Routine paused')+mark('shield-alert')+headNotice('Stop and check in','Listen to<br>that feeling.','Kineo cannot assess a new or concerning change.')+notice('When to seek care','Seek professional support if needed, or contact urgent or emergency services if this feels like an emergency.','heart-handshake')+button('End routine','ended')+button('I tapped this by mistake','paused','secondary')+`<div class="fine">Returning leaves the routine paused. Resume only when you choose.</div>`);
+add('end','05 · Routine player','End confirmation',top('paused')+mark('square')+headNotice('It’s okay to stop','End this<br>routine here?','What you’ve done will be saved. Unfinished steps won’t be marked complete.')+button('End and save','ended')+button('Keep my place','paused','secondary'));
+add('ended','06 · Feedback & completion','Intentional stop saved',mark('check')+headNotice('Saved','You chose<br>to stop.','That choice matters. Your routine is saved as ended early.')+panel(`<h3>Gentle · Quick</h3><p>Neck + upper & mid back</p><div class="small">Completed, skipped, and unfinished steps stay distinct in your history.</div>`,true)+button('Done','today-done')+button('View session','session','quiet'));
+add('feedback','06 · Feedback & completion','Neck feedback',top('last-step')+headQuestion('Neck',1,2,'How did your neck feel afterward?','Optional. Your response adds context to your history; it does not measure recovery.')+answerList('feedback','How did your neck feel afterward?',[['Better','','feedback-back'],['About the same','','feedback-back'],['Worse','','feedback-back']],'Save response')+button('Skip response','feedback-back','quiet'));
+add('feedback-back','06 · Feedback & completion','Upper-back feedback',top('feedback')+headQuestion('Upper & mid back',2,2,'How did your upper back feel afterward?','Optional. Answer just for this area.')+answerList('feedback-back','How did your upper back feel afterward?',[['Better','','saved'],['About the same','','saved'],['Worse','','saved']],'Save response')+button('Skip response','saved','quiet'));
+add('saved','06 · Feedback & completion','Routine saved',brand()+mark('check')+headEditorial('Routine saved','A little time.<br>Well considered.','Your session is now in your history.')+panel(`<div class="spread"><h3>Gentle · Quick</h3>${pill('Saved')}</div><p>Neck + upper & mid back</p><div class="divider"></div><div class="spread"><span class="small">Today’s participation</span><b>Recorded</b></div>`)+button('Done','today-done')+button('Start another check-in','checkin','quiet'));
+add('saving','06 · Feedback & completion','Saving state',brand()+headEditorial('Finishing up','Saving your<br>routine…','Keep this screen open while we confirm it’s saved.')+`<div role="status" aria-live="polite"><span class="sr-only">Saving your routine.</span>`+panel(`<div class="skeleton" style="width:70%"></div><div class="skeleton"></div><div class="skeleton" style="width:50%"></div>`,true)+`</div><button class="btn" disabled>Saving…</button><div class="fine">This is not a success confirmation yet.</div>`);
+add('save-error','06 · Feedback & completion','Save failure',brand()+mark('cloud-off')+headNotice('Not saved yet','We couldn’t<br>confirm the save.','Your routine is not marked as saved. Try again when your connection is available.')+notice('Local copy preserved on this device','Retry now or return to Today while Kineo keeps this session ready to save.','cloud-off')+button('Try saving again','saved')+button('Get support','support','quiet'));
+add('history','07 · History','History overview',headEditorial('','History')+'<section class="consistency" aria-label="This week"><p><strong>1 of 3 days this week</strong></p><p class="small">Completed routines, pauses, and stops count equally.</p><p class="fine">Pause choices count when eligible.</p></section><section class="history-timeline" aria-label="Dated history"><h2 class="history-group"><time datetime="2026-10-13">Today, 13 October</time></h2><article class="history-entry"><div class="event-time">9:41</div><div><h3>Gentle routine completed</h3><p>Quick · Neck and upper & mid back</p><button type="button" class="textlink" data-go="session">View session</button></div></article><article class="history-entry"><div class="event-time">9:35</div><div><h3>Neck check-in</h3><p>Better than usual · Limited movement</p><button type="button" class="textlink" data-go="area-history">View area history</button></div></article><h2 class="history-group"><time datetime="2026-10-12">Yesterday, 12 October</time></h2><article class="history-entry"><div class="event-time">18:12</div><div><h3>Chose to stop early</h3><p>Balanced · Quick</p><p class="small">No after-routine response</p></div></article></section><p class="fine tail">Events appear together as history. Kineo does not claim one caused another.</p>'+areaBrowseGrid(),'history');
+add('area-history','07 · History','Neck history',areaHistoryScreen('Neck'),'history');
+add('back-history','07 · History','Upper-back history',areaHistoryScreen('Upper & mid back'),'history');
+add('session','07 · History','Session detail',top('history','Today · 9:41')+headEditorial('Session record','Gentle.<br>At your pace.')+`<div class="keyline">${pill('Quick')}${pill('Completed','check')}</div>`+panel(`<span class="plan-level">Included areas</span><h3>Neck + upper & mid back</h3><p>Routine and response are saved separately.</p>`,true)+section('Step record')+row('Neck mobility','Completed','','check')+row('Upper-back mobility','Completed','','check')+row('Final neck movement','Completed','','check')+section('Your responses')+row('Neck','Better','','message-circle')+row('Upper & mid back','About the same','','message-circle')+`<div class="fine">Illustrative completed session. An ended-early session retains its actual unfinished and skipped steps.</div>`,'history');
+add('empty-history','07 · History','Empty history',brand()+headEditorial('Your history','Start with<br>one check-in.')+mark('notebook-pen')+`<p>Your choices will appear here after you take part. There’s no score to catch up with.</p>`+panel(`<h3>What you’ll see</h3>`+check('Check-ins by area')+check('Completed routines and intentional stops')+check('Optional after-routine responses'),true)+button('Go to Today','today'),'history');
+add('you','08 · You & preferences','You overview',brand()+headEditorial('Your space','Make it<br>work for you.')+section('Your routine')+row('Focus areas','Neck + upper & mid back','change-areas','area')+row('Weekly intention','3 days','edit-goal','calendar-days')+section('Preferences')+row('Appearance','Use device setting','appearance','sun-moon')+row('Reminders','Off','reminders','bell')+section('Account & data')+row('Account security','Signed in with email','security','lock-keyhole')+row('Privacy & your data','Export, reset, or delete','data','shield-check')+section('About Kineo')+row('Safety & support','','support','circle-help')+row('About this guidance','Content and app information','content-info','badge-info'),'you');
+add('change-areas','08 · You & preferences','Change areas',top('you')+headQuestion('Your routine','Choose your<br>focus areas.','One main area and an optional second area.')+areaSelectionList()+notice('History stays with its area','Changing your areas does not erase history or remove a current safety restriction.','history')+'<button type="button" class="btn" data-save-areas data-go="you">Save areas</button>');
+add('edit-goal','08 · You & preferences','Edit weekly intention',top('you')+headQuestion('Your rhythm','An intention<br>you can adjust.')+answerList('edit-goal','Adjust weekly intention',[['2 days a week','A little space to begin','you'],['3 days a week','Room for movement and rest','you'],['4 days a week','A more regular check-in','you']],'Save intention')+'<p class="question-tail"><strong>No broken streaks.</strong> Rest and intentional stops can be part of participating.</p>');
+add('appearance','08 · You & preferences','Appearance',top('you')+headEditorial('Appearance','At home<br>in any light.')+answerList('appearance-pref','Choose appearance',[['System','Follow your device appearance','you'],['Light','A warm, clear canvas','you'],['Dark','Quiet surfaces, clear contrast','you']],'Save appearance'));
+add('reminders','08 · You & preferences','Reminder choice',top('you')+headEditorial('An optional nudge','A little reminder.<br>On your terms.','Choose a time before Kineo asks for notification access.')+answerList('reminders-pref','Choose reminder preference',[['Morning','8:00 AM','reminder-permission'],['Evening','6:00 PM','reminder-permission'],['No reminder','You can return when you want','you']],'Continue')+button('Choose a custom time','reminder-time','quiet'));
+add('reminder-time','08 · You & preferences','Custom reminder time',top('reminders')+headEditorial('Your reminder','When suits you?')+field('Daily reminder time','08:00','time')+panel(`<h3>One gentle prompt.</h3><p>You can turn it off at any time in You → Reminders.</p>`,true)+button('Use this time','reminder-permission'));
+add('reminder-permission','08 · You & preferences','Notification pre-permission',top('reminders')+mark('bell')+headNotice('Morning · 8:00 AM','Ready for<br>a gentle nudge?','Your device will ask whether Kineo can send notifications.')+button('Continue','reminder-on')+button('Not now','reminders','quiet')+`<div class="reviewflag">The real device permission dialog follows this screen. This canvas does not request permission.</div>`);
+add('reminder-on','08 · You & preferences','Reminder enabled',top('you')+mark('bell-ring')+headEditorial('Reminder on','A moment<br>at 8:00 AM.')+row('Daily reminder','Enabled','','bell','On')+row('Time','8:00 AM','reminder-time','clock-3')+button('Turn reminder off','reminders','secondary')+button('Done','you'));
+add('reminder-blocked','08 · You & preferences','Notification denied',top('you')+mark('bell-off')+headNotice('Notifications are off','No reminder<br>has been scheduled.','You can allow notifications in device settings, or keep using Kineo without them.')+button('Open device settings','reminders')+button('Keep reminders off','you','quiet'));
+add('security','09 · Account & privacy','Account security',top('you')+headEditorial('Account','Your sign-in<br>and security.')+row('Sign-in method','Email','','mail')+row('Change password','Confirm your current password','password','key-round')+row('Sign out','Your saved history stays with your account','signout','log-out')+`<div class="fine">Apple/Google accounts should show provider-specific account controls, not an email-password form.</div>`);
+add('password','09 · Account & privacy','Change password',top('security')+headEditorial('Account security','A new password.')+field('Current password','Enter current password','password')+field('New password','At least 15 characters','password')+field('Confirm new password','Enter new password again','password')+button('Update password','password-done')+button('Cancel','security','quiet'));
+add('password-done','09 · Account & privacy','Password updated',top('security')+mark('shield-check')+headEditorial('Updated','Your password<br>has changed.')+button('Back to account','security'));
+add('data','09 · Account & privacy','Data controls',top('you')+headEditorial('','Your data, your choice.','Review what each action changes before confirming.')+'<section class="data-tools" aria-label="Manage your data">'+row('Export my data','Create a private JSON file','export','download')+'<div class="reset-group">'+row('Reset history','Remove activity; keep preferences','reset','rotate-ccw')+'<p class="retention-note">'+icon('shield-alert')+'<span>Your areas, reminders, and any current safety restriction remain. Reset cannot bypass that restriction.</span></p></div>'+row('Read privacy overview','','privacy','shield-check')+'</section><section class="destructive-section" aria-labelledby="delete-heading"><h2 id="delete-heading">Permanent deletion</h2><p>Delete your account and all its data. This cannot be undone.</p>'+button('Delete all data','delete','destructive-outline','trash-2')+'</section>');
+add('export','09 · Account & privacy','Export review',top('data')+headEditorial('Private export','Take a copy<br>with you.','Review what the export contains before sharing.')+'<section class="export-contents" aria-label="Included in your export">'+row('Your profile','Areas and preferences','','user-round')+row('Your history','Check-ins, routines, and responses','','notebook-pen')+'</section>'+field('Confirm your password','Current password','password')+`<p class="small">A private JSON file opens in your device’s share sheet. The one-time server copy expires after 15 minutes.</p>`+button('Create private export','export-ready')+button('Cancel','data','quiet'));
+add('export-ready','09 · Account & privacy','Export ready',top('data')+mark('file-json')+headEditorial('Ready to share','Your private<br>export is ready.')+panel(`<h3>kineo-export.json</h3><p>Contains personal check-in and routine history. Share only where you intend.</p>`,true)+button('Open share sheet','data','','share-2')+button('Done','data','quiet')+`<div class="reviewflag">Native share sheet handoff—not a custom sharing interface.</div>`);
+add('reset','09 · Account & privacy','Reset history',top('data')+headNotice('Reset history','Start a fresh<br>history—not a<br>new account.')+`<p>This removes check-ins, plans, routines, feedback, and history.</p>`+notice('What stays','Your areas, reminder preference, and any current safety restriction remain. Reset cannot bypass that restriction.','shield-alert')+field('Confirm your password','Current password','password')+button('Reset history','reset-done','danger')+button('Keep my history','data','secondary'));
+add('reset-done','09 · Account & privacy','History reset',top('you')+mark('rotate-ccw')+headEditorial('History cleared','Your preferences<br>are still here.','Your history has been reset. Any current safety restriction remains in place.')+button('Back to Today','today'));
+add('delete','09 · Account & privacy','Delete all data',top('data')+headNotice('Permanent deletion','Delete your<br>account and data?')+notice('This cannot be undone','Your profile, check-ins, routines, and responses will be deleted. Export a copy first if you want to keep your records.','trash-2')+button('Export a copy first','export','secondary')+field('Confirm your password','Current password','password')+button('Delete all data','deleted','danger')+button('Keep my account','data','secondary'));
+add('deleted','09 · Account & privacy','Deletion confirmed',mark('check')+headNotice('Deletion confirmed','Your account<br>has been deleted.','You’re signed out. Your previous history is no longer available in Kineo.')+button('Back to welcome','welcome'));
+add('signout','09 · Account & privacy','Sign out',top('security')+headEditorial('Sign out','Your saved<br>history stays<br>with your account.','You can sign back in to access it.')+button('Sign out','welcome')+button('Stay signed in','security','secondary'));
+add('support','10 · Support & system states','Safety and support',top('you')+headEditorial('A clear boundary','Here to guide.<br>Not to diagnose.')+`<p>Kineo offers general wellness movement planning. It is not medical care or an emergency service.</p>`+notice('If something feels wrong','Stop the routine. Seek appropriate professional support when needed, and urgent or emergency services when the situation may be an emergency.','life-buoy')+row('Product support','Contact details must be verified before release','','message-circle')+row('Privacy & data','Your options and controls','data','shield-check')+button('Back to You','you'));
+add('content-info','10 · Support & system states','Content provenance',top('you')+headEditorial('About the guidance','Clarity includes<br>our limits.')+panel(`<h3>Movement content</h3><p>Names, demonstrations, alternatives, and cues require a documented review before public release.</p>`,true)+row('Review status','Pending—not clinically endorsed','','badge-info')+row('Health app data','Not used to select or change these routines','','heart')+row('App version','Internal prototype','','info')+`<div class="fine">Show a reviewer, qualification, or review date only when it is real and documented.</div>`);
+add('offline','10 · Support & system states','Connection unavailable',brand()+mark('wifi-off')+headNotice('Connection unavailable','Let’s reconnect<br>before continuing.','We can’t confirm the latest account and routine state right now.')+button('Try again','today')+`<p class="fine">Do not display a new routine or claim data is saved when that cannot be confirmed.</p>`,'today');
+add('loading','10 · Support & system states','Loading Today',brand()+headEditorial('One moment','Getting your<br>day ready.')+`<div role="status" aria-live="polite"><span class="sr-only">Checking your saved state.</span>`+panel(`<div class="skeleton" style="height:100px"></div><div class="skeleton" style="width:70%"></div><div class="skeleton" style="width:50%"></div>`,true)+`</div><p class="small">Checking your saved state…</p>`,'today');
+add('unavailable','10 · Support & system states','Routine unavailable',top('today')+mark('circle-alert')+headNotice('Not available','We can’t load<br>this routine.','Nothing has started. Try again or return to Today.')+button('Try again','plan')+button('Back to Today','today','secondary'));
+add('active-locked','10 · Support & system states','Unavailable level explanation',top('area-history')+headNotice('Routine options','Active isn’t<br>available yet.','The current option remains based on your check-ins and the existing eligibility rules.')+panel(`<h3>No score to chase.</h3><p>Participation is not proof of recovery. Don’t change an answer to unlock a different level.</p>`,true)+button('Back to history','area-history'));
+const groups=[...new Set(screens.map(s=>s.group))];
+const groupSelect=root.querySelector('#ks-group'),screenSelect=root.querySelector('#ks-screen'),themeSelect=root.querySelector('#ks-theme'),variantSelect=root.querySelector('#ks-variant'),stage=root.querySelector('#ks-stage');
+let selected='welcome',board=false,appearance='system',deviceChrome=true,variant='tactile',reducedMotion=false,stress='default',shortcutsEnabled=true;
+const stressModes=['default','mini','compact','large-text','rtl','long-copy'];
+
+// Pass 4 runtime. Static phone() fixtures remain deterministic; only mounted focus mode ticks.
+
+/* Preview fixtures enter shared render helpers; no user data or production state changes. */
+const stressFixture=Object.freeze({
+ area:'Neck + Upper & mid back',
+ movement:'Extended cervical retraction and thoracic settling sequence',
+ context:'Neck + Upper & mid back · Extended cervical retraction and thoracic settling sequence',
+ reason:'Your check-in for your neck and upper & mid back supports this option today. Take the time you need; a longer routine does not mean a different level.',
+ question:'Compared with the usual recurring pattern in your neck and upper & mid back, how does this area feel right now?'
+});
+function stressMarkup(s,fallback){
+ const f=stressFixture;
+ if(Object.hasOwn(planLengths,s.id))return planScreen(s.id,{title:f.context,reason:f.reason});
+ if(activeRoutineScreens.has(s.id))return routineScreen(s.id,{title:f.context});
+ if(s.id==='checkin')return top('today')+headQuestion(f.area,1,2,f.question,'Choose the closest answer for this area, including when your experience is mixed.')+answerList('checkin','How does your neck compare with its usual pattern?',[['Better','Feels easier than your usual recurring pattern','movement'],['Similar','About your usual recurring pattern right now','movement'],['Worse','Feels worse than your usual recurring pattern','safety-check']])+button('Why we ask','checkin-help','quiet');
+ if(['today','ready'].includes(s.id))return headEditorial('Tuesday, 13 October',s.id==='today'?'Start with how you feel.':'A little space to move.',f.context)+hero(s.id==='today'?'A few minutes for yourself.':'Your gentle 5-minute plan.',f.reason,s.id==='today'?'Check in':'Review your plan',s.id==='today'?'checkin':'plan')+rhythm()+focusRow();
+ if(s.id==='history')return headEditorial('', 'History',f.context)+'<section class="consistency"><p><strong>1 of 3 days this week</strong></p><p>Completed routines, eligible pauses, and stops count equally.</p></section><section class="history-timeline" aria-label="Dated history"><h2>Today, 13 October</h2>'+historyEntry('9:41','Gentle routine completed',f.context,'Afterward: No response')+historyEntry('9:35','Neck check-in','Better than usual · Limited movement','','area-history','View area history')+'</section><p class="fine">Events appear together as history. Kineo does not claim one caused another.</p>';
+ return fallback;
+}
+function applyTextStress(){
+ if(typeof getComputedStyle!=='function')return;
+ // Read all sizes before writing: true 2×, not compounded inherited scaling.
+ const items=Array.from(root.querySelectorAll('.phone *')).filter(el=>el.namespaceURI!=='http://www.w3.org/2000/svg');
+ for(const el of items)if(el.dataset.textBase!==undefined){el.style.fontSize=el.dataset.textInline;delete el.dataset.textBase;delete el.dataset.textInline;}
+ if(stress!=='large-text')return;
+ const sizes=items.map(el=>[el,parseFloat(getComputedStyle(el).fontSize),el.style.fontSize]);
+ for(const [el,size,inline]of sizes){el.dataset.textBase=String(size);el.dataset.textInline=inline;el.style.fontSize=(size*2)+'px';}
+}
+
+const flowSequences={
+ onboarding:['welcome','adult','account','email','areas','second','goal','boundary','product-preview'],
+ checkin:['today','checkin','movement','safety-check','checkin-second','second-movement','ready','plan','standard','balanced','recheck','withheld','player'],
+ routine:['player','player-done','transition','player-back','last-step','alternative-active','paused','alternative','skip','stop','end','feedback','feedback-back','saved']
+};
+const questionFlows=[['areas','second','goal','boundary'],['checkin','movement'],['checkin-second','second-movement'],['feedback','feedback-back']];
+const inSameFlow=(a,b)=>Object.values(flowSequences).some(flow=>flow.includes(a)&&flow.includes(b));
+const questionProgress=id=>{const flow=questionFlows.find(f=>f.includes(id));return flow?{key:flow[0],step:flow.indexOf(id)+1,total:flow.length}:null;};
+const flowProgress=f=>'<div class="flow-progress" data-flow="'+f.key+'" role="progressbar" aria-label="Question progress" aria-valuemin="0" aria-valuemax="'+f.total+'" aria-valuenow="'+f.step+'"><span class="flow-progress-fill" style="inline-size:'+100*f.step/f.total+'%"></span></div>';
+let safetyContext={area:'Neck',resumeTo:'checkin-second'};
+function safetyFor(id){return id==='checkin-second'?{area:'Upper & mid back',resumeTo:'second-movement'}:id==='second-movement'?{area:'Upper & mid back',resumeTo:'ready'}:{area:'Neck',resumeTo:'checkin-second'};}
+const motionQuery=typeof window.matchMedia==='function'?window.matchMedia('(prefers-reduced-motion: reduce)'):null;
+const effectiveReduced=()=>reducedMotion||!!motionQuery?.matches;
+const motionAnimations=new Set();
+function cancelMotion(){motionAnimations.forEach(a=>a.cancel());motionAnimations.clear();}
+function applyMotion(){root.dataset.motion=reducedMotion?'reduced':'standard';const b=root.querySelector('#ks-reduce-motion');b.setAttribute('aria-pressed',String(reducedMotion));b.textContent='Motion: '+(reducedMotion?'Reduced':'Standard');}
+function motionValue(name,fallback){return typeof getComputedStyle==='function'?getComputedStyle(root).getPropertyValue(name).trim()||fallback:fallback;}
+function entrance(el,distance=6,duration=180,opacity=.92){
+ if(!el?.animate || root.dataset.input==='keyboard')return;
+ const reduced=effectiveReduced();
+ const previous=typeof getComputedStyle==='function'?getComputedStyle(el):null;
+ const running=el.getAnimations?.().filter(a=>motionAnimations.has(a))||[];
+ const from=running.length?{opacity:previous.opacity,...(!reduced?{transform:previous.transform}: {})}:{opacity,...(!reduced?{transform:'translateY('+distance+'px)'}:{})};
+ running.forEach(a=>{a.cancel();motionAnimations.delete(a);});
+ const anim=el.animate([from,{opacity:1,...(!reduced?{transform:'translateY(0px)'}:{})}],{
+  duration:reduced?parseFloat(motionValue('--kineo-dur-reduced','150ms')):duration,
+  easing:motionValue('--kineo-ease-out-quart','cubic-bezier(0.23, 1, 0.32, 1)')
+ });
+ motionAnimations.add(anim);anim.onfinish=()=>motionAnimations.delete(anim);anim.oncancel=()=>motionAnimations.delete(anim);
+}
+root.querySelector('#ks-reduce-motion').addEventListener('click',()=>{reducedMotion=!reducedMotion;cancelMotion();applyMotion();persist();});
+motionQuery?.addEventListener?.('change',()=>{cancelMotion();applyMotion();});
+root.addEventListener('pointerdown',()=>{root.dataset.input='pointer';});
+document.addEventListener('keydown',()=>{root.dataset.input='keyboard';cancelMotion();});
+
+// Preserve the same shell, status, two blur masks, home indicator and scroll node.
+function patchStage(markup,options){
+ if(stress!=='default')return false;
+ if(board||typeof document.createElement!=='function')return false;
+ const old=stage.querySelector('.phone');
+ if(!old?.nodeType || stage.querySelectorAll('.phone').length!==1)return false;
+ const template=document.createElement('template');template.innerHTML=markup;
+ const fresh=template.content.querySelector('.phone'),content=old.querySelector('.content');
+ if(!fresh||!content)return false;
+ const oldBar=content.querySelector('.flow-progress'),newBar=template.content.querySelector('.flow-progress');
+ let retainedBar=null,retainedSize=null;
+ if(oldBar&&newBar&&oldBar.dataset.flow===newBar.dataset.flow){
+  retainedBar=oldBar;
+  const fill=oldBar.querySelector('.flow-progress-fill');
+  retainedSize=typeof getComputedStyle==='function'?getComputedStyle(fill).inlineSize:fill.style.inlineSize;
+  oldBar.remove();
+  for(const name of ['aria-valuemin','aria-valuemax','aria-valuenow'])oldBar.setAttribute(name,newBar.getAttribute(name));
+ }
+ // Read the presentation value before changing content; entrance() retargets any in-flight stage.
+ content.innerHTML=fresh.querySelector('.content').innerHTML;
+ if(retainedBar){
+  content.querySelector('.flow-progress').replaceWith(retainedBar);
+  const fill=retainedBar.querySelector('.flow-progress-fill'),target=newBar.querySelector('.flow-progress-fill').style.inlineSize;
+  fill.style.transition='none';fill.style.inlineSize=retainedSize;
+  if(options.animate){fill.getBoundingClientRect();fill.style.removeProperty('transition');} // One layout read per stage, not per frame.
+  fill.style.inlineSize=target;
+ }
+ const chromeChanged=old.classList.contains('safe-area-only')!==fresh.classList.contains('safe-area-only');
+ old.className=fresh.className;
+ old.setAttribute('dir',stress==='rtl'?'rtl':'ltr');
+ // Only replace hardware when the explicit Device Chrome toggle changes it.
+ if(chromeChanged)old.querySelector('.status').innerHTML=fresh.querySelector('.status').innerHTML;
+ for(const selector of ['.action-zone','.tabs']){
+  const a=old.querySelector(selector),b=fresh.querySelector(selector);
+  if(a&&b&&selector==='.tabs'){
+   // Retain the dock, lens and button nodes so a new target retargets the current CSS transition.
+   a.dataset.activeIndex=b.dataset.activeIndex;
+   a.style.setProperty('--tab-index',b.dataset.activeIndex);
+   const freshButtons=Array.from(b.querySelectorAll('button[data-go]'));
+   a.querySelectorAll('button[data-go]').forEach((button,i)=>{
+    const on=freshButtons[i].getAttribute('aria-current')==='page';
+    button.classList.toggle('active',on);
+    if(on)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');
+   });
+  }else if(a&&b)a.innerHTML=b.innerHTML;else if(a)a.remove();else if(b)old.insertBefore(b,old.querySelector('.homebar'));
+ }
+ const art=old.closest('.artboard'),newArt=template.content.querySelector('.artboard');
+ art.setAttribute('aria-label',newArt.getAttribute('aria-label'));
+ art.querySelector('.art-label').innerHTML=newArt.querySelector('.art-label').innerHTML;
+ if(options.previous)content.scrollTop=0;
+ if(options.animate)entrance(content,6,parseFloat(motionValue('--kineo-dur-stage','180ms')),.92);
+ else content.getAnimations?.().forEach(a=>{if(motionAnimations.has(a)){a.cancel();motionAnimations.delete(a);}});
+ return true;
+}
+function updatePlanLength(id,length,animate=false){
+ if(!Object.hasOwn(planLengths,id)||!['quick','standard'].includes(length)||planLengths[id]===length)return;
+ planLengths[id]=length;
+ const frame=stage.querySelector('.screen-'+id),seg=frame?.querySelector('.duration-choice .seg');
+ // VM/static fallback has no DOM tree. The browser path never replaces the segmented control.
+ if(!seg?.nodeType){render();return;}
+ seg.dataset.activeIndex=length==='standard'?'1':'0';
+ seg.querySelectorAll('button').forEach(b=>{const on=b.dataset.planLength===length;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
+ frame.querySelector('.plan-meta').textContent=length==='standard'?'10 min · 7 guided steps':'5 min · 5 guided steps';
+ frame.querySelector('.sequence-disclosure summary span').textContent=length==='standard'?'7 steps':'5 steps';
+ const sequence=frame.querySelector('.movement-sequence');
+ const template=document.createElement('template');template.innerHTML=movements(length);
+ sequence.innerHTML=template.content.firstElementChild.innerHTML;
+ if(animate)entrance(sequence,4,160,.9);
+ if(stress==='large-text')applyTextStress();
+ syncScrollEdges();
+}
+
+// Injected clock seam makes live behavior testable without scheduling work in Node VM fixtures.
+function createPacingController(clock,onChange){
+ let state=null,handle=null,last=0,epoch=0;
+ const snapshot=()=>state?{...state}:null;
+ function cancel(){epoch++;if(handle!==null)clock.cancel(handle);handle=null;}
+ function publish(){if(state)onChange(snapshot());}
+ function settle(now){if(state&&!state.paused&&!state.complete){state.remaining=Math.max(0,state.remaining-Math.max(0,now-last)/1000);last=now;state.complete=state.remaining===0;}}
+ function schedule(){if(!state||state.paused||state.complete||handle!==null)return;const generation=epoch;handle=clock.request(now=>{if(generation!==epoch)return;handle=null;settle(now);publish();schedule();});}
+ return {
+  snapshot,
+  start(config){cancel();state={...config,paused:!!config.paused,complete:config.remaining<=0};last=clock.now();publish();schedule();},
+  toggle(){if(!state||state.complete)return;settle(clock.now());state.paused=!state.paused;cancel();last=clock.now();publish();schedule();},
+  pause(){if(!state||state.paused)return;settle(clock.now());state.paused=true;cancel();publish();},
+  complete(){if(!state)return;cancel();state.remaining=0;state.complete=true;state.paused=false;publish();},
+  stop(){settle(clock.now());cancel();const saved=snapshot();state=null;return saved;}
+ };
+}
+const pacingStages={player:{total:60,remaining:42,next:'transition'},'player-back':{total:120,remaining:97,next:'last-step'},'alternative-active':{total:60,remaining:60,next:'transition'}};
+const formatTimer=seconds=>{const s=Math.ceil(Math.max(0,seconds));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');};
+let liveTimer=null,pausedTimer=null,routineReturn='player';
+function stopLiveTimer(){if(liveTimer)liveTimer.stop();liveTimer=null;}
+function mountLiveTimer(saved=null){
+ if(root.dataset.export==='true')return;
+ stopLiveTimer();
+ if(board||!Object.hasOwn(pacingStages,selected)||typeof window.requestAnimationFrame!=='function'||typeof document.createElement!=='function')return;
+ const frame=stage.querySelector('.screen-'+selected);if(!frame?.nodeType)return;
+ const svg=frame.querySelector('.timer-instrument'),arc=svg.querySelector('.timer-progress'),node=svg.querySelector('.timer-node'),label=svg.querySelector('.timer-label'),sub=frame.querySelector('[data-timer-sub]');
+ const primary=frame.querySelector('.action-zone .btn'),toggle=frame.querySelector('[data-timer-toggle]'),complete=frame.querySelector('[data-timer-complete]'),announcement=frame.querySelector('[data-timer-announcement]');
+ svg.setAttribute('aria-live','off');let readout='',statusText='',announced=false,lastReducedSecond=-1,lastTick=-1;
+ const ticks=Array.from(svg.querySelectorAll('.timer-ticks path'));
+ const controller=createPacingController({now:()=>performance.now(),request:f=>window.requestAnimationFrame(f),cancel:h=>window.cancelAnimationFrame(h)},state=>{
+  const p=1-state.remaining/state.total,seconds=Math.ceil(state.remaining);
+  // Smooth numeric arc at normal motion; whole-second state updates under reduced motion.
+  if(!effectiveReduced()||seconds!==lastReducedSecond||state.complete){
+   arc.setAttribute('stroke-dashoffset',String(100*(1-p)));
+   const angle=(135+270*p)*Math.PI/180;node.setAttribute('cx',String(60+Math.cos(angle)*45));node.setAttribute('cy',String(56+Math.sin(angle)*45));
+   const currentTick=Math.floor(p*27);if(currentTick!==lastTick){ticks.forEach((tick,i)=>tick.setAttribute('opacity',i<=currentTick?'.85':'.3'));lastTick=currentTick;}lastReducedSecond=seconds;
+  }
+  const text=formatTimer(state.remaining),readoutChanged=text!==readout;if(readoutChanged){label.textContent=text;readout=text;}
+  const caption=state.complete?'Complete — ready for next step':state.paused?'Paused · resume when ready':'remaining · '+(state.total/60)+' minute'+(state.total>60?'s':'')+' planned';
+  if(readoutChanged||caption!==statusText)svg.setAttribute('aria-label',text+' — '+caption);
+  if(caption!==statusText){sub.textContent=caption;toggle.textContent=state.paused?'Resume timer':'Pause timer';toggle.disabled=state.complete;complete.disabled=state.complete;statusText=caption;}
+  if(state.complete){primary.disabled=false;primary.textContent='Continue';primary.dataset.go=state.next;if(!announced){
+   const controls=frame.querySelector('.routine-controls');
+   if(controls){controls.setAttribute('aria-label','Completed movement options');controls.querySelectorAll('button[data-go]').forEach((button,i)=>{
+    button.textContent=['Repeat step','Alternative','Pause routine'][i];button.dataset.go=[state.id,'alternative','paused'][i];
+    if(i===0)button.dataset.repeatStep='';else delete button.dataset.repeatStep;
+   });}
+   const dial=frame.querySelector('[data-timer-preview-complete]');if(dial)dial.disabled=true;
+   announcement.textContent='Timer complete. Continue when you choose.';entrance(frame.querySelector('.pacing-state'),2,180,.92);announced=true;
+  }}
+ });
+ liveTimer=controller;
+ controller.start(saved||{id:selected,...pacingStages[selected],paused:!!document.hidden});
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)liveTimer?.pause();});
+window.addEventListener('pagehide',()=>{stopLiveTimer();cancelMotion();});
+
+const design={radius:24,heading:34,media:true};
+function applySaved(s){const p=s?.privateContent;if(p){if(screens.some(x=>x.id===p.selected))selected=p.selected;board=!!p.board;shortcutsEnabled=p.shortcutsEnabled!==false;stress=stressModes.includes(p.stress)?p.stress:'default';reducedMotion=!!p.reducedMotion;appearance=['light','dark','system'].includes(p.appearance)?p.appearance:'system';deviceChrome=p.deviceChrome!==false;variant=['tactile','editorial','sculptural'].includes(p.variant)?p.variant:'tactile';}}
+try{applySaved({privateContent:JSON.parse(localStorage.getItem('kineo.canvas.v11')||'null')});}catch{}applySaved(window.openai?.widgetState);const initialParams=new URLSearchParams(location.search);if(['tactile','editorial','sculptural'].includes(initialParams.get('__variant')))variant=initialParams.get('__variant');if(screens.some(s=>s.id===initialParams.get('screen')))selected=initialParams.get('screen');if(['light','dark','system'].includes(initialParams.get('appearance')))appearance=initialParams.get('appearance');
+if(stressModes.includes(initialParams.get('stress')))stress=initialParams.get('stress');
+if(initialParams.get('export')==='true'){root.dataset.export='true';board=false;reducedMotion=true;deviceChrome=true;}
+groupSelect.innerHTML=groups.map(g=>`<option>${g}</option>`).join('');
+function persist(){const state={selected,board,appearance,deviceChrome,variant,reducedMotion,stress,shortcutsEnabled};try{localStorage.setItem('kineo.canvas.v11',JSON.stringify(state));const url=new URL(location.href);url.searchParams.set('__variant',variant);url.searchParams.set('screen',selected);url.searchParams.set('appearance',appearance);url.searchParams.set('stress',stress);history.replaceState(null,'',url);}catch{}window.openai?.setWidgetState?.({modelContent:{canvas:'Kineo design canvas / v1.1 Pass 5',selectedScreen:selected,appearance,variant,screenCount:screens.length},privateContent:state})?.catch(()=>{});}
+const pinnedActionScreens=new Set(['plan','standard','balanced',...activeRoutineScreens,'paused','change-areas']);
+const questionTail={};
+const gradientBlur=direction=>`<div class="gradient-blur ${direction}" aria-hidden="true">${'<i></i>'.repeat(6)}</div>`;
+function phone(s){
+ let html=Object.hasOwn(planLengths,s.id)?planScreen(s.id):activeRoutineScreens.has(s.id)?routineScreen(s.id):s.html;
+ if(s.id==='paused'){
+  const pausedStage={
+   player:{step:1,title:'Neck mobility',label:'00:42'},
+   'player-back':{step:3,title:'Upper-back mobility',label:'01:37'},
+   'alternative-active':{step:1,title:'Alternative movement',label:'01:00'},
+   'player-done':{step:1,title:'Neck mobility',label:'00:00'},
+   transition:{step:2,title:'Upper-back mobility',label:'Ready'},
+   'last-step':{step:routineSample.steps,title:'Sequence complete',label:'Done'}
+  }[routineReturn];
+  html=html.replaceAll('Gentle',routineSample.level).replaceAll('of 5','of '+routineSample.steps)
+   .replace('00:42',pausedTimer?formatTimer(pausedTimer.remaining):pausedStage.label)
+   .replace('Step 1 of','Step '+pausedStage.step+' of').replace('Neck mobility',pausedStage.title);
+  if(!pausedTimer)html=html.replace('Time remaining','Pacing state');
+ }
+ if(s.id==='safety-check')html=html.replace('Neck · Pause and check',safetyContext.area+' · Pause and check').replace('data-next="checkin-second"','data-next="'+safetyContext.resumeTo+'"');
+ if(s.id==='withheld')html=html.replace('Your neck answer','Your '+safetyContext.area.toLowerCase()+' answer');
+ if(s.id==='change-areas')html=html.replace(/<fieldset class="answer-list area-selection"[\s\S]*?<p class="selection-status"[\s\S]*?<\/p>/,areaSelectionList());
+ if(s.id==='you')html=html.replace('Neck + upper & mid back',escapeSvg(preferences.areas.join(' + '))).replace('3 days',preferences.goal.replace(' a week','')).replace('Use device setting',appearance==='system'?'Use device setting':appearance[0].toUpperCase()+appearance.slice(1)).replace('>Off<','>'+(preferences.reminder==='No reminder'?'Off':escapeSvg(preferences.reminder)+' · preview')+'<');
+ if(s.id==='reminder-permission')html=html.replace('Morning · 8:00 AM',escapeSvg(reminderDraft.label+' · '+reminderDraft.time));
+ if(s.id==='reminder-on')html=html.replaceAll('8:00 AM',escapeSvg(reminderDraft.time));
+ if(s.id==='second'){const main=answerMemory.areas?.value||'Neck';const opts=['Neck','Upper & mid back','Lower back'].filter(a=>a!==main).map(a=>[a,'','goal','area']);html=top('areas')+headQuestion('Your areas',2,4,'One more area?',main+' is your main focus. A second area is optional.')+answerList('second','Choose an optional second area',opts,'Add this area')+button('Keep one area','goal','quiet');}
+ if(stress==='long-copy')html=stressMarkup(s,html);
+ const flow=questionProgress(s.id);if(flow)html=flowProgress(flow)+html;
+ let actions='';
+ if(pinnedActionScreens.has(s.id)){
+  const primary=html.match(/<button type="button" class="btn ?"[\s\S]*?<\/button>/);if(primary){html=html.replace(primary[0],'');actions+=primary[0];}
+  const safety=html.match(/<button type="button" class="btn quiet" data-go="stop">[\s\S]*?<\/button>/);if(safety){html=html.replace(safety[0],'');actions+=safety[0];}
+ }
+ const actionLabel=s.id==='change-areas'?'Focus area actions':'Routine actions';
+ const actionMarkup=actions?`<div class="action-zone" role="group" aria-label="${actionLabel}">${actions}</div>`:'';
+ if(stress==='large-text'){html+=actionMarkup;actions='';}
+ return `<section class="artboard" aria-label="${s.id} — ${s.name}"><div class="art-label"><b>${s.name}</b><span>${s.id}</span></div><div dir="${stress==='rtl'?'rtl':'ltr'}" class="phone screen-${s.id}${deviceChrome?'':' safe-area-only'}"><div class="status" aria-hidden="true">${deviceChrome?`<span>9:41</span><span>${icon('signal')}${icon('wifi')}${icon('battery-full')}</span><div class="dynamic-island"></div>`:''}</div>${gradientBlur('top')}<div class="content" tabindex="-1">${html}</div>${gradientBlur('bottom')}${actions?actionMarkup:''}${s.tab?nav(s.tab):''}<div class="homebar" aria-hidden="true"></div></div></section>`;
+}
+function restoreAnswers(){
+ root.querySelectorAll('.radio-choice input').forEach(input=>{input.checked=input.name==='focus-areas'?areaDraft.includes(input.value):answerMemory[input.name]?.value===input.value;});
+ root.querySelectorAll('[data-choice-next]').forEach(button=>{const name=button.dataset.choiceNext;button.disabled=!answerMemory[name]||!Array.from(root.querySelectorAll('.radio-choice input')).some(input=>input.name===name&&input.checked);});
+ root.querySelectorAll('[data-area-role]').forEach(label=>{label.textContent=areaRole(label.dataset.areaRole);});
+ root.querySelectorAll('[data-area-status]').forEach(status=>{status.textContent=areaSelectionMessage;});
+ root.querySelectorAll('[data-save-areas]').forEach(button=>{button.disabled=areaDraft.length===0;});
+}
+function syncScrollEdges(){root.querySelectorAll('.phone').forEach(phone=>{const content=phone.querySelector('.content');const bounds=phone.getBoundingClientRect();const scale=bounds.height/phone.offsetHeight||1;const chrome=(bounds.bottom-content.getBoundingClientRect().bottom)/scale;phone.style.setProperty('--ks-bottom-chrome-height',`${Math.ceil(chrome)}px`);const update=()=>{phone.classList.toggle('has-top-edge',content.scrollTop>2);phone.classList.toggle('has-bottom-edge',content.scrollTop+content.clientHeight<content.scrollHeight-2);};content.onscroll=update;update();});}
+function render(options={}){const shortcuts=root.querySelector("#ks-shortcuts");shortcuts.setAttribute("aria-pressed",String(shortcutsEnabled));shortcuts.textContent="Keyboard shortcuts: "+(shortcutsEnabled?"On":"Off");root.dataset.stress=stress;root.querySelector("#ks-stress").value=stress;const timerSnapshot=liveTimer?.snapshot();stopLiveTimer();applyDirection();applyMotion();const s=screens.find(x=>x.id===selected);groupSelect.value=s.group;screenSelect.innerHTML=screens.filter(x=>x.group===s.group).map(x=>`<option value="${x.id}">${x.name}</option>`).join('');screenSelect.value=selected;themeSelect.value=appearance;root.dataset.appearance=appearance;root.style.colorScheme=appearance==='system'?'light dark':appearance;stage.classList.toggle('board',board);const markup=(board?screens.filter(x=>x.group===s.group):[s]).map(phone).join('');if(!patchStage(markup,options))stage.innerHTML=markup;root.querySelector('#ks-board').setAttribute('aria-pressed',String(board));root.querySelector('#ks-board').textContent=board?'Focus one screen':'View flow board';const chromeButton=root.querySelector('#ks-device-chrome');chromeButton.setAttribute('aria-pressed',String(deviceChrome));chromeButton.textContent=`Device Chrome: ${deviceChrome?'iPhone Frame':'Safe-Area Only'}`;chromeButton.setAttribute('aria-label',chromeButton.textContent);root.querySelector('#ks-position').textContent=`${screens.indexOf(s)+1} / ${screens.length} screens · ${s.group}`;root.querySelector('#ks-label').textContent=s.name;root.querySelector('#ks-prev').disabled=screens.indexOf(s)===0;root.querySelector('#ks-next').disabled=screens.indexOf(s)===screens.length-1;if(!design.media)root.querySelectorAll('.media').forEach(x=>x.style.height='150px');if(globalThis.lucide)lucide.createIcons({attrs:{width:20,height:20}});restoreAnswers();applyTextStress();syncScrollEdges();mountLiveTimer(timerSnapshot?.id===selected?timerSnapshot:null);}
+function syncAppearanceAnswer(){answerMemory['appearance-pref']={value:appearance[0].toUpperCase()+appearance.slice(1),next:'you'};}
+function preparePreference(id){
+ if(id==='appearance')syncAppearanceAnswer();
+ if(id==='edit-goal')answerMemory['edit-goal']={value:preferences.goal,next:'you'};
+ if(id==='change-areas'){areaDraft=[...preferences.areas];areaSelectionMessage='';}
+ if(id==='reminders')answerMemory['reminders-pref']={value:preferences.reminder,next:preferences.reminder==='No reminder'?'you':'reminder-permission'};
+}
+function go(id,options={}){
+ if(!screens.some(x=>x.id===id))return false;
+ // Reject stale/double-dispatched controls, not fresh user intent. No animation lock or timeout.
+ if(options.source?.isConnected===false || (options.event?.detail||0)>1)return false;
+ if(options.from && options.from!==selected && !board)return false;
+ const previous=selected;
+ if(id==='safety-check'){
+  safetyContext=options.safety?{...options.safety}:{area:'Neck',resumeTo:'checkin-second'};
+  delete answerMemory['safety-check'];
+ }
+ if(id===selected&&!board&&id!=='safety-check'&&!options.restart)return false;
+ if(['paused','stop','end','alternative','skip'].includes(id)&&activeRoutineScreens.has(selected)){pausedTimer=liveTimer?.snapshot()||null;routineReturn=selected;}
+ stopLiveTimer();
+ if(id!==selected)preparePreference(id);
+ selected=id;board=false;
+ render({previous,animate:!!options.animate&&inSameFlow(previous,id)&&!['today','history','you'].includes(id)});
+ if(options.restart&&Object.hasOwn(pacingStages,id))mountLiveTimer({id,...pacingStages[id],remaining:pacingStages[id].total,paused:false});
+ if(id===routineReturn&&options.resume&&pausedTimer){mountLiveTimer({...pausedTimer,paused:false});pausedTimer=null;}
+ document.title='Kineo · '+screens.find(s=>s.id===id).name;const heading=root.querySelector('.phone h1');heading?.setAttribute('tabindex','-1');heading?.focus?.({preventScroll:true});persist();return true;
+}
+root.addEventListener('change',e=>{const input=e.target;if(input.matches('.radio-choice input')){if(input.name==='focus-areas'){updateAreaSelection(input.value,input.checked);restoreAnswers();if(areaSelectionMessage.includes('Deselect'))entrance(root.querySelector('[data-area-status]'),2,150,.5);return;}answerMemory[input.name]={value:input.value,next:input.dataset.next};if(input.dataset.next==='safety-check')safetyContext=safetyFor(input.name);if(input.name==='areas')delete answerMemory.second;restoreAnswers();}});
+root.addEventListener('click',e=>{
+ const timerToggle=e.target.closest('[data-timer-toggle]');if(timerToggle){liveTimer?.toggle();return;}
+ const timerComplete=e.target.closest('[data-timer-complete]');if(timerComplete){liveTimer?.complete();return;}
+ const timerDial=e.target.closest('[data-timer-preview-complete]');if(timerDial&&root.dataset.export!=='true'){liveTimer?.complete();return;}
+ const navigationOptions=source=>({source,event:e,from:selected,animate:e.detail>0&&root.dataset.input!=='keyboard'});
+ const choiceNext=e.target.closest('[data-choice-next]');if(choiceNext){const name=choiceNext.dataset.choiceNext,answer=answerMemory[name];if(answer&&!choiceNext.disabled){
+  if(name==='appearance-pref')appearance=answer.value.toLowerCase();
+  if(name==='goal'||name==='edit-goal'){preferences.goal=answer.value;answerMemory.goal={value:answer.value,next:'boundary'};answerMemory['edit-goal']={value:answer.value,next:'you'};}
+  if(name==='reminders-pref'){if(answer.value==='No reminder')preferences.reminder='No reminder';else reminderDraft={label:answer.value,time:answer.value==='Evening'?'6:00 PM':'8:00 AM'};}
+  const next=name==='safety-check'&&answer.next!=='withheld'?safetyContext.resumeTo:answer.next;
+  go(next,{...navigationOptions(choiceNext),...(next==='safety-check'?{safety:safetyFor(name)}:{})});
+ }return;}
+ const saveAreas=e.target.closest('[data-save-areas]');if(saveAreas){if(!saveAreas.disabled&&areaDraft.length>0&&areaDraft.length<=2){preferences.areas=[...areaDraft];go('you',navigationOptions(saveAreas));}return;}
+ const length=e.target.closest('[data-plan-length]');if(length){updatePlanLength(length.dataset.planId,length.dataset.planLength,e.detail>0);persist();return;}
+ const b=e.target.closest('[data-go]');if(b){
+  if(b.dataset.planStart){routineSample.level=b.dataset.planStart==='plan'?'Gentle':'Balanced';routineSample.steps=planLengths[b.dataset.planStart]==='standard'?7:5;}
+  if(b.dataset.go==='reminder-on')preferences.reminder=reminderDraft.label;
+  if(selected==='reminder-on'&&b.dataset.go==='reminders')preferences.reminder='No reminder';
+  if(selected==='reminder-time'&&b.dataset.go==='reminder-permission'){
+   const timeInput=root.querySelector('.screen-reminder-time input[type="time"]');
+   const value=timeInput?.value||'08:00';
+   const [hour,minute]=value.split(':').map(Number);if(!Number.isInteger(hour)||!Number.isInteger(minute)||hour<0||hour>23||minute<0||minute>59)return;
+   reminderDraft={label:'Custom time',time:(hour%12||12)+':'+String(minute).padStart(2,'0')+' '+(hour<12?'AM':'PM')};
+  }
+  const resume=selected==='paused'&&b.dataset.go==='player';
+  go(resume?routineReturn:b.dataset.go,{...navigationOptions(b),resume,restart:b.dataset.repeatStep!==undefined});
+ }
+});
+groupSelect.addEventListener('change',()=>go(screens.find(s=>s.group===groupSelect.value).id));screenSelect.addEventListener('change',()=>go(screenSelect.value));themeSelect.addEventListener('change',()=>{appearance=themeSelect.value;syncAppearanceAnswer();render();persist();});root.querySelector('#ks-device-chrome').addEventListener('click',()=>{deviceChrome=!deviceChrome;render();persist();});root.querySelector('#ks-board').addEventListener('click',()=>{board=!board;render();persist();});root.querySelector('#ks-prev').addEventListener('click',()=>go(screens[Math.max(0,screens.findIndex(x=>x.id===selected)-1)].id));root.querySelector('#ks-next').addEventListener('click',()=>go(screens[Math.min(screens.length-1,screens.findIndex(x=>x.id===selected)+1)].id));
+window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals?.widgetState){applySaved(e.detail.globals.widgetState);syncAppearanceAnswer();render();}});
+
+const directions=['tactile','editorial','sculptural'];
+const directionNotes={tactile:'Precise controls and a measured pace.',editorial:'Open paper, generous rhythm, expressive type.',sculptural:'Botanical forms and confident tonal blocks.'};
+function applyDirection(){root.dataset.variant=variant;variantSelect.value=variant;root.querySelector('#ks-direction-note').textContent=directionNotes[variant];}
+function setDirection(value){if(!directions.includes(value))return;variant=value;applyDirection();if(stress==='large-text')render();syncScrollEdges();persist();}
+variantSelect.addEventListener('change',()=>setDirection(variantSelect.value));
+window.addEventListener('resize',syncScrollEdges);
+document.addEventListener('keydown',event=>{
+  if(!shortcutsEnabled)return;
+  if(event.defaultPrevented||event.metaKey||event.ctrlKey||event.altKey||event.shiftKey||/^(INPUT|TEXTAREA|SELECT)$/.test(event.target.tagName)||event.target.isContentEditable)return;
+  let next=null;
+  if(/^[123]$/.test(event.key))next=directions[Number(event.key)-1];
+  if(event.key==='ArrowRight')next=directions[(directions.indexOf(variant)+1)%3];
+  if(event.key==='ArrowLeft')next=directions[(directions.indexOf(variant)+2)%3];
+  if(next){event.preventDefault();setDirection(next);}
+  if(event.key.toLowerCase()==='h'){const toolbar=root.querySelector('.ks-tools');toolbar.hidden=!toolbar.hidden;}
+});
+
+root.querySelector('#ks-shortcuts').addEventListener('click',()=>{shortcutsEnabled=!shortcutsEnabled;render();persist();});
+root.querySelector('#ks-stress').addEventListener('change',()=>{const value=root.querySelector('#ks-stress').value;if(!stressModes.includes(value))return;stress=value;cancelMotion();render();persist();});
+syncAppearanceAnswer();
+render();
+
+// Review-only automation boundary. Export mode freezes time before the first frame.
+if(root.dataset.export==='true')window.kineoReview={
+ screens:screens.map(({id,name,group},i)=>({id,name,group,index:i+1})),
+ show(id,theme='light',direction='tactile',mode='default'){
+  if(!screens.some(s=>s.id===id)||!['light','dark'].includes(theme)||!directions.includes(direction)||!stressModes.includes(mode))throw Error('Invalid review fixture');
+  selected=id;appearance=theme;variant=direction;stress=mode;board=false;deviceChrome=true;reducedMotion=true;
+  safetyContext={area:'Neck',resumeTo:'checkin-second'};routineSample.level='Gentle';routineSample.steps=5;
+  planLengths.plan='quick';planLengths.standard='standard';planLengths.balanced='quick';
+  render();return {id,theme,direction,mode};
+ }
+};
+
+})();
+</script>
+
+</body></html>
