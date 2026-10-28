@@ -97,6 +97,12 @@
       "message": "feat(canvas): refine plan rhythm and live navigation",
       "date": "2026-10-27T16:04:01-05:00",
       "anchor": "outputs/kineo-pass5j-live-smoke.json"
+    },
+    {
+      "number": 17,
+      "message": "feat(canvas): refine tab surfaces and media provenance",
+      "date": "2026-10-27T22:07:15-05:00",
+      "anchor": "outputs/kineo-pass5n-visual-scores.json"
     }
   ],
   "artifacts": [
@@ -1323,6 +1329,51 @@
       "modifiedAt": "2026-10-27T16:04:01.773435-05:00",
       "mtimeNs": "1793135041773434918",
       "sha256": "6a0bfebf882d988dab950e7324a8ecd21295bdcbe69fe8cfcbbfabab5328d1fc"
+    },
+    {
+      "commit": 17,
+      "source": "outputs/kineo-pass5n-before/kineo-v1.1-canvas.html",
+      "destination": "canvas/kineo-v1.1-canvas.html",
+      "bytes": 186700,
+      "modifiedAt": "2026-10-27T21:37:53.291855-05:00",
+      "mtimeNs": "1793155073291854621",
+      "sha256": "72a660a7e78a607d368dfde0bbddf1ea62cc24dc18d05a16524d26f6009902c1"
+    },
+    {
+      "commit": 17,
+      "source": "outputs/kineo-pass5n-before/kineo-tokens.css",
+      "destination": "canvas/kineo-tokens.css",
+      "bytes": 84411,
+      "modifiedAt": "2026-10-27T21:37:30.773813-05:00",
+      "mtimeNs": "1793155050773813078",
+      "sha256": "ff7939bfa62ae06f63b5c1f73df27ad97f484208be47663226436f00fc37f73c"
+    },
+    {
+      "commit": 17,
+      "source": "outputs/verify-kineo-pass5.cjs",
+      "destination": "verifiers/verify-kineo-pass5.cjs",
+      "bytes": 14459,
+      "modifiedAt": "2026-10-27T17:31:46.726847-05:00",
+      "mtimeNs": "1793140306726847175",
+      "sha256": "0e1055a92dc287b5c187957bf33742fd381d6e7c29f65bb80f4e35b555aff466"
+    },
+    {
+      "commit": 17,
+      "source": "outputs/capture-kineo-pass5n.mjs",
+      "destination": "scripts/capture-kineo-pass5n.mjs",
+      "bytes": 2150,
+      "modifiedAt": "2026-10-27T21:54:18.897388-05:00",
+      "mtimeNs": "1793156058897388418",
+      "sha256": "b510b06cb120af6bc43ba7543a23f389255f980712872de520fae59c680d03bc"
+    },
+    {
+      "commit": 17,
+      "source": "outputs/kineo-pass5n-visual-scores.json",
+      "destination": "reviews/kineo-pass5n-visual-scores.json",
+      "bytes": 6310,
+      "modifiedAt": "2026-10-27T22:07:15.307781-05:00",
+      "mtimeNs": "1793156835307780585",
+      "sha256": "fc0e608cdf326486350122b687d685b5246a4b81bd55652916d5330fb098fa88"
     }
   ]
 }

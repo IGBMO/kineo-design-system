@@ -309,8 +309,9 @@
 #kineo-studio .area-choice { min-height: 80px; gap: 16px; }
 #kineo-studio .media { height: 224px; min-height: 224px; flex-shrink: 0; padding: 0; background: var(--ks-soft); color: var(--ks-ink); }
 #kineo-studio .media .movement-stage { width: 100%; height: 224px; }
-#kineo-studio .media-review { position: absolute; left: 16px; bottom: 12px; display: flex; align-items: center; gap: 8px; max-width: calc(100% - 32px); padding: 8px 12px; border-radius: 999px; background: var(--ks-surface); color: var(--ks-muted); font-size: 11px; line-height: 1.25; box-shadow: var(--ks-shadow-sm); }
-#kineo-studio .review-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ks-muted); flex-shrink: 0; }
+/* Pass 5M: quiet provenance, with opaque muted text to retain AA contrast. */
+#kineo-studio .media-review { position: absolute; inset-inline-end: 14px; inset-inline-start: auto; bottom: 8px; display: inline-flex; align-items: center; gap: 5px; max-width: calc(100% - 28px); padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; color: var(--ks-muted); font-size: 11px; line-height: 1.2; font-weight: 500; opacity: 1; pointer-events: none; }
+#kineo-studio .review-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--ks-muted); opacity: .7; flex-shrink: 0; }
 #kineo-studio .timer-instrument { width: 100%; height: 144px; margin: 0 auto 8px; }
 #kineo-studio .hero { isolation: isolate; }
 #kineo-studio .hero-contour { position: absolute; width: 144px; height: 260px; right: -8px; top: -12px; opacity: .36; z-index: -1; pointer-events: none; }
@@ -368,7 +369,6 @@
 #kineo-studio[data-variant="editorial"] .phone .seg button { border-radius: 4px; }
 #kineo-studio[data-variant="editorial"] .phone .seg .active { background: var(--ks-soft); box-shadow: none; }
 #kineo-studio[data-variant="editorial"] .phone .media { background: transparent; border-block: 1px solid var(--ks-line); border-radius: 0; }
-#kineo-studio[data-variant="editorial"] .phone .media-review { background: var(--ks-bg); border-radius: 4px; box-shadow: none; padding-inline: 0; }
 #kineo-studio[data-variant="editorial"] .phone .stage-botanical { opacity: .35; }
 #kineo-studio[data-variant="editorial"] .phone .notice { border-radius: 10px; background: var(--ks-soft); color: var(--ks-ink); border: 1px solid var(--ks-line); }
 #kineo-studio[data-variant="editorial"] .phone .notice h3,
@@ -411,9 +411,9 @@
 
 /* C — Sculptural Botanical: filled masses, quiet secondary rows, bold silhouettes. */
 #kineo-studio[data-variant="sculptural"] {
-  --ks-bg: light-dark(#DCE6D5, #0B130F);
-  --ks-surface: light-dark(#F2F5ED, #192A22);
-  --ks-soft: light-dark(#C5D6BD, #23392B);
+  --ks-bg: light-dark(#F4F7F1, #0B130F);
+  --ks-surface: light-dark(#FFFFFF, #192A22);
+  --ks-soft: light-dark(#E3ECE0, #23392B);
   --ks-ink: light-dark(#142A21, #F1F6EB);
   --ks-muted: light-dark(#435B46, #B9CCB6);
   --ks-line: light-dark(#A5B9A1, #48664F);
@@ -443,7 +443,6 @@
 #kineo-studio[data-variant="sculptural"] .phone .seg button { border-radius: 999px; box-shadow: none; }
 #kineo-studio[data-variant="sculptural"] .phone .field input { background: var(--ks-surface); border: 0; border-radius: 16px; }
 #kineo-studio[data-variant="sculptural"] .phone .media { border: 0; border-radius: 32px 8px 32px 8px; background: var(--ks-soft); }
-#kineo-studio[data-variant="sculptural"] .phone .media-review { box-shadow: none; }
 #kineo-studio[data-variant="sculptural"] .phone .sectiontitle { margin-top: 32px; }
 #kineo-studio[data-variant="sculptural"] .phone .timeline { border-left: 0; padding-left: 24px; margin-left: 0; }
 #kineo-studio[data-variant="sculptural"] .phone .event { padding: 16px; background: var(--ks-soft); border-radius: 16px; }
@@ -517,7 +516,7 @@
 #kineo-studio .phone .plan-focal h1 { font-size: 30px; line-height: 1.12; margin: 12px 0 20px; }
 #kineo-studio .phone .plan-focal .plan-reason h2 { font-family: var(--kineo-font-product); font-size: 14px; font-weight: 650; letter-spacing: 0; margin: 0 0 8px; }
 #kineo-studio .phone .plan-focal .plan-reason p { font-size: 15px; line-height: 1.5; margin: 0 0 16px; }
-#kineo-studio .phone .plan-focal .plan-meta { margin: 0; font-size: 13px; color: var(--ks-muted); font-variant-numeric: tabular-nums; }
+#kineo-studio .phone .plan-focal .plan-meta { margin: 0; font-size: .78125rem; color: var(--ks-muted); font-variant-numeric: tabular-nums; }
 #kineo-studio .phone .plan-level { margin: 0; }
 #kineo-studio .phone .duration-choice { margin-block-end: 24px; }
 #kineo-studio .phone .duration-choice .seg { margin: 0 0 8px; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
@@ -547,7 +546,7 @@
 #kineo-studio .phone .timer-state-pill { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; text-align: center; margin-block-start: 4px; padding: 4px 12px; border-radius: 999px; background: var(--ks-soft); color: var(--ks-ink); font-size: .8125rem; line-height: 1.35; font-weight: 600; letter-spacing: -.01em; overflow-wrap: anywhere; }
 #kineo-studio .phone .routine-caption { font-size: 14px; line-height: 1.4; font-weight: 500; color: var(--ks-muted); text-align: center; margin: 4px 0 12px; }
 #kineo-studio .phone .routine-controls { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
-#kineo-studio .phone .routine-controls .btn { margin: 0; min-height: 48px; padding: 12px 4px; font-size: 13px; border-radius: 12px; }
+#kineo-studio .phone .routine-controls .btn { margin: 0; min-height: 48px; padding: 12px 10px; font-size: .84375rem; border-radius: 12px; }
 #kineo-studio .phone .action-zone { max-height: 45%; overflow-y: auto; overscroll-behavior: contain; }
 #kineo-studio .phone .action-zone .btn[data-go="stop"] { font-weight: 650; }
 
@@ -763,9 +762,31 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio .phone .sequence-disclosure summary::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-inline: 2px 8px; border-inline-end: 1.5px solid currentColor; border-block-end: 1.5px solid currentColor; transform: rotate(-45deg); vertical-align: .12em; }
 #kineo-studio .phone .sequence-disclosure[open] summary::before { transform: rotate(45deg); }
 #kineo-studio .phone[dir="rtl"] .sequence-disclosure:not([open]) summary::before { transform: rotate(135deg); }
-#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) .head-editorial h1 { font-size: 2.0625rem; letter-spacing: -.03em; }
-#kineo-studio .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media { height: 204px; min-height: 204px; }
-#kineo-studio .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media .movement-stage { height: 204px; }
+/* Pass 5K: page identity leads; the hero's supporting title stays one scale below. */
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) .head-editorial h1 { font-size: 2rem; font-weight: 700; line-height: 1.12; letter-spacing: -.025em; }
+#kineo-studio .phone .hero h2 { font-size: 1.375rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
+#kineo-studio[data-variant="tactile"] .phone .hero h2 { font-size: 1.375rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
+#kineo-studio[data-variant="editorial"] .phone .hero h2 { font-size: 1.625rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
+#kineo-studio[data-variant="sculptural"] .phone .hero h2 { font-size: 1.375rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
+/* Lower routine console: free space sits before its controls, never between them and the footer.
+   Large text keeps the existing normal-flow layout, and smaller viewports remain scrollable. */
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content { display: flex; flex-direction: column; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content > * { flex-shrink: 0; }
+/* Pass 5M: the instrument, caption and secondary actions form one pacing console. */
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media.diagram { height: 224px; min-height: 224px; margin-block: 6px 14px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media .movement-stage { height: 224px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .pacing-state { margin-block: 6px 0; gap: 6px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) :is(.timer-instrument,.timer-preview-dial) { width: 144px; height: 144px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .routine-caption { margin-block: 4px 0; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .routine-controls { margin-block: 16px auto; padding-block-start: 0; }
+#kineo-studio:not([data-stress="large-text"]) .phone.screen-player-done .routine-controls .btn { font-size: .8125rem; padding-inline: 8px; }
+
+/* Quiet secondary chips retain the existing 44px minimum hit area. */
+#kineo-studio .phone :is(.focus-summary,.rhythm,.sequence-step) .textlink { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 4px 12px; border-radius: 999px; background: var(--ks-soft); color: var(--ks-ink); font-size: .78125rem; font-weight: 600; text-decoration: none; }
+#kineo-studio[data-stress="large-text"] .phone :is(.focus-summary,.rhythm,.sequence-step) .textlink { min-height: 60px; font-size: 1rem; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .plan-focal h1 { font-size: 1.625rem; }
+#kineo-studio .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { background: var(--ks-surface); border: 1px solid color-mix(in srgb, var(--ks-line) 65%, transparent); border-radius: 20px; padding: 16px; margin-block-start: 14px; }
+#kineo-studio[data-variant="editorial"] .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { border-radius: 8px; background: var(--ks-soft); }
 
 #kineo-studio .phone.screen-history .head-editorial { margin-block-end: 10px; }
 #kineo-studio .phone.screen-history .consistency { padding-block: 10px; margin-block-end: 8px; }
@@ -787,30 +808,40 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio[data-stress="large-text"] .phone .area-browse-grid { grid-template-columns: minmax(0,1fr); }
 #kineo-studio[data-stress="large-text"] .phone .area-browse-choice { min-height: 60px; }
 
-/* Pass 5I: persistent selection lenses; CSS rendering of a glass-like dock, not native UIKit. */
-#kineo-studio .phone .tabs { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); position: relative; isolation: isolate; margin: 4px 20px; padding: 4px; gap: 0; border: 1px solid transparent; }
-#kineo-studio .phone .tabs button { position: relative; z-index: 1; border-radius: 999px; min-height: 52px; }
+/* Pass 5K: solid material fills and quiet neutral depth. The aria-hidden DOM lens
+   avoids axe's large-ancestor-pseudo heuristic without suppressing contrast checks. */
+#kineo-studio .phone .tabs { --ks-tab-lens: var(--ks-surface); display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); position: relative; isolation: isolate; margin: 4px 20px; padding: 4px; gap: 0; background: var(--ks-soft); background-color: var(--ks-soft); backdrop-filter: none; -webkit-backdrop-filter: none; border: 1px solid light-dark(rgba(20,42,33,.08),rgba(255,255,255,.08)); box-shadow: 0 6px 18px -6px light-dark(rgba(20,42,33,.08),rgba(0,0,0,.32)); }
+#kineo-studio .phone .tabs button { position: relative; z-index: 1; border-radius: 999px; min-height: 52px; background-color: transparent; }
 #kineo-studio .phone .tabs button.active::before { display: none; }
-#kineo-studio .phone .tabs::before { content: ''; position: absolute; z-index: 0; inset-block: 4px; inset-inline-start: 4px; width: calc((100% - 8px) / 3); border-radius: 16px; pointer-events: none; transform: translate3d(calc(var(--tab-index, 0) * 100%),0,0); }
-#kineo-studio .phone[dir="rtl"] .tabs::before { transform: translate3d(calc(var(--tab-index, 0) * -100%),0,0); }
-#kineo-studio[data-variant="tactile"] .phone .tabs { border-radius: 999px; background: light-dark(rgba(255,255,255,.72),rgba(20,34,27,.76)); backdrop-filter: blur(24px) saturate(1.85); -webkit-backdrop-filter: blur(24px) saturate(1.85); border-color: light-dark(rgba(255,255,255,.88),rgba(255,255,255,.14)); box-shadow: 0 10px 26px -6px light-dark(rgba(20,42,33,.14),rgba(0,0,0,.48)), inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.16)); }
-#kineo-studio[data-variant="tactile"] .phone .tabs::before { border-radius: 999px; background: linear-gradient(180deg,light-dark(rgba(255,255,255,.98),rgba(44,72,58,.95)) 0%,light-dark(rgba(235,243,234,.90),rgba(28,48,38,.90)) 100%); border: 1px solid light-dark(rgba(29,70,59,.14),rgba(199,243,106,.30)); box-shadow: 0 3px 10px light-dark(rgba(20,42,33,.10),rgba(0,0,0,.36)), inset 0 1.5px 0 light-dark(rgba(255,255,255,1),rgba(255,255,255,.24)), inset 0 -1px 0 light-dark(rgba(29,70,59,.06),rgba(199,243,106,.12)); }
-#kineo-studio[data-variant="sculptural"] .phone .tabs::before { background: var(--ks-soft); border-radius: 16px; }
-#kineo-studio[data-variant="editorial"] .phone .tabs { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
-#kineo-studio[data-variant="editorial"] .phone .tabs::before { height: 2.5px; inset-block-end: auto; border-radius: 0; background: linear-gradient(var(--ks-tab-active),var(--ks-tab-active)) center / 32px 2.5px no-repeat; }
+#kineo-studio .phone .tabs::before { content: none; display: none; }
+#kineo-studio .phone .tab-lens { position: absolute; z-index: 0; inset-block: 4px; inset-inline-start: 4px; width: calc((100% - 8px) / 3); border-radius: 16px; pointer-events: none; background-color: var(--ks-tab-lens); transform: translate3d(calc(var(--tab-index, 0) * 100%),0,0); }
+#kineo-studio .phone[dir="rtl"] .tab-lens { transform: translate3d(calc(var(--tab-index, 0) * -100%),0,0); }
+#kineo-studio[data-variant="tactile"] .phone .tabs { --ks-tab-lens: light-dark(#FFFFFF,#1F3329); border-radius: 999px; }
+#kineo-studio[data-variant="tactile"] .phone .tab-lens { border-radius: 999px; border: 1px solid light-dark(rgba(20,42,33,.08),rgba(255,255,255,.10)); box-shadow: 0 2px 6px light-dark(rgba(20,42,33,.06),rgba(0,0,0,.28)), inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.12)); }
+#kineo-studio[data-variant="tactile"] .phone .tabs button.active { background-color: var(--ks-tab-lens); }
+#kineo-studio[data-variant="sculptural"] .phone .tabs { margin: 4px 20px 4px; padding: 4px; border-radius: 24px; border: 0; background-color: var(--ks-soft); box-shadow: inset 0 0 0 1px light-dark(rgba(16,36,27,.06),rgba(244,247,240,.08)); }
+#kineo-studio[data-variant="sculptural"] .phone .tabs .tab-lens { inset-block: 4px; inset-inline-start: 4px; width: calc((100% - 8px) / 3); border-radius: 20px; background-color: var(--ks-surface); box-shadow: var(--ks-shadow-sm); }
+#kineo-studio[data-variant="sculptural"] .phone .tabs button { border-radius: 20px; }
+#kineo-studio[data-variant="sculptural"] .phone .tabs button.active { background-color: var(--ks-tab-lens); border-radius: 20px; }
+#kineo-studio[data-variant="editorial"] .phone .tabs { margin: 0; padding: 6px 20px 2px; border: 0; border-top: 1px solid var(--ks-line); border-radius: 0; background-color: var(--ks-bg); box-shadow: none; }
+#kineo-studio[data-variant="editorial"] .phone .tab-lens { inset-block-start: 0; inset-block-end: auto; inset-inline-start: 20px; width: calc((100% - 40px) / 3); height: 2.5px; border-radius: 999px; background-color: var(--ks-tab-active); clip-path: inset(0 calc((100% - 32px) / 2)); }
+#kineo-studio[data-variant="editorial"] .phone .tabs button.active { background-color: var(--ks-bg); }
 @media (prefers-reduced-motion: no-preference) {
- #kineo-studio:not([data-motion="reduced"]):not([data-input="keyboard"]) .phone .tabs::before { transition: transform var(--kineo-dur-pill) var(--kineo-ease-spring); }
+ #kineo-studio:not([data-motion="reduced"]):not([data-input="keyboard"]) .phone .tab-lens { transition: transform var(--kineo-dur-pill) var(--kineo-ease-spring); }
 }
-#kineo-studio[data-motion="reduced"] .phone .tabs::before,
-#kineo-studio[data-input="keyboard"] .phone .tabs::before { transition: none; }
-@media (prefers-reduced-motion: reduce) { #kineo-studio .phone .tabs::before { transition: none; } }
+#kineo-studio[data-motion="reduced"] .phone .tab-lens,
+#kineo-studio[data-input="keyboard"] .phone .tab-lens { transition: none; }
+@media (prefers-reduced-motion: reduce) { #kineo-studio .phone .tab-lens { transition: none; } }
 @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
  #kineo-studio[data-variant="tactile"] .phone .tabs { background: var(--ks-bg); backdrop-filter: none; -webkit-backdrop-filter: none; border: 1px solid var(--ks-muted); }
- #kineo-studio[data-variant="tactile"] .phone .tabs::before { background: var(--ks-surface); border-color: var(--ks-selection); box-shadow: none; }
+ #kineo-studio[data-variant="tactile"] .phone .tab-lens { border-color: var(--ks-selection); box-shadow: none; }
 }
 #kineo-studio[data-stress="compact"] .phone .tabs { margin-inline: 16px; padding-inline: 4px; }
 #kineo-studio[data-stress="large-text"] .phone .tabs { padding: 4px; min-height: 96px; }
 #kineo-studio[data-stress="large-text"] .phone .tabs button { min-height: 84px; padding: 8px 4px; }
+#kineo-studio[data-variant="editorial"][data-stress="compact"] .phone .tabs { margin: 0; padding-inline: 16px; }
+#kineo-studio[data-variant="editorial"][data-stress="compact"] .phone .tab-lens { inset-inline-start: 16px; width: calc((100% - 32px) / 3); }
+#kineo-studio[data-variant="editorial"][data-stress="large-text"] .phone .tabs { padding: 6px 20px 2px; }
 #kineo-studio .phone .timer-preview-dial { display: block; flex-shrink: 0; width: 120px; height: 120px; padding: 0; border: 0; border-radius: 50%; color: var(--ks-ink); background: transparent; }
 #kineo-studio[data-export="true"] .phone .timer-preview-dial { pointer-events: none; }
 #kineo-studio[data-variant="sculptural"] .phone .media.diagram { background: light-dark(#F7FAF4,#14221B); border: 1.5px solid light-dark(rgba(16,36,27,.15),rgba(244,247,240,.14)); box-shadow: 0 8px 20px light-dark(rgba(16,36,27,.05),rgba(0,0,0,.28)); }
@@ -821,8 +852,8 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
  #kineo-studio .phone .radio-choice:has(input:focus-visible) { outline: 3px solid Highlight; }
  #kineo-studio .phone .checkbox-ring::after { border-color: Highlight; }
  #kineo-studio[data-variant] .phone .tabs { background: Canvas; border-color: ButtonText; backdrop-filter: none; -webkit-backdrop-filter: none; }
- #kineo-studio[data-variant] .phone .tabs::before { display: none; }
- #kineo-studio[data-variant] .phone .tabs button.active { color: ButtonText; outline: 2px solid Highlight; outline-offset: -2px; }
+ #kineo-studio[data-variant] .phone .tab-lens { display: none; }
+ #kineo-studio[data-variant] .phone .tabs button.active { background-color: Canvas; color: ButtonText; outline: 2px solid Highlight; outline-offset: -2px; }
 }
 </style>
 <script>
@@ -836,11 +867,11 @@ const escapeSvg=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 const artSvg=(name,box,label,body,decorative=false)=>'<svg xmlns="http://www.w3.org/2000/svg" class="ks-art '+name+'" viewBox="'+box+'" fill="none" '+(decorative?'aria-hidden="true"':'role="img" aria-label="'+escapeSvg(label)+'"')+' focusable="false"><title>'+escapeSvg(label)+'</title>'+body+'</svg>';
 function areaEmblemSvg(kind) {
  const tile='<rect x="4" y="4" width="48" height="48" rx="14" fill="var(--ks-action)" fill-opacity=".08" stroke="currentColor" stroke-opacity=".14" stroke-width="1.2"/>';
- const figure='<circle cx="28" cy="12" r="4.3" fill="currentColor" fill-opacity=".10" stroke="currentColor" stroke-width="1.75"/><path d="M25.2 16.2V19.5C19.5 20.2 15.5 23.5 15.5 28.5C15.5 30.5 17 31.5 18.8 31.5L20.5 36.5L19.2 44H36.8L35.5 36.5L37.2 31.5C39 31.5 40.5 30.5 40.5 28.5C40.5 23.5 36.5 20.2 30.8 19.5V16.2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 16.5V43" stroke="currentColor" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="2 2" stroke-linecap="round"/>';
+ const figure='<circle cx="28" cy="10.5" r="4.5" fill="currentColor" fill-opacity=".10" stroke="currentColor" stroke-width="1.75"/><path d="M25.2 15V18.3C19 19 13 22.6 13 28.5C13 30.5 15.5 32 18 32L20 37L18 47H38L36 37L38 32C40.5 32 43 30.5 43 28.5C43 22.6 37 19 30.8 18.3V15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 15.5V46" stroke="currentColor" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="2 2" stroke-linecap="round"/>';
  const zones={
-  neck:'<rect x="22.5" y="15.5" width="11" height="5.2" rx="2.6" fill="var(--ks-accent)" fill-opacity=".78" stroke="currentColor" stroke-width="1.6"/><circle cx="28" cy="18.1" r="7.2" stroke="var(--ks-action)" stroke-opacity=".45" stroke-width="1.3" stroke-dasharray="2.5 2.5"/>',
-  upper:'<path d="M18.5 22.5C22 21 34 21 37.5 22.5C38 27.5 35 31.2 28 31.2C21 31.2 18 27.5 18.5 22.5Z" fill="var(--ks-accent)" fill-opacity=".72" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>',
-  lower:'<path d="M20.2 34C23.5 33 32.5 33 35.8 34L36.5 41.8C32.5 43 23.5 43 19.5 41.8Z" fill="var(--ks-accent)" fill-opacity=".75" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>'
+  neck:'<rect x="21" y="14.2" width="14" height="6" rx="3" fill="var(--ks-accent)" fill-opacity=".85" stroke="currentColor" stroke-width="1.7"/><path d="M16 17.2H19M37 17.2H40" stroke="var(--ks-action)" stroke-width="1.8" stroke-linecap="round"/>',
+  upper:'<path d="M14.5 24C16.5 20.5 22 19.8 28 19.8C34 19.8 39.5 20.5 41.5 24C40.5 29 35.5 30.5 28 30.5C20.5 30.5 15.5 29 14.5 24Z" fill="var(--ks-accent)" fill-opacity=".82" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>',
+  lower:'<path d="M19.5 36.5H36.5L38 44.5C33 46.5 23 46.5 18 44.5Z" fill="var(--ks-accent)" fill-opacity=".85" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 40.5H17M39 40.5H42" stroke="var(--ks-action)" stroke-width="1.8" stroke-linecap="round"/>'
  };
  return artSvg('area-emblem','0 0 56 56',kind==='upper'?'Upper and mid back focus region':kind==='lower'?'Lower back focus region':'Neck focus region',tile+'<g class="area-figure">'+figure+'</g><g class="area-focus">'+(zones[kind]||zones.neck)+'</g>',true);
 }
@@ -859,10 +890,10 @@ function routineDiagramSvg(kind='neck-glide') {
  const variants={
   'neck-glide':{label:'Neck mobility: side profile and a gentle backward glide',body:'<circle cx="144" cy="58" r="19" stroke="currentColor" stroke-opacity=".28" stroke-width="1.6" stroke-dasharray="4 4"/><path d="M137 77C137 88 132 96 114 106" stroke="currentColor" stroke-opacity=".24" stroke-width="1.6" stroke-dasharray="4 4" stroke-linecap="round"/><path d="M104 144C112 114 134 98 155 92V76H173V92C194 98 214 114 222 144Z" fill="var(--ks-action)" fill-opacity=".15" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="164" cy="56" r="20" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M144 54H153" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="153" y="76" width="22" height="14" rx="7" fill="var(--ks-accent)" fill-opacity=".62" stroke="currentColor" stroke-width="1.8"/><path d="M106 56H134M128 50L135 56L128 62" stroke="var(--ks-action)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>'},
   'seated-nod':{label:'Seated chin nod: supported upright bust and a short downward arc',body:'<path d="M196 34V144" stroke="currentColor" stroke-opacity=".26" stroke-width="1.8" stroke-dasharray="5 4" stroke-linecap="round"/><path d="M112 144C120 114 140 98 157 92V76H175V92C186 96 192 112 194 144Z" fill="var(--ks-action)" fill-opacity=".15" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="164" cy="56" r="20" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M164 56L122 50A43 43 0 0 0 126 82Z" fill="var(--ks-accent)" fill-opacity=".38"/><path d="M122 50A43 43 0 0 0 126 82" stroke="var(--ks-action)" stroke-width="2.4" stroke-linecap="round"/><path d="M120 77L126 83L132 76" stroke="var(--ks-action)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'},
-  'thoracic-open':{label:'Upper-back opening: rear-view shoulders, highlighted mid back and outward arcs',body:'<path d="M98 144C102 104 122 78 152 72V62H168V72C198 78 218 104 222 144Z" fill="var(--ks-action)" fill-opacity=".12" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="160" cy="46" r="16" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M153 82C136 80 120 88 116 108C128 118 143 118 153 110Z" fill="var(--ks-accent)" fill-opacity=".62" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M167 82C184 80 200 88 204 108C192 118 177 118 167 110Z" fill="var(--ks-accent)" fill-opacity=".62" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M160 64V142" stroke="currentColor" stroke-opacity=".32" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M92 98C76 92 72 74 84 60M77 61L85 59L86 67M228 98C244 92 248 74 236 60M243 61L235 59L234 67" stroke="var(--ks-action)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'}
+  'thoracic-open':{label:'Upper-back opening: rear-view nape, shoulder-to-shoulder yoke and outward shoulder arrows',body:'<path d="M92 148C96 100 118 74 151 68V59H169V68C202 74 224 100 228 148Z" fill="var(--ks-action)" fill-opacity=".12" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="160" cy="44" r="16" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M148 49C153 53 167 53 172 49" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M106 86C116 73 138 69 160 69C182 69 204 73 214 86C210 100 192 104 174 101L160 108L146 101C128 104 110 100 106 86Z" fill="var(--ks-accent)" fill-opacity=".68" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M122 86L150 92M198 86L170 92M160 62V142" stroke="currentColor" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 3"/><path d="M96 84H70M77 77L69 84L77 91M224 84H250M243 77L251 84L243 91" stroke="var(--ks-action)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>'}
  };
  const key=Object.hasOwn(variants,kind)?kind:'neck-glide',v=variants[key];
- const stage='<circle cx="160" cy="96" r="64" fill="var(--ks-action)" fill-opacity=".07"/><path d="M56 144H264" stroke="currentColor" stroke-opacity=".16" stroke-width="1.2"/>';
+ const stage='<circle cx="160" cy="94" r="60" fill="var(--ks-action)" fill-opacity=".06"/><path d="M56 148H264" stroke="currentColor" stroke-opacity=".14" stroke-width="1.2"/>';
  return artSvg('movement-stage routine-diagram','0 0 320 190',v.label+' — illustrative study',stage+v.body).replace('class="ks-art movement-stage routine-diagram"','class="ks-art movement-stage routine-diagram" data-diagram-kind="'+key+'"');
 }
 // Keep the Pass 3A primitive API while routing legacy region keys to the new drawings.
@@ -880,7 +911,8 @@ function timerArcSvg(progress,label,sublabel) {
   return artSvg('timer-instrument','0 0 120 120',label+' — '+sublabel,'<path d="M14 88A55 55 0 1 1 106 88" stroke="var(--ks-line)" stroke-width=".6" opacity=".6"/><g class="timer-ticks" stroke="var(--ks-muted)" stroke-width="1" stroke-linecap="round">'+ticks+'</g><path d="'+track+'" stroke="var(--ks-soft)" stroke-width="4" stroke-linecap="round"/>'+active+'<circle class="timer-node" cx="'+current[0].toFixed(2)+'" cy="'+current[1].toFixed(2)+'" r="3" fill="var(--ks-surface)" stroke="var(--ks-action)" stroke-width="1.5"/><path d="M56 22H64" stroke="var(--ks-line)" stroke-width="1.2" stroke-linecap="round"/><text class="timer-label" data-timer-text="" x="60" y="62" text-anchor="middle" fill="var(--ks-ink)" font-size="22" font-weight="700" letter-spacing="-.03em">'+escapeSvg(label)+'</text><text x="60" y="80" text-anchor="middle" fill="var(--ks-muted)" font-size="11.5" font-weight="600">Your pace</text>');
 }
 function heroContourSvg() {
-  return artSvg('hero-contour','0 0 160 260','Botanical architectural contour','<g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M148-12C93 25 139 66 95 104C54 140 106 173 73 211C51 235 61 251 51 273" stroke-width="1.6"/><path d="M103 96C89 65 97 43 131 38C132 63 125 86 103 96Z" fill="currentColor" fill-opacity=".12" stroke-width="1"/><path d="M92 110C58 104 41 85 48 61C76 67 94 83 92 110Z" fill="currentColor" fill-opacity=".07" stroke-width="1"/><path d="M86 174C101 144 126 139 149 151C131 175 109 181 86 174Z" fill="currentColor" fill-opacity=".1" stroke-width="1"/><path d="M73 210C43 195 33 175 46 153C72 168 81 186 73 210Z" fill="currentColor" fill-opacity=".08" stroke-width="1"/><path d="M103 96L126 47M92 110L53 68M86 174L141 155M73 210L49 161" stroke-width=".6"/><path d="M28 235H151M139 12V241" stroke-width=".7" opacity=".5"/><path d="M133 23H145M133 235H145" stroke-width="1"/></g>',true);
+  const ticks=Array.from({length:7},(_,i)=>{const a=(140+i*25)*Math.PI/180;return '<path d="M'+(108+Math.cos(a)*31).toFixed(2)+' '+(118+Math.sin(a)*31).toFixed(2)+'L'+(108+Math.cos(a)*34).toFixed(2)+' '+(118+Math.sin(a)*34).toFixed(2)+'" stroke-width="1" stroke-opacity=".28"/>';}).join('');
+  return artSvg('hero-contour','0 0 144 260','Topographic movement ribbon and pacing locus','<g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M18 244C34 188 114 176 108 118C102 64 42 58 64 10" stroke-width="14" stroke-opacity=".14"/><path d="M18 244C34 188 114 176 108 118C102 64 42 58 64 10" stroke-width="2.2" stroke-opacity=".48"/><path d="M46 252C58 202 130 188 124 122C118 60 62 48 84 4" stroke-width="1.2" stroke-opacity=".28" stroke-dasharray="4 5"/><circle cx="108" cy="118" r="28" stroke-width="1.2" stroke-opacity=".26"/>'+ticks+'<circle cx="108" cy="118" r="5" fill="var(--ks-accent)" fill-opacity=".85" stroke="none"/></g>',true);
 }
 const icon=n=>`<i data-lucide="${n}" aria-hidden="true"></i>`;
 const button=(text,to,kind='',ico='')=>`<button type="button" class="btn ${kind}" ${to?`data-go="${to}"`:''}>${to==='stop'?icon('shield-alert'):(ico?icon(ico):'')}${text}</button>`;
@@ -923,25 +955,25 @@ const check=t=>`<div class="checkline">${icon('check')}<span>${t}</span></div>`;
 const media=(label='Neck mobility',kind='neck')=>'<figure class="media diagram">'+movementStageSvg(kind,label)+'<figcaption class="media-review"><span class="review-dot" aria-hidden="true"></span>Sample media · pending review</figcaption></figure>';
 const week=()=>'<ol class="week" aria-label="Participation this week, 12–18 October">'+['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'].map((d,i)=>'<li class="day '+(i===0?'done ':'')+(i===1?'now':'')+'" aria-label="'+d+' '+(12+i)+' October'+(i===0?', participated':i===1?', today':'')+'"><span aria-hidden="true">'+d.slice(0,1)+'</span><b aria-hidden="true">'+(i===0?icon('check'):12+i)+'</b></li>').join('')+'</ol>';
 const rhythm=()=>'<section class="rhythm" aria-label="This week">'+section('Your rhythm','<button type="button" class="textlink" data-go="history">View history</button>')+week()+'<p class="small">1 of 3 days this week. No streak to protect.</p></section>';
-const focusRow=()=>'<div class="focus-summary">'+areaEmblemSvg('neck')+'<div><span class="small">Your focus areas</span><p>Neck and upper & mid back</p></div><button type="button" class="textlink" data-go="change-areas">Edit</button></div>';
+const focusRow=()=>'<div class="focus-summary">'+areaEmblemSvg('neck')+'<div><span class="small">Your focus areas</span><p>Neck · Upper & mid back</p></div><button type="button" class="textlink" data-go="change-areas">Edit</button></div>';
 const section=(t,extra='')=>`<div class="sectiontitle"><h3>${t}</h3>${extra}</div>`;
-const nav=active=>`<nav class="tabs" aria-label="Primary" data-active-index="${active==='history'?1:active==='you'?2:0}" style="--tab-index:${active==='history'?1:active==='you'?2:0}">${[['today','sun','Today'],['history','chart-no-axes-column','History'],['you','user-round','You']].map(([id,ic,label])=>`<button type="button" class="${id===active?'active':''}" ${id===active?'aria-current="page"':''} data-go="${id}">${icon(ic)}${label}</button>`).join('')}</nav>`;
+const nav=active=>`<nav class="tabs" aria-label="Primary" data-active-index="${active==='history'?1:active==='you'?2:0}" style="--tab-index:${active==='history'?1:active==='you'?2:0}"><span class="tab-lens" aria-hidden="true"></span>${[['today','sun','Today'],['history','chart-no-axes-column','History'],['you','user-round','You']].map(([id,ic,label])=>`<button type="button" class="${id===active?'active':''}" ${id===active?'aria-current="page"':''} data-go="${id}">${icon(ic)}${label}</button>`).join('')}</nav>`;
 const hero=(title,sub,cta,to)=>'<section class="hero">'+heroContourSvg()+'<div class="hero-content"><h2>'+title+'</h2><p>'+sub+'</p>'+button(cta,to)+'</div></section>';
 const planFocal=(level,title,reason,meta)=>'<section class="plan-focal" aria-label="Recommended plan"><span class="plan-level">'+level+'</span><h1>'+title+'</h1><div class="plan-reason"><h2>Why this plan today</h2><p>'+reason+'</p></div><p class="plan-meta">'+meta+'</p></section>';
 const movements=(length='quick')=>{const sequence=length==='standard'?[['Neck mobility','2 min'],['A moment to settle','30 sec'],['Upper-back mobility','2 min'],['A moment to settle','30 sec'],['Neck mobility','2 min'],['A moment to settle','30 sec'],['Upper-back mobility','2 min 30 sec']]:[['Neck mobility','1 min'],['A moment to settle','15 sec'],['Upper-back mobility','2 min'],['A moment to settle','15 sec'],['Neck mobility','90 sec']];return '<ol class="movement-sequence">'+sequence.map(([name,time],i)=>'<li class="sequence-step"><span class="sequence-number" aria-hidden="true">'+(i+1)+'</span><div><strong>'+name+'</strong><small>'+time+(name==='A moment to settle'?' · transition':' · sample movement')+'</small></div>'+(name==='A moment to settle'?'':'<button type="button" class="textlink" data-go="preview" aria-label="Preview '+name+'">Preview</button>')+'</li>').join('')+'</ol>';};
 const planLengths={plan:'quick',standard:'standard',balanced:'quick'};
 const planScreen=(id,fixture={})=>{const level=id==='plan'?'Gentle':'Balanced',length=planLengths[id],long=length==='standard';return top('ready','Your plan')+planFocal(level,fixture.title||(level==='Gentle'?'Keep it gentle.':'A steady starting point.'),fixture.reason||(level==='Gentle'?'You described limited movement in your neck. Your check-in supports a Gentle option.':'Your neck check-in supports a Balanced option today.'),(long?'10 min · 7':'5 min · 5')+' guided steps')+'<section class="duration-choice" aria-label="Routine duration"><div class="seg" data-active-index="'+(length==='standard'?1:0)+'" role="group" aria-label="Choose a duration">'+['quick','standard'].map(v=>'<button type="button" class="'+(v===length?'active':'')+'" aria-pressed="'+(v===length)+'" data-plan-length="'+v+'" data-plan-id="'+id+'">'+(v==='quick'?'Quick · 5 min':'Standard · 10 min')+'</button>').join('')+'</div><p class="small seg-note">Same level, different length</p></section><details class="sequence-disclosure" open><summary>Your sequence <span>'+(long?'7':'5')+' steps</span></summary>'+movements(length)+'</details>'+(level==='Balanced'?button('Choose Gentle instead','plan','quiet'):'')+'<button type="button" class="btn" data-go="player" data-plan-start="'+id+'">'+icon('play')+'Begin routine</button>'+sampleNote;};
 const routineSample={level:'Gentle',steps:5};
-const routineControls=(next=false,complete=false)=>complete?'<div class="routine-controls" role="group" aria-label="Completed movement options">'+button('Repeat step','player','secondary').replace('data-go="player"','data-go="player" data-repeat-step=""')+button('Alternative','alternative','secondary')+button('Pause routine','paused','secondary')+'</div>':'<div class="routine-controls" role="group" aria-label="Movement options">'+button('Alternative','alternative','secondary')+button('Skip',next?'player-back':'skip','secondary')+button('Pause','paused','secondary')+'</div>';
+const routineControls=(next=false,complete=false)=>complete?'<div class="routine-controls" role="group" aria-label="Completed movement options">'+button('Repeat step','player','secondary').replace('data-go="player"','data-go="player" data-repeat-step="" aria-label="Repeat step"')+button('Alternative','alternative','secondary')+button('Pause','paused','secondary').replace('data-go="paused"','data-go="paused" aria-label="Pause routine"')+'</div>':'<div class="routine-controls" role="group" aria-label="Movement options">'+button('Alternative','alternative','secondary')+button('Skip',next?'player-back':'skip','secondary')+button('Pause','paused','secondary')+'</div>';
 const activeRoutineScreens=new Set(['player','player-done','transition','player-back','last-step','alternative-active']);
 const routineScreen=(id,fixture={})=>{
  const stages={
-  player:{step:1,area:'Neck',title:'Neck mobility',kind:'neck-glide',progress:.3,label:'00:42',sub:'remaining · 1 minute planned'},
-  'player-done':{step:1,area:'Neck',title:'Neck mobility',kind:'neck-glide',progress:1,label:'00:00',sub:'Complete — ready for next step',caption:'The timer ended. Continue when you choose.',cta:'Continue',next:'transition'},
-  transition:{step:2,area:'Upper & mid back',title:'Upper-back mobility',media:'Next: upper-back mobility',kind:'thoracic-open',progress:0,label:'Ready',sub:'Begin when you’re ready',caption:'A short transition before your next movement.',cta:'Continue to movement',next:'player-back'},
-  'player-back':{step:3,area:'Upper & mid back',title:'Upper-back mobility',kind:'thoracic-open',progress:23/120,label:'01:37',sub:'remaining · 2 minutes planned'},
-  'last-step':{step:routineSample.steps,area:'Neck',title:'Your sequence is complete.',media:'Upper-back mobility',kind:'thoracic-open',progress:1,label:'Done',sub:routineSample.steps+' of '+routineSample.steps+' guided steps',caption:'Take a moment before you move on.',cta:'Finish routine',next:'feedback',final:true},
-  'alternative-active':{step:1,area:'Neck',title:'Alternative movement',media:'Alternative neck movement',kind:'seated-nod',progress:0,label:'01:00',sub:'Alternative · illustrative timing'}
+  player:{step:1,area:'Neck',title:'Neck mobility',kind:'neck-glide',progress:.3,label:'00:42',sub:'In progress · 1 min step'},
+  'player-done':{step:1,area:'Neck',title:'Neck mobility',kind:'neck-glide',progress:1,label:'00:00',sub:'Step complete',caption:'The timer ended. Continue when you choose.',cta:'Continue',next:'transition'},
+  transition:{step:2,area:'Upper & mid back',title:'Upper-back mobility',media:'Next: upper-back mobility',kind:'thoracic-open',progress:0,label:'Ready',sub:'Next step ready · 30 sec rest',caption:'A short transition before your next movement.',cta:'Continue to movement',next:'player-back'},
+  'player-back':{step:3,area:'Upper & mid back',title:'Upper-back mobility',kind:'thoracic-open',progress:23/120,label:'01:37',sub:'In progress · 2 min step'},
+  'last-step':{step:routineSample.steps,area:'Neck',title:'Your sequence is complete.',media:'Upper-back mobility',kind:'thoracic-open',progress:1,label:'Done',sub:'Routine complete',caption:'Take a moment before you move on.',cta:'Finish routine',next:'feedback',final:true},
+  'alternative-active':{step:1,area:'Neck',title:'Alternative movement',media:'Alternative neck movement',kind:'seated-nod',progress:0,label:'01:00',sub:'In progress · 1 min step'}
  };
  const s=stages[id];if(!s)throw new Error('Unknown routine screen: '+id);
  return headRoutine(s.step,routineSample.steps,s.area,routineSample.level,fixture.title||s.title)+media(s.media||s.title,s.kind)+'<div class="pacing-state">'+(!s.next?'<button type="button" class="timer-preview-dial" data-timer-preview-complete aria-label="Complete preview timer" title="Click dial to fast-forward preview timer">'+timerArcSvg(s.progress,s.label,s.sub)+'</button>':timerArcSvg(s.progress,s.label,s.sub))+'<div class="timer-state-pill" data-timer-sub>'+escapeSvg(s.sub)+'</div></div>'+(!s.next?'<div class="timer-controls" hidden role="group" aria-label="Preview timer controls"><button type="button" data-timer-toggle>Pause timer</button><button type="button" data-timer-complete>Complete timer · 00:00</button></div><span class="sr-only" data-timer-announcement aria-live="polite"></span>':'')+'<p class="routine-caption">'+(s.caption||'Take your time. Continue when you’re ready.')+'</p>'+(s.final?'':routineControls(id==='transition',id==='player-done'))+(s.next?button(s.cta,s.next,'',s.final?'check':''):'<button type="button" class="btn" disabled>Continue when timer ends</button>')+button('Something feels wrong','stop','quiet');
@@ -1218,13 +1250,13 @@ function mountLiveTimer(saved=null){
    const currentTick=Math.floor(p*27);if(currentTick!==lastTick){ticks.forEach((tick,i)=>tick.setAttribute('opacity',i<=currentTick?'.85':'.3'));lastTick=currentTick;}lastReducedSecond=seconds;
   }
   const text=formatTimer(state.remaining),readoutChanged=text!==readout;if(readoutChanged){label.textContent=text;readout=text;}
-  const caption=state.complete?'Complete — ready for next step':state.paused?'Paused · resume when ready':'remaining · '+(state.total/60)+' minute'+(state.total>60?'s':'')+' planned';
+  const caption=state.complete?'Step complete':state.paused?'Paused · resume when ready':'In progress · '+(state.total/60)+' min step';
   if(readoutChanged||caption!==statusText)svg.setAttribute('aria-label',text+' — '+caption);
   if(caption!==statusText){sub.textContent=caption;toggle.textContent=state.paused?'Resume timer':'Pause timer';toggle.disabled=state.complete;complete.disabled=state.complete;statusText=caption;}
   if(state.complete){primary.disabled=false;primary.textContent='Continue';primary.dataset.go=state.next;if(!announced){
    const controls=frame.querySelector('.routine-controls');
    if(controls){controls.setAttribute('aria-label','Completed movement options');controls.querySelectorAll('button[data-go]').forEach((button,i)=>{
-    button.textContent=['Repeat step','Alternative','Pause routine'][i];button.dataset.go=[state.id,'alternative','paused'][i];
+    button.textContent=['Repeat step','Alternative','Pause'][i];button.setAttribute('aria-label',['Repeat step','Alternative','Pause routine'][i]);button.dataset.go=[state.id,'alternative','paused'][i];
     if(i===0)button.dataset.repeatStep='';else delete button.dataset.repeatStep;
    });}
    const dial=frame.querySelector('[data-timer-preview-complete]');if(dial)dial.disabled=true;

@@ -1,0 +1,158 @@
+{
+  "judging": "Two fresh independent still-image reviewers, prior scores and target withheld. Lower dimension total retained; no averaging or upward rounding.",
+  "visualScores": {
+    "identity": 8.8,
+    "spatial": 9.3,
+    "typography": 9.1,
+    "surfaces": 9.1,
+    "ergonomicsVisiblePresentationOnly": 9.3
+  },
+  "criteria": {
+    "identity": [
+      1.8,
+      1.9,
+      1.7,
+      1.7,
+      1.7
+    ],
+    "spatial": [
+      1.9,
+      1.9,
+      1.9,
+      1.8,
+      1.8
+    ],
+    "typography": [
+      1.9,
+      1.8,
+      1.9,
+      1.8,
+      1.7
+    ],
+    "surfaces": [
+      1.8,
+      1.9,
+      1.9,
+      1.8,
+      1.7
+    ],
+    "ergonomicsVisiblePresentationOnly": [
+      1.9,
+      1.9,
+      1.9,
+      1.8,
+      1.8
+    ]
+  },
+  "judgeA": {
+    "report": "kineo-pass5n-blind-review-a.md",
+    "criteria": {
+      "identity": [
+        1.9,
+        1.8,
+        1.8,
+        1.9,
+        1.8
+      ],
+      "spatial": [
+        1.9,
+        1.9,
+        1.9,
+        1.8,
+        1.9
+      ],
+      "typography": [
+        1.9,
+        1.8,
+        1.9,
+        1.8,
+        1.8
+      ],
+      "surfaces": [
+        1.9,
+        1.9,
+        1.9,
+        1.8,
+        1.8
+      ],
+      "ergonomicsVisiblePresentationOnly": [
+        1.9,
+        1.9,
+        1.9,
+        1.9,
+        1.9
+      ]
+    },
+    "totals": {
+      "identity": 9.2,
+      "spatial": 9.4,
+      "typography": 9.2,
+      "surfaces": 9.3,
+      "ergonomicsVisiblePresentationOnly": 9.5
+    }
+  },
+  "judgeB": {
+    "report": "kineo-pass5n-blind-review-b.md",
+    "criteria": {
+      "identity": [
+        1.8,
+        1.9,
+        1.7,
+        1.7,
+        1.7
+      ],
+      "spatial": [
+        1.9,
+        1.9,
+        1.9,
+        1.8,
+        1.8
+      ],
+      "typography": [
+        1.9,
+        1.8,
+        1.9,
+        1.8,
+        1.7
+      ],
+      "surfaces": [
+        1.8,
+        1.9,
+        1.9,
+        1.8,
+        1.7
+      ],
+      "ergonomicsVisiblePresentationOnly": [
+        1.9,
+        1.9,
+        1.9,
+        1.8,
+        1.8
+      ]
+    },
+    "totals": {
+      "identity": 8.8,
+      "spatial": 9.3,
+      "typography": 9.1,
+      "surfaces": 9.1,
+      "ergonomicsVisiblePresentationOnly": 9.3
+    }
+  },
+  "standingTargetPerDimension": 9.2,
+  "targetReached": false,
+  "remainingFindings": [
+    "Tactile and Sculptural Today/History share essentially the same sans hierarchy and card-stack composition. Sculptural's asymmetric hero corner and pill controls distinguish surface treatment more than the whole direction. A more specific spatial or typographic signature would improve identity without adding decoration.",
+    "Today represents the two selected areas with a neck-only emblem beside the combined Neck \u00b7 Upper & mid back label. A paired-area emblem or two small aligned area marks would make the visual semantics match the personalized scope.",
+    "The running timer's unfilled scale is extremely faint in dark 38, while the completed dark 36 ring is vivid. Raise the inactive track/ticks slightly so the dial's scale remains legible as a designed instrument; this is a visual presentation finding, not a contrast-compliance verdict.",
+    "Movement metadata such as Upper & mid back Gentle 3 of 5 reads as one compact uninterrupted phrase. Subtle separators or a slightly larger gap before Gentle and the step count would make the context easier to parse.",
+    "The safety action is visible and well separated, but Something feels wrong is longer and visually heavier than the primary action on the timer. Preserve its discoverability while slightly easing label weight or secondary fill intensity, especially in dark mode.",
+    "The sample-media note inside movement artwork and the repeated small explanatory lines on History add a documentary tone. Keep the truthful provenance, but a more deliberate caption alignment and tighter editorial treatment would better match the premium presentation.",
+    "Polish: Editorial Today uses a two-line display-serif hero heading immediately below a large display page heading. The card title gains more visual weight than the concise check-in task needs. Reduce that card heading by one small type step, or give it a slightly wider measure, while preserving the serif page heading.",
+    "Polish: The dark plan selected Standard control carries a bright lime outline plus an additional pale rim/shadow. Selected clarity is excellent, but the stacked edge is slightly busier than the surrounding dark surfaces. Keep the single lime selection boundary and simplify the secondary rim.",
+    "Polish: History overview stacks the participation total, an explanatory line, and a smaller eligibility qualifier before the first dated entry, with a further interpretive note before Browse by area. The hierarchy remains legible, but the repeated small-text qualifications make the reading rhythm less effortless than Today. Consolidate the opening qualification into one short secondary paragraph.",
+    "Polish: The body-area emblems and large movement drawings are coherent, but the small emblems rely on very similar torso silhouettes. At contact-sheet viewing size, neck and upper-back are distinguished mainly by the highlighted band. Slightly increase the distinct vertical extent or shape of those highlighted regions, retaining the text labels and the current restrained line style.",
+    "Polish: Today leaves a sizable quiet interval between the focus-areas panel and the bottom navigation. It is clean and does not obstruct content, but the three-panel stack feels somewhat top-heavy in the supplied tall viewport. Move the panel group down by a small spacing step or redistribute a little of the unused interval between the panels; do not add more content."
+  ],
+  "scoreLimit": "Still-image craft and visible ergonomics only. Motion, device ergonomics, assistive technology and medical accuracy remain unscored.",
+  "factualReconciliation": "Reviewer B re-inspected full-size dark 38 and 36, corrected its claim that the running controls had no outlines, and withdrew that finding. Only variant consistency, dark elevation and action grouping changed; identity, spatial and typography totals were retained. No target, other judge score or source/audit evidence was supplied during clarification."
+}
