@@ -1,0 +1,231 @@
+{
+  "judging": "Two fresh independent still-image reviewers; prior scores and target withheld. Lower whole-dimension total retained, no averaging or upward rounding.",
+  "visualScores": {
+    "identity": 9.15,
+    "spatial": 9.55,
+    "typography": 9.4,
+    "surfaces": 9.4,
+    "ergonomicsVisiblePresentationOnly": 9.6
+  },
+  "criteria": {
+    "identity": [
+      1.9,
+      1.85,
+      1.8,
+      1.7,
+      1.9
+    ],
+    "spatial": [
+      1.9,
+      1.9,
+      1.95,
+      1.9,
+      1.9
+    ],
+    "typography": [
+      1.9,
+      1.85,
+      1.9,
+      1.95,
+      1.8
+    ],
+    "surfaces": [
+      1.9,
+      1.9,
+      1.85,
+      1.85,
+      1.9
+    ],
+    "ergonomicsVisiblePresentationOnly": [
+      1.9,
+      1.9,
+      1.9,
+      1.95,
+      1.95
+    ]
+  },
+  "judgeA": {
+    "report": "kineo-pass5r-blind-review-a.md",
+    "criteria": {
+      "identity": [
+        2,
+        1.8,
+        2,
+        1.7,
+        1.8
+      ],
+      "spatial": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "typography": [
+        2,
+        1.6,
+        2,
+        2,
+        1.9
+      ],
+      "surfaces": [
+        2,
+        2,
+        1.7,
+        2,
+        2
+      ],
+      "ergonomicsVisiblePresentationOnly": [
+        2,
+        2,
+        1.9,
+        2,
+        2
+      ]
+    },
+    "totals": {
+      "identity": 9.3,
+      "spatial": 10,
+      "typography": 9.5,
+      "surfaces": 9.7,
+      "ergonomicsVisiblePresentationOnly": 9.9
+    }
+  },
+  "judgeB": {
+    "report": "kineo-pass5r-blind-review-b.md",
+    "criteria": {
+      "identity": [
+        1.9,
+        1.85,
+        1.8,
+        1.7,
+        1.9
+      ],
+      "spatial": [
+        1.9,
+        1.9,
+        1.95,
+        1.9,
+        1.9
+      ],
+      "typography": [
+        1.9,
+        1.85,
+        1.9,
+        1.95,
+        1.8
+      ],
+      "surfaces": [
+        1.9,
+        1.9,
+        1.85,
+        1.85,
+        1.9
+      ],
+      "ergonomicsVisiblePresentationOnly": [
+        1.9,
+        1.9,
+        1.9,
+        1.95,
+        1.95
+      ]
+    },
+    "totals": {
+      "identity": 9.15,
+      "spatial": 9.55,
+      "typography": 9.4,
+      "surfaces": 9.4,
+      "ergonomicsVisiblePresentationOnly": 9.6
+    }
+  },
+  "standingTargetPerDimension": 9.2,
+  "targetReached": false,
+  "remainingFindings": [
+    {
+      "id": "F1",
+      "screens": [
+        "Main tactile 36 Complete Light",
+        "Main tactile 38 Upper-back Dark",
+        "Editorial and Sculptural 36 comparisons in both themes"
+      ],
+      "finding": "Large framed movement art and radial timer create two competing focal centers; small state text and distant continuation action form a less unified state/action composition.",
+      "fix": "Reduce media-panel height modestly, simplify duplicate contours/radial decoration, tighten timer-to-state spacing, and strengthen the state line while preserving bottom action size and safety separation."
+    },
+    {
+      "id": "F2",
+      "screens": [
+        "36 Complete Light",
+        "38 Upper-back Dark",
+        "19 Plan Dark",
+        "Corresponding comparison themes and directions"
+      ],
+      "finding": "Sample media, pending review and sample movement labels expose production status inside the consumer flow.",
+      "fix": "After review is complete, replace with meaningful metadata or omit status; retain any necessary unreleased-media review status outside the consumer screen."
+    },
+    {
+      "id": "F3",
+      "screens": [
+        "Editorial 16 Today Light"
+      ],
+      "finding": "Hero, rhythm and focus cards have nearly equal pale fills and border strength, weakening the hero/support surface hierarchy.",
+      "fix": "Keep the tinted hero but make supporting cards closer to the page background or use open sections with a fine rule."
+    },
+    {
+      "id": "F4",
+      "screens": [
+        "Main tactile 69 Your data, your choice Light",
+        "Main tactile 69 Your data, your choice Dark"
+      ],
+      "finding": "Create a private JSON file foregrounds technical file-format vocabulary in otherwise plain consumer language.",
+      "fix": "Use Download a copy of your data and present JSON format as secondary export-step detail."
+    },
+    {
+      "id": "B2",
+      "severity": "polish",
+      "screens": [
+        "36 Movement / timer complete / Light / Tactile",
+        "36 Movement / timer complete / Light / Editorial",
+        "36 Movement / timer complete / Light / Sculptural"
+      ],
+      "finding": "The completed timer retains the same instrument-like dial and Your pace label, while Step complete appears as a small separate chip below it. The completion message is readable, but the visually dominant timer has little state-specific meaning after reaching 00:00.",
+      "fix": "Make the center caption state-specific, such as Step complete, and consolidate the separate chip. Retain the clear Continue action and the timer-ended explanation.",
+      "criteria": [
+        "typography.decision hierarchy",
+        "identity.focal restraint"
+      ]
+    },
+    {
+      "id": "B3",
+      "severity": "polish",
+      "screens": [
+        "11 Focus area / Light / Tactile",
+        "16 Today / Light / Sculptural",
+        "16 Today / Light / Editorial"
+      ],
+      "finding": "The small body-area emblems include a rounded tile, corner guides, outline anatomy and a highlighted region. At contact-sheet size the corner-guide detail competes with the body-zone silhouette, particularly in the combined focus-area emblem on Today. The full-size focus choices are much clearer.",
+      "fix": "For the smallest emblem size, simplify the corner-guide detail and preserve the torso outline plus highlighted region. Keep the richer version for the larger focus choices.",
+      "criteria": [
+        "identity.emblem semantics",
+        "identity.bespoke art"
+      ]
+    }
+  ],
+  "scoreLimit": "Still-image craft and visible ergonomics only. Motion, real-device ergonomics, assistive technology and clinical content validity remain unscored.",
+  "captureCorrection": {
+    "a": "Reviewer re-inspected neutral captures; unaffected criteria retained.",
+    "b": {
+      "screen": "11 Focus area",
+      "reason": "Review coordinator reported that the native pointer was over the second radio row during the earlier captures, producing hover emphasis. It was moved outside the screen and neutral frames were recaptured without source or selection changes.",
+      "independentPixelVerification": "Re-inspected corrected full-size Tactile Light and Dark originals, regenerated current bottom row in pass5r-final-before-after.jpg, and relevant inspection-01,04,07,09,11 sheets. All neutral rows have empty radios and no isolated perimeter emphasis.",
+      "withdrawnFinding": "B1: focus/selection ambiguity in the prior still",
+      "onlyScoreChange": {
+        "criterion": "ergonomicsVisiblePresentationOnly.selected clarity",
+        "before": 1.7,
+        "after": 1.95,
+        "dimensionTotalBefore": 9.35,
+        "dimensionTotalAfter": 9.6
+      },
+      "unrelatedScoresRetained": true
+    }
+  }
+}

@@ -305,7 +305,7 @@
 #kineo-studio .media.diagram { overflow: hidden; padding-block-end: 26px; }
 #kineo-studio .media .movement-stage { width: 100%; height: 100%; min-height: 0; flex-shrink: 1; }
 /* Pass 5O: an opaque architectural footer, outside the SVG image bounds. */
-#kineo-studio .media-review { position: absolute; inset-inline: 0; bottom: 0; height: 26px; display: flex; align-items: center; justify-content: space-between; gap: 8px; max-width: none; padding: 0 14px; border: 0; border-top: 1px solid color-mix(in srgb, var(--ks-line) 55%, transparent); border-radius: 0; background-color: var(--ks-soft); box-shadow: none; color: var(--ks-muted); font-size: .6875rem; line-height: 1.2; font-weight: 500; opacity: 1; pointer-events: none; }
+#kineo-studio .media-review { position: absolute; inset-inline: 0; bottom: 0; height: 26px; display: flex; align-items: center; justify-content: flex-end; gap: 6px; max-width: none; padding: 0 14px; border: 0; border-top: 1px solid color-mix(in srgb, var(--ks-line) 55%, transparent); border-radius: 0; background-color: var(--ks-soft); box-shadow: none; color: var(--ks-muted); font-size: .6875rem; line-height: 1.2; font-weight: 500; opacity: 1; pointer-events: none; }
 #kineo-studio .review-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--ks-muted); opacity: .7; flex-shrink: 0; }
 #kineo-studio .timer-instrument { width: 100%; height: 144px; margin: 0 auto 8px; }
 #kineo-studio .hero { isolation: isolate; }
@@ -861,16 +861,10 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio .phone .head-routine .routine-context { display: flex; flex-wrap: wrap; align-items: center; gap: 0; }
 #kineo-studio .phone .routine-context span + span::before { content: "·"; margin-inline: 7px; color: var(--ks-muted); font-weight: 600; }
 #kineo-studio .phone .timer-track { stroke: light-dark(rgba(20,42,33,.16),rgba(236,243,238,.24)); stroke-width: 7.5; }
-/* The feather lives on the existing 32px scroll-edge host, outside the footer's
-   scrolling overflow box. No clipped negative-position footer pseudo-element. */
-#kineo-studio .phone .gradient-blur.bottom::before { background: linear-gradient(180deg, rgba(0,0,0,0) 0%, color-mix(in srgb, var(--ks-bg) 42%, transparent) 48%, color-mix(in srgb, var(--ks-bg) 88%, transparent) 82%, var(--ks-bg) 100%); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); pointer-events: none; }
 #kineo-studio[data-variant] .phone .btn.safety-exit { color: var(--ks-danger); font-size: .875rem; font-weight: 560; background: light-dark(#FDF5F2,rgba(242,184,162,.08)); border: 1px solid light-dark(rgba(161,58,34,.28),rgba(242,184,162,.32)); }
 #kineo-studio[data-stress="large-text"] .phone .media.diagram { height: auto; padding-block-end: 0; }
 #kineo-studio[data-stress="large-text"] .phone .media.diagram > .movement-stage { height: 198px; min-height: 198px; flex: 0 0 auto; }
 #kineo-studio[data-stress="large-text"] .phone .media-review { position: static; width: 100%; height: auto; min-height: 52px; padding-block: 8px; flex-shrink: 0; }
-@media (prefers-reduced-transparency: reduce) {
- #kineo-studio .phone .gradient-blur.bottom::before { background: var(--ks-bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
-}
 @media (forced-colors: active) {
  #kineo-studio .phone :is(button,input,select,summary):focus-visible,
  #kineo-studio .phone .radio-choice:has(input:focus-visible) { outline: 3px solid Highlight; }
