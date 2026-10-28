@@ -36,7 +36,7 @@
 #kineo-studio .content { min-width: 0; }
 #kineo-studio .topline, #kineo-studio .spread, #kineo-studio .sectiontitle { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 #kineo-studio .brand { font-weight: 650; font-size: 22px; display: flex; align-items: center; gap: 8px; }
-#kineo-studio .seed { width: 8px; height: 16px; border-radius: 12px 4px; transform: rotate(28deg); display: inline-block; }
+
 #kineo-studio h2 { font-weight: 600; margin: 0 0 12px; }
 #kineo-studio h3 { font-weight: 600; margin: 0 0 4px; }
 #kineo-studio p { margin: 0 0 16px; }
@@ -145,6 +145,9 @@
   --ks-link: light-dark(#235C4B, #A9C9B7);
   --ks-tab-active: light-dark(#1D463B, #DCE9DC);
   --ks-selection: light-dark(#1D463B, #C7F36A);
+  --ks-select-edge: var(--ks-selection);
+  --ks-danger: var(--ks-safety);
+  --ks-font-display: var(--kineo-font-product);
   --ks-selected-surface: light-dark(var(--ks-surface), #263E33);
   --ks-selected-highlight: light-dark(rgba(255,255,255,.9), rgba(255,255,255,.18));
   --ks-warn: light-dark(#FFF1DE, #342619);
@@ -196,7 +199,7 @@
 #kineo-studio .small, #kineo-studio .fine { font-size: .8125rem; line-height: 1.5; }
 #kineo-studio .fine { margin-block-start: 12px; }
 #kineo-studio .brand { letter-spacing: -.02em; }
-#kineo-studio .seed { background: var(--ks-action); }
+
 #kineo-studio .btn { min-height: 52px; padding: 12px 16px; border-radius: 16px; background: var(--ks-action); color: var(--ks-on); font-size: 1rem; line-height: 1.25; margin-block-start: 12px; }
 #kineo-studio .btn.secondary { background: transparent; border: 1px solid var(--ks-line); color: var(--ks-ink); }
 #kineo-studio .btn.quiet { min-height: 48px; background: transparent; color: var(--ks-link); }
@@ -308,9 +311,10 @@
 #kineo-studio .row > .area-emblem { width: 40px; height: 40px; flex: 0 0 40px; }
 #kineo-studio .area-choice { min-height: 80px; gap: 16px; }
 #kineo-studio .media { height: 224px; min-height: 224px; flex-shrink: 0; padding: 0; background: var(--ks-soft); color: var(--ks-ink); }
-#kineo-studio .media .movement-stage { width: 100%; height: 224px; }
-/* Pass 5M: quiet provenance, with opaque muted text to retain AA contrast. */
-#kineo-studio .media-review { position: absolute; inset-inline-end: 14px; inset-inline-start: auto; bottom: 8px; display: inline-flex; align-items: center; gap: 5px; max-width: calc(100% - 28px); padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; color: var(--ks-muted); font-size: 11px; line-height: 1.2; font-weight: 500; opacity: 1; pointer-events: none; }
+#kineo-studio .media.diagram { overflow: hidden; padding-block-end: 26px; }
+#kineo-studio .media .movement-stage { width: 100%; height: 100%; min-height: 0; flex-shrink: 1; }
+/* Pass 5O: an opaque architectural footer, outside the SVG image bounds. */
+#kineo-studio .media-review { position: absolute; inset-inline: 0; bottom: 0; height: 26px; display: flex; align-items: center; justify-content: space-between; gap: 8px; max-width: none; padding: 0 14px; border: 0; border-top: 1px solid color-mix(in srgb, var(--ks-line) 55%, transparent); border-radius: 0; background-color: var(--ks-soft); box-shadow: none; color: var(--ks-muted); font-size: .6875rem; line-height: 1.2; font-weight: 500; opacity: 1; pointer-events: none; }
 #kineo-studio .review-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--ks-muted); opacity: .7; flex-shrink: 0; }
 #kineo-studio .timer-instrument { width: 100%; height: 144px; margin: 0 auto 8px; }
 #kineo-studio .hero { isolation: isolate; }
@@ -421,6 +425,7 @@
   --ks-link: light-dark(#234E37, #BAD1B9);
   --ks-tab-active: light-dark(#142A21, #F1F6EB);
   --ks-art-fill: light-dark(#6A9276, #729878);
+  --ks-font-display: "Avenir Next", "Futura", "Plus Jakarta Sans", -apple-system, sans-serif;
 }
 #kineo-studio[data-variant="sculptural"] .phone h1 { font-size: 38px; line-height: 1.06; letter-spacing: -.045em; font-weight: 750; }
 #kineo-studio[data-variant="sculptural"] .phone h2 { font-size: 28px; line-height: 1.12; letter-spacing: -.03em; font-weight: 700; }
@@ -627,17 +632,17 @@
 #kineo-studio .phone .area-selection input:checked ~ .checkbox-ring::after { transform: rotate(-45deg) scale(1); opacity: 1; }
 #kineo-studio .phone .radio-choice:has(input:focus-visible) { outline: 3px solid var(--ks-ink); outline-offset: 4px; transition: none; }
 #kineo-studio .phone .duration-choice .seg { position: relative; isolation: isolate; gap: 0; }
-#kineo-studio .phone .duration-choice .seg::before { content: ''; position: absolute; inline-size: calc(50% - 4px); inset-block: 4px; inset-inline-start: 4px; border-radius: 999px; background: var(--ks-selected-surface); border: 2px solid var(--ks-selection); box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); z-index: 0; pointer-events: none; transform: translate3d(0%, 0, 0); }
+#kineo-studio .phone .duration-choice .seg::before { content: ''; position: absolute; inline-size: calc(50% - 4px); inset-block: 4px; inset-inline-start: 4px; border-radius: 999px; background: var(--ks-selected-surface); border: 2px solid var(--ks-select-edge); box-shadow: var(--ks-shadow-sm); z-index: 0; pointer-events: none; transform: translate3d(0%, 0, 0); }
 #kineo-studio .phone .duration-choice .seg[data-active-index="1"]::before { transform: translate3d(100%, 0, 0); }
 #kineo-studio .phone .duration-choice .seg[data-active-index="1"]:dir(rtl)::before { transform: translate3d(-100%, 0, 0); }
 #kineo-studio[data-variant] .phone .duration-choice .seg button { position: relative; z-index: 1; background: transparent; box-shadow: none; border: 0; font-weight: 500; color: var(--ks-muted); }
 #kineo-studio[data-variant] .phone .duration-choice .seg button.active { font-weight: 700; color: var(--ks-ink); }
-#kineo-studio[data-variant="tactile"] .phone .duration-choice .seg::before { box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); }
-#kineo-studio[data-variant="editorial"] .phone .duration-choice .seg::before { --ks-selected-surface: light-dark(var(--ks-surface), #2A362D); border-radius: 4px; box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); }
-#kineo-studio[data-variant="sculptural"] .phone .duration-choice .seg::before { border-radius: 999px; box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); }
-#kineo-studio[data-appearance="dark"] .phone .duration-choice .seg::before { box-shadow: 0 2px 8px rgba(0,0,0,.36), inset 0 1px 0 rgba(255,255,255,.18); }
+#kineo-studio[data-variant="tactile"] .phone .duration-choice .seg::before { box-shadow: var(--ks-shadow-sm); }
+#kineo-studio[data-variant="editorial"] .phone .duration-choice .seg::before { --ks-selected-surface: light-dark(var(--ks-surface), #2A362D); border-radius: 4px; box-shadow: var(--ks-shadow-sm); }
+#kineo-studio[data-variant="sculptural"] .phone .duration-choice .seg::before { border-radius: 999px; box-shadow: var(--ks-shadow-sm); }
+#kineo-studio[data-appearance="dark"] .phone .duration-choice .seg::before { box-shadow: none; }
 @media (prefers-color-scheme: dark) {
-  #kineo-studio[data-appearance="system"] .phone .duration-choice .seg::before { box-shadow: 0 2px 8px rgba(0,0,0,.36), inset 0 1px 0 rgba(255,255,255,.18); }
+  #kineo-studio[data-appearance="system"] .phone .duration-choice .seg::before { box-shadow: none; }
 }
 #kineo-studio .phone .flow-progress { position: relative; block-size: 4px; margin-block: 0 16px; border-radius: 999px; background: var(--ks-soft); overflow: hidden; contain: layout paint; }
 #kineo-studio .phone .flow-progress-fill { position: absolute; inset-block: 0; inset-inline-start: 0; border-radius: inherit; background: var(--ks-ink); }
@@ -766,15 +771,15 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) .head-editorial h1 { font-size: 2rem; font-weight: 700; line-height: 1.12; letter-spacing: -.025em; }
 #kineo-studio .phone .hero h2 { font-size: 1.375rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
 #kineo-studio[data-variant="tactile"] .phone .hero h2 { font-size: 1.375rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
-#kineo-studio[data-variant="editorial"] .phone .hero h2 { font-size: 1.625rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
+#kineo-studio[data-variant="editorial"] .phone .hero h2 { font-size: 1.28125rem; line-height: 1.24; font-weight: 600; margin: 10px 0 8px; max-width: 24ch; }
 #kineo-studio[data-variant="sculptural"] .phone .hero h2 { font-size: 1.375rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
-/* Lower routine console: free space sits before its controls, never between them and the footer.
-   Large text keeps the existing normal-flow layout, and smaller viewports remain scrollable. */
+/* Routine layout: cohesive pacing console with remaining space below its controls.
+   Large text keeps normal flow; smaller viewports remain scrollable. */
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content { display: flex; flex-direction: column; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content > * { flex-shrink: 0; }
 /* Pass 5M: the instrument, caption and secondary actions form one pacing console. */
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media.diagram { height: 224px; min-height: 224px; margin-block: 6px 14px; }
-#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media .movement-stage { height: 224px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media .movement-stage { height: 100%; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .pacing-state { margin-block: 6px 0; gap: 6px; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) :is(.timer-instrument,.timer-preview-dial) { width: 144px; height: 144px; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .routine-caption { margin-block: 4px 0; }
@@ -785,7 +790,7 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio .phone :is(.focus-summary,.rhythm,.sequence-step) .textlink { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 4px 12px; border-radius: 999px; background: var(--ks-soft); color: var(--ks-ink); font-size: .78125rem; font-weight: 600; text-decoration: none; }
 #kineo-studio[data-stress="large-text"] .phone :is(.focus-summary,.rhythm,.sequence-step) .textlink { min-height: 60px; font-size: 1rem; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .plan-focal h1 { font-size: 1.625rem; }
-#kineo-studio .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { background: var(--ks-surface); border: 1px solid color-mix(in srgb, var(--ks-line) 65%, transparent); border-radius: 20px; padding: 16px; margin-block-start: 14px; }
+#kineo-studio .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { background: var(--ks-surface); border: 1px solid color-mix(in srgb, var(--ks-line) 65%, transparent); border-radius: 20px; padding: 18px 16px; margin-block-start: 18px; }
 #kineo-studio[data-variant="editorial"] .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { border-radius: 8px; background: var(--ks-soft); }
 
 #kineo-studio .phone.screen-history .head-editorial { margin-block-end: 10px; }
@@ -847,6 +852,34 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio[data-variant="sculptural"] .phone .media.diagram { background: light-dark(#F7FAF4,#14221B); border: 1.5px solid light-dark(rgba(16,36,27,.15),rgba(244,247,240,.14)); box-shadow: 0 8px 20px light-dark(rgba(16,36,27,.05),rgba(0,0,0,.28)); }
 #kineo-studio[data-variant="sculptural"] .phone .routine-controls .btn { background: light-dark(#F7FAF4,#14221B); border: 1.5px solid light-dark(rgba(16,36,27,.16),rgba(244,247,240,.16)); }
 
+/* Pass 5O: geometric Sculptural identity and authored instrumentation. */
+#kineo-studio .phone .brand-mark { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; flex: 0 0 18px; background: transparent; transform: none; }
+#kineo-studio .phone .brand-mark svg { display: block; width: 18px; height: 18px; }
+/* Accent and action coincide in Dark; use on-action ink to preserve the path. */
+#kineo-studio .phone .brand-mark .brand-path { stroke: light-dark(var(--ks-accent),var(--ks-on)); }
+#kineo-studio[data-variant="sculptural"] .phone h1 { font-family: var(--ks-font-display); font-weight: 600; letter-spacing: -.035em; }
+#kineo-studio[data-variant="sculptural"] .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) .head-editorial h1 { font-family: var(--ks-font-display); font-weight: 600; letter-spacing: -.035em; }
+#kineo-studio[data-variant="sculptural"] .phone :is(.rhythm h2,.rhythm h3,.history-browse h2,.area-browse h2,.sequence-disclosure summary strong,.focus-summary .meta) { font-family: var(--kineo-font-product); font-size: .71875rem; line-height: 1.35; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+#kineo-studio[data-variant="sculptural"] .phone .hero { border-radius: 30px 10px 30px 10px; }
+#kineo-studio[data-variant="sculptural"] .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { border-radius: 22px 8px 22px 8px; border-inline-start: 3px solid var(--ks-action); }
+#kineo-studio[data-variant="sculptural"] .phone :is(.rhythm-summary,.plan-focal) { border-radius: 26px 8px 26px 8px; }
+#kineo-studio .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) .hero { margin-block-start: 6px; }
+#kineo-studio .phone .rhythm-summary { padding: 12px 16px; margin-block: 8px 16px; border-radius: 16px; background: var(--ks-soft); }
+#kineo-studio .phone.screen-history .consistency.rhythm-summary { padding: 12px 16px; margin-block: 8px; }
+#kineo-studio[data-variant="editorial"] .phone .rhythm-summary { border-radius: 8px; }
+#kineo-studio .phone .head-routine .routine-context { display: flex; flex-wrap: wrap; align-items: center; gap: 0; }
+#kineo-studio .phone .routine-context span + span::before { content: "·"; margin-inline: 7px; color: var(--ks-muted); font-weight: 600; }
+#kineo-studio .phone .timer-track { stroke: light-dark(rgba(20,42,33,.16),rgba(236,243,238,.24)); stroke-width: 7.5; }
+/* The feather lives on the existing 32px scroll-edge host, outside the footer's
+   scrolling overflow box. No clipped negative-position footer pseudo-element. */
+#kineo-studio .phone .gradient-blur.bottom::before { background: linear-gradient(180deg, rgba(0,0,0,0) 0%, color-mix(in srgb, var(--ks-bg) 42%, transparent) 48%, color-mix(in srgb, var(--ks-bg) 88%, transparent) 82%, var(--ks-bg) 100%); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); pointer-events: none; }
+#kineo-studio[data-variant] .phone .btn.safety-exit { color: var(--ks-danger); font-size: .875rem; font-weight: 560; background: light-dark(#FDF5F2,rgba(242,184,162,.08)); border: 1px solid light-dark(rgba(161,58,34,.28),rgba(242,184,162,.32)); }
+#kineo-studio[data-stress="large-text"] .phone .media.diagram { height: auto; padding-block-end: 0; }
+#kineo-studio[data-stress="large-text"] .phone .media.diagram > .movement-stage { height: 198px; min-height: 198px; flex: 0 0 auto; }
+#kineo-studio[data-stress="large-text"] .phone .media-review { position: static; width: 100%; height: auto; min-height: 52px; padding-block: 8px; flex-shrink: 0; }
+@media (prefers-reduced-transparency: reduce) {
+ #kineo-studio .phone .gradient-blur.bottom::before { background: var(--ks-bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
 @media (forced-colors: active) {
  #kineo-studio .phone :is(button,input,select,summary):focus-visible,
  #kineo-studio .phone .radio-choice:has(input:focus-visible) { outline: 3px solid Highlight; }
@@ -867,15 +900,23 @@ const escapeSvg=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 const artSvg=(name,box,label,body,decorative=false)=>'<svg xmlns="http://www.w3.org/2000/svg" class="ks-art '+name+'" viewBox="'+box+'" fill="none" '+(decorative?'aria-hidden="true"':'role="img" aria-label="'+escapeSvg(label)+'"')+' focusable="false"><title>'+escapeSvg(label)+'</title>'+body+'</svg>';
 function areaEmblemSvg(kind) {
  const tile='<rect x="4" y="4" width="48" height="48" rx="14" fill="var(--ks-action)" fill-opacity=".08" stroke="currentColor" stroke-opacity=".14" stroke-width="1.2"/>';
- const figure='<circle cx="28" cy="10.5" r="4.5" fill="currentColor" fill-opacity=".10" stroke="currentColor" stroke-width="1.75"/><path d="M25.2 15V18.3C19 19 13 22.6 13 28.5C13 30.5 15.5 32 18 32L20 37L18 47H38L36 37L38 32C40.5 32 43 30.5 43 28.5C43 22.6 37 19 30.8 18.3V15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 15.5V46" stroke="currentColor" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="2 2" stroke-linecap="round"/>';
- const zones={
-  neck:'<rect x="21" y="14.2" width="14" height="6" rx="3" fill="var(--ks-accent)" fill-opacity=".85" stroke="currentColor" stroke-width="1.7"/><path d="M16 17.2H19M37 17.2H40" stroke="var(--ks-action)" stroke-width="1.8" stroke-linecap="round"/>',
-  upper:'<path d="M14.5 24C16.5 20.5 22 19.8 28 19.8C34 19.8 39.5 20.5 41.5 24C40.5 29 35.5 30.5 28 30.5C20.5 30.5 15.5 29 14.5 24Z" fill="var(--ks-accent)" fill-opacity=".82" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>',
-  lower:'<path d="M19.5 36.5H36.5L38 44.5C33 46.5 23 46.5 18 44.5Z" fill="var(--ks-accent)" fill-opacity=".85" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 40.5H17M39 40.5H42" stroke="var(--ks-action)" stroke-width="1.8" stroke-linecap="round"/>'
+ const figures={
+  neck:'<path d="M12 44C13.5 33 19 29 24 29H32C37 29 42.5 33 44 44Z" fill="currentColor" fill-opacity=".06" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><rect x="23.5" y="20" width="9" height="9" rx="2" fill="currentColor" fill-opacity=".10" stroke="currentColor" stroke-width="1.75"/><circle cx="28" cy="14" r="6.5" fill="currentColor" fill-opacity=".10" stroke="currentColor" stroke-width="1.75"/>',
+  upper:'<path d="M11 26C12 18.5 18 16 25 16H31C38 16 44 18.5 45 26L39 45H17Z" fill="currentColor" fill-opacity=".06" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="M25 14V16M31 14V16M28 16V43" stroke="currentColor" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/><circle cx="28" cy="10" r="4.2" fill="currentColor" fill-opacity=".10" stroke="currentColor" stroke-width="1.75"/>',
+  lower:'<path d="M18 12H38L36 28C39.5 31 42 36 42 45H14C14 36 16.5 31 20 28Z" fill="currentColor" fill-opacity=".06" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="M28 12V34" stroke="currentColor" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>',
+  dual:'<circle cx="28" cy="10.5" r="4.5" fill="currentColor" fill-opacity=".10" stroke="currentColor" stroke-width="1.75"/><path d="M25.2 15V18.3C19 19 13 22.6 13 28.5C13 30.5 15.5 32 18 32L20 37L18 47H38L36 37L38 32C40.5 32 43 30.5 43 28.5C43 22.6 37 19 30.8 18.3V15" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 15.5V46" stroke="currentColor" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="2 2" stroke-linecap="round"/>'
  };
- return artSvg('area-emblem','0 0 56 56',kind==='upper'?'Upper and mid back focus region':kind==='lower'?'Lower back focus region':'Neck focus region',tile+'<g class="area-figure">'+figure+'</g><g class="area-focus">'+(zones[kind]||zones.neck)+'</g>',true);
+ const zones={
+  neck:'<rect x="20.5" y="20.5" width="15" height="7.5" rx="3.75" fill="var(--ks-accent)" stroke="currentColor" stroke-width="1.8"/><path d="M15 24.2H18.5M37.5 24.2H41" stroke="var(--ks-action)" stroke-width="1.8" stroke-linecap="round"/>',
+  upper:'<path d="M13 24C15.5 19 21.5 18 28 18C34.5 18 40.5 19 43 24C41.5 30.5 35.5 32.5 28 32.5C20.5 32.5 14.5 30.5 13 24Z" fill="var(--ks-accent)" fill-opacity=".82" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M18 24L25 27M38 24L31 27M28 19V31" stroke="currentColor" stroke-opacity=".45" stroke-width="1.2" stroke-linecap="round"/>',
+  lower:'<path d="M16 33.5C20 31.5 36 31.5 40 33.5L41.5 43.5C35 46 21 46 14.5 43.5Z" fill="var(--ks-accent)" fill-opacity=".85" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 38.5H12M44 38.5H47" stroke="var(--ks-action)" stroke-width="1.8" stroke-linecap="round"/>',
+  dual:'<rect x="21.5" y="13.5" width="13" height="5.5" rx="2.75" fill="var(--ks-accent)" fill-opacity=".85" stroke="currentColor" stroke-width="1.6"/><path d="M14 23.5C16.5 20.2 22 19.5 28 19.5C34 19.5 39.5 20.2 42 23.5C40.8 28.5 35.5 30 28 30C20.5 30 15.2 28.5 14 23.5Z" fill="var(--ks-accent)" fill-opacity=".82" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="28" cy="19.3" r="4" fill="var(--ks-accent)" fill-opacity=".18"/><circle cx="28" cy="19.3" r="1.8" fill="var(--ks-accent)" stroke="currentColor" stroke-width=".7"/>'
+ };
+ const key=Object.hasOwn(figures,kind)?kind:'neck';
+ const labels={neck:'Neck focus region',upper:'Upper and mid back focus region',lower:'Lower back focus region',dual:'Neck and upper and mid back focus regions'};
+ return artSvg('area-emblem','0 0 56 56',labels[key],tile+'<g class="area-figure">'+figures[key]+'</g><g class="area-focus">'+zones[key]+'</g>',true).replace('<svg ','<svg data-area-kind="'+key+'" ');
 }
-const areaKey=text=>/lower/i.test(text)?'lower':/upper|back/i.test(text)&&!/neck/i.test(text)?'upper':'neck';
+const areaKey=text=>/neck/i.test(text)&&/upper/i.test(text)?'dual':/lower/i.test(text)?'lower':/upper|back/i.test(text)&&!/neck/i.test(text)?'upper':'neck';
 function welcomePreviewSvg() {
   const grid='<g stroke="var(--ks-line)" stroke-width=".7" opacity=".6"><path d="M24 16V180M80 16V180M136 16V180M192 16V180M248 16V180M304 16V180M12 24H310M12 72H310M12 120H310M12 168H310"/></g>';
   const ribbon='<path d="M129 122C159 150 185 131 190 101C195 70 217 59 235 72C255 86 236 109 226 126C214 145 221 163 248 170L259 152C244 150 240 142 248 130C263 109 274 83 253 65C226 41 184 52 177 90C172 119 156 126 142 111Z" fill="var(--ks-ink)" opacity=".1" transform="translate(0 5)"/><path d="M129 122C159 150 185 131 190 101C195 70 217 59 235 72C255 86 236 109 226 126C214 145 221 163 248 170L259 152C244 150 240 142 248 130C263 109 274 83 253 65C226 41 184 52 177 90C172 119 156 126 142 111Z" fill="var(--ks-action)" opacity=".84"/><path d="M136 116C158 139 178 126 183 96C191 54 226 53 246 69" stroke="var(--ks-surface)" stroke-width="1.5" stroke-linecap="round" opacity=".7"/><path d="M245 70C260 85 249 104 238 121" stroke="var(--ks-ink)" stroke-width="1.6" stroke-linecap="round" opacity=".4"/>';
@@ -893,8 +934,14 @@ function routineDiagramSvg(kind='neck-glide') {
   'thoracic-open':{label:'Upper-back opening: rear-view nape, shoulder-to-shoulder yoke and outward shoulder arrows',body:'<path d="M92 148C96 100 118 74 151 68V59H169V68C202 74 224 100 228 148Z" fill="var(--ks-action)" fill-opacity=".12" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="160" cy="44" r="16" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M148 49C153 53 167 53 172 49" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M106 86C116 73 138 69 160 69C182 69 204 73 214 86C210 100 192 104 174 101L160 108L146 101C128 104 110 100 106 86Z" fill="var(--ks-accent)" fill-opacity=".68" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M122 86L150 92M198 86L170 92M160 62V142" stroke="currentColor" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 3"/><path d="M96 84H70M77 77L69 84L77 91M224 84H250M243 77L251 84L243 91" stroke="var(--ks-action)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>'}
  };
  const key=Object.hasOwn(variants,kind)?kind:'neck-glide',v=variants[key];
- const stage='<circle cx="160" cy="94" r="60" fill="var(--ks-action)" fill-opacity=".06"/><path d="M56 148H264" stroke="currentColor" stroke-opacity=".14" stroke-width="1.2"/>';
- return artSvg('movement-stage routine-diagram','0 0 320 190',v.label+' — illustrative study',stage+v.body).replace('class="ks-art movement-stage routine-diagram"','class="ks-art movement-stage routine-diagram" data-diagram-kind="'+key+'"');
+ const stage='<circle cx="160" cy="94" r="60" fill="var(--ks-action)" fill-opacity=".06"/><g class="movement-calibration"><path d="M96 94A64 64 0 0 1 224 94" fill="none" stroke="currentColor" stroke-opacity=".18" stroke-width="1.2" stroke-dasharray="2 6"/><path d="M92 94H99M221 94H228M160 26V33" stroke="currentColor" stroke-opacity=".26" stroke-width="1.4" stroke-linecap="round"/></g><path d="M56 148H264" stroke="currentColor" stroke-opacity=".14" stroke-width="1.2"/>';
+ // Pivots follow the existing neck-glide/seated-nod coordinates; they are illustrative, not measured joints.
+ const pivots={
+  'neck-glide':'<circle cx="164" cy="83" r="3.2" fill="var(--ks-surface)" stroke="currentColor" stroke-width="1.6"/>',
+  'thoracic-open':'<circle cx="136" cy="84" r="3" fill="var(--ks-surface)" stroke="currentColor" stroke-width="1.5"/><circle cx="184" cy="84" r="3" fill="var(--ks-surface)" stroke="currentColor" stroke-width="1.5"/>',
+  'seated-nod':'<circle cx="164" cy="83" r="3.2" fill="var(--ks-surface)" stroke="currentColor" stroke-width="1.6"/><circle cx="178" cy="122" r="2.8" fill="var(--ks-surface)" stroke="currentColor" stroke-width="1.5"/>'
+ };
+ return artSvg('movement-stage routine-diagram','0 0 320 190',v.label+' — illustrative study',stage+v.body+'<g class="movement-pivots">'+pivots[key]+'</g>').replace('class="ks-art movement-stage routine-diagram"','class="ks-art movement-stage routine-diagram" data-diagram-kind="'+key+'"');
 }
 // Keep the Pass 3A primitive API while routing legacy region keys to the new drawings.
 function movementStageSvg(kind='neck',stepLabel='Neck mobility') {
@@ -905,17 +952,20 @@ function timerArcSvg(progress,label,sublabel) {
   const point=(angle,r)=>[60+Math.cos(angle*Math.PI/180)*r,56+Math.sin(angle*Math.PI/180)*r];
   const xy=a=>a.map(n=>n.toFixed(2)).join(' ');
   const start=point(135,45),end=point(405,45),current=point(135+270*p,45);
-  const ticks=Array.from({length:28},(_,i)=>'<path d="M'+xy(point(135+i*10,53))+'L'+xy(point(135+i*10,i%3===0?48:50))+'" opacity="'+(i/27<=p?'.85':'.3')+'"/>').join('');
+  const ticks=Array.from({length:24},(_,i)=>{
+   const cardinal=i%6===0,angle=135+i*270/23;
+   return '<path d="M'+xy(point(angle,cardinal?50:51.5))+'L'+xy(point(angle,cardinal?56:54.5))+'" data-tick-index="'+i+'"'+(cardinal?' data-cardinal="true"':'')+' stroke-width="'+(cardinal?'2.1':'1.6')+'" stroke-opacity="'+(cardinal?'.78':'.55')+'" opacity="'+(i/23<=p?'1':'.85')+'"/>';
+  }).join('');
   const track='M'+xy(start)+'A45 45 0 1 1 '+xy(end);
   const active='<path class="timer-progress" d="'+track+'" pathLength="100" stroke-dasharray="100" stroke-dashoffset="'+(100*(1-p))+'" stroke="var(--ks-action)" stroke-width="3" stroke-linecap="round"/>';
-  return artSvg('timer-instrument','0 0 120 120',label+' — '+sublabel,'<path d="M14 88A55 55 0 1 1 106 88" stroke="var(--ks-line)" stroke-width=".6" opacity=".6"/><g class="timer-ticks" stroke="var(--ks-muted)" stroke-width="1" stroke-linecap="round">'+ticks+'</g><path d="'+track+'" stroke="var(--ks-soft)" stroke-width="4" stroke-linecap="round"/>'+active+'<circle class="timer-node" cx="'+current[0].toFixed(2)+'" cy="'+current[1].toFixed(2)+'" r="3" fill="var(--ks-surface)" stroke="var(--ks-action)" stroke-width="1.5"/><path d="M56 22H64" stroke="var(--ks-line)" stroke-width="1.2" stroke-linecap="round"/><text class="timer-label" data-timer-text="" x="60" y="62" text-anchor="middle" fill="var(--ks-ink)" font-size="22" font-weight="700" letter-spacing="-.03em">'+escapeSvg(label)+'</text><text x="60" y="80" text-anchor="middle" fill="var(--ks-muted)" font-size="11.5" font-weight="600">Your pace</text>');
+  return artSvg('timer-instrument','0 0 120 120',label+' — '+sublabel,'<path d="M14 88A55 55 0 1 1 106 88" stroke="var(--ks-line)" stroke-width=".6" opacity=".6"/><g class="timer-ticks" stroke="var(--ks-muted)" stroke-width="1" stroke-linecap="round">'+ticks+'</g><path class="timer-track" d="'+track+'" stroke="var(--ks-soft)" stroke-width="7.5" stroke-linecap="round"/>'+active+'<circle class="timer-node" cx="'+current[0].toFixed(2)+'" cy="'+current[1].toFixed(2)+'" r="3" fill="var(--ks-surface)" stroke="var(--ks-action)" stroke-width="1.5"/><path d="M56 22H64" stroke="var(--ks-line)" stroke-width="1.2" stroke-linecap="round"/><text class="timer-label" data-timer-text="" x="60" y="62" text-anchor="middle" fill="var(--ks-ink)" font-size="22" font-weight="700" letter-spacing="-.03em">'+escapeSvg(label)+'</text><text x="60" y="80" text-anchor="middle" fill="var(--ks-muted)" font-size="11.5" font-weight="600">Your pace</text>');
 }
 function heroContourSvg() {
   const ticks=Array.from({length:7},(_,i)=>{const a=(140+i*25)*Math.PI/180;return '<path d="M'+(108+Math.cos(a)*31).toFixed(2)+' '+(118+Math.sin(a)*31).toFixed(2)+'L'+(108+Math.cos(a)*34).toFixed(2)+' '+(118+Math.sin(a)*34).toFixed(2)+'" stroke-width="1" stroke-opacity=".28"/>';}).join('');
   return artSvg('hero-contour','0 0 144 260','Topographic movement ribbon and pacing locus','<g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M18 244C34 188 114 176 108 118C102 64 42 58 64 10" stroke-width="14" stroke-opacity=".14"/><path d="M18 244C34 188 114 176 108 118C102 64 42 58 64 10" stroke-width="2.2" stroke-opacity=".48"/><path d="M46 252C58 202 130 188 124 122C118 60 62 48 84 4" stroke-width="1.2" stroke-opacity=".28" stroke-dasharray="4 5"/><circle cx="108" cy="118" r="28" stroke-width="1.2" stroke-opacity=".26"/>'+ticks+'<circle cx="108" cy="118" r="5" fill="var(--ks-accent)" fill-opacity=".85" stroke="none"/></g>',true);
 }
 const icon=n=>`<i data-lucide="${n}" aria-hidden="true"></i>`;
-const button=(text,to,kind='',ico='')=>`<button type="button" class="btn ${kind}" ${to?`data-go="${to}"`:''}>${to==='stop'?icon('shield-alert'):(ico?icon(ico):'')}${text}</button>`;
+const button=(text,to,kind='',ico='')=>`<button type="button" class="btn ${kind}${to==='stop'?' safety-exit':''}" ${to?`data-go="${to}"`:''}>${to==='stop'?icon('shield-alert'):(ico?icon(ico):'')}${text}</button>`;
 const row=(title,sub='',to='',ico='',end='')=>'<'+(to?'button type="button"':'div')+' class="row" '+(to?'data-go="'+to+'"':'')+'>'+(ico==='area'?areaEmblemSvg(areaKey(title+' '+sub)):ico?icon(ico):'')+'<span class="grow"><b>'+title+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</span>'+(end?'<span class="end">'+end+'</span>':'')+(to?icon('chevron-right'):'')+'</'+(to?'button':'div')+'>';
 const field=(label,placeholder='',type='text')=>{const auto=type==='email'?'email':type==='password'?(/new|again|15 characters/i.test(label+' '+placeholder)?'new-password':'current-password'):'off';return `<label class="field">${label}<input name="${label.toLowerCase().replace(/[^a-z0-9]+/g,'-')}" type="${type}" placeholder="${placeholder}" autocomplete="${auto}" ${type==='email'?'inputmode="email" autocapitalize="none" spellcheck="false"':''} aria-label="${label}"></label>`;};
 const choice=(title,sub,to,selected=false,ico='',group='')=>`<label class="choice radio-choice ${ico==='area'?'area-choice':''}"><input type="radio" name="${group}" value="${escapeSvg(title)}" data-next="${to}" ${selected?'checked':''}>${ico==='area'?areaEmblemSvg(areaKey(title)):''}<span class="choice-copy"><strong>${title}</strong>${sub?`<small>${sub}</small>`:''}</span><span class="radio-ring" aria-hidden="true"></span></label>`;
@@ -939,13 +989,13 @@ function updateAreaSelection(area,checked){
  areaSelectionMessage=areaDraft.length?areaDraft.length+' of 2 areas selected.':'Choose at least one area before saving.';
 }
 const answerList=(name,legend,options,cta='Continue')=>`<fieldset class="answer-list"><legend class="sr-only">${legend}</legend>${options.map(([title,sub,to,ico=''])=>choice(title,sub,to,answerMemory[name]?.value===title,ico,name)).join('')}</fieldset><button type="button" class="btn answer-continue" data-choice-next="${name}" ${answerMemory[name]?'':'disabled'}>${cta}</button>`;
-const headerBody=(kind,context,title,sub='')=>`<header class="head head-${kind}"><div class="head-context">${context}</div><h1>${title}</h1>${sub?`<p>${sub}</p>`:''}</header>`;
+const headerBody=(kind,context,title,sub='')=>`<header class="head head-${kind}"><div class="head-context${kind==='routine'?' routine-context':''}">${context}</div><h1>${title}</h1>${sub?`<p>${sub}</p>`:''}</header>`;
 const headEditorial=(dateContext,title,sub='')=>headerBody('editorial',dateContext?`<span>${dateContext}</span>`:'',title,sub);
 const headQuestion=(areaPill,stepCurrent,stepTotal,questionTitle,helper='')=>{if(questionTitle===undefined){helper=stepTotal||'';questionTitle=stepCurrent;stepCurrent=null;stepTotal=null;}const context=`<span class="area-pill">${areaPill}</span>${stepCurrent&&stepTotal?`<span class="step-count">${stepCurrent} of ${stepTotal}</span>`:''}`;return headerBody('question',context,questionTitle,helper);};
 const headRoutine=(stepCurrent,stepTotal,areaName,levelName,movementTitle,helper='')=>{if(movementTitle===undefined){helper=areaName||'';movementTitle=stepTotal;levelName='';areaName=stepCurrent;stepCurrent=null;stepTotal=null;}const context=`<span>${areaName}</span>${levelName?`<span>${levelName}</span>`:''}${stepCurrent&&stepTotal?`<span class="step-count">${stepCurrent} of ${stepTotal}</span>`:''}`;return headerBody('routine',context,movementTitle,helper);};
 const headNotice=(statusKind,title,sub='')=>headerBody('notice',`<span>${statusKind}</span>`,title,sub);
 const top=(to='today',label='')=>`<div class="topline"><button type="button" class="iconbutton" data-go="${to}" aria-label="Back">${icon('arrow-left')}</button><span class="micro">${label}</span><span style="width:44px"></span></div>`;
-const brand=()=>`<div class="topline"><div class="brand"><span class="seed"></span>Kineo</div><span class="micro">Your daily movement</span></div>`;
+const brand=()=>`<div class="topline"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><rect x="1" y="1" width="18" height="18" rx="5.5" fill="var(--ks-action)"/><path class="brand-path" d="M5.5 14.5C6.5 10.5 13.5 10 13.5 6" fill="none" stroke="var(--ks-accent)" stroke-width="2.2" stroke-linecap="round"/><circle cx="13.5" cy="6" r="2.1" fill="var(--ks-on)"/></svg></span>Kineo</div><span class="micro">Your daily movement</span></div>`;
 const panel=(html,soft=false)=>`<div class="panel ${soft?'soft':'focal'}">${html}</div>`;
 const notice=(title,text,ico='info')=>`<div class="notice"><div class="notice-head">${icon(ico)}<h3>${title}</h3></div><p>${text}</p></div>`;
 const pill=(text,ico='')=>`<span class="pill">${ico?icon(ico):''}${text}</span>`;
@@ -955,14 +1005,14 @@ const check=t=>`<div class="checkline">${icon('check')}<span>${t}</span></div>`;
 const media=(label='Neck mobility',kind='neck')=>'<figure class="media diagram">'+movementStageSvg(kind,label)+'<figcaption class="media-review"><span class="review-dot" aria-hidden="true"></span>Sample media · pending review</figcaption></figure>';
 const week=()=>'<ol class="week" aria-label="Participation this week, 12–18 October">'+['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'].map((d,i)=>'<li class="day '+(i===0?'done ':'')+(i===1?'now':'')+'" aria-label="'+d+' '+(12+i)+' October'+(i===0?', participated':i===1?', today':'')+'"><span aria-hidden="true">'+d.slice(0,1)+'</span><b aria-hidden="true">'+(i===0?icon('check'):12+i)+'</b></li>').join('')+'</ol>';
 const rhythm=()=>'<section class="rhythm" aria-label="This week">'+section('Your rhythm','<button type="button" class="textlink" data-go="history">View history</button>')+week()+'<p class="small">1 of 3 days this week. No streak to protect.</p></section>';
-const focusRow=()=>'<div class="focus-summary">'+areaEmblemSvg('neck')+'<div><span class="small">Your focus areas</span><p>Neck · Upper & mid back</p></div><button type="button" class="textlink" data-go="change-areas">Edit</button></div>';
+const focusRow=()=>'<div class="focus-summary">'+areaEmblemSvg('dual')+'<div><span class="small meta">Your focus areas</span><p>Neck · Upper & mid back</p></div><button type="button" class="textlink" data-go="change-areas">Edit</button></div>';
 const section=(t,extra='')=>`<div class="sectiontitle"><h3>${t}</h3>${extra}</div>`;
 const nav=active=>`<nav class="tabs" aria-label="Primary" data-active-index="${active==='history'?1:active==='you'?2:0}" style="--tab-index:${active==='history'?1:active==='you'?2:0}"><span class="tab-lens" aria-hidden="true"></span>${[['today','sun','Today'],['history','chart-no-axes-column','History'],['you','user-round','You']].map(([id,ic,label])=>`<button type="button" class="${id===active?'active':''}" ${id===active?'aria-current="page"':''} data-go="${id}">${icon(ic)}${label}</button>`).join('')}</nav>`;
 const hero=(title,sub,cta,to)=>'<section class="hero">'+heroContourSvg()+'<div class="hero-content"><h2>'+title+'</h2><p>'+sub+'</p>'+button(cta,to)+'</div></section>';
 const planFocal=(level,title,reason,meta)=>'<section class="plan-focal" aria-label="Recommended plan"><span class="plan-level">'+level+'</span><h1>'+title+'</h1><div class="plan-reason"><h2>Why this plan today</h2><p>'+reason+'</p></div><p class="plan-meta">'+meta+'</p></section>';
 const movements=(length='quick')=>{const sequence=length==='standard'?[['Neck mobility','2 min'],['A moment to settle','30 sec'],['Upper-back mobility','2 min'],['A moment to settle','30 sec'],['Neck mobility','2 min'],['A moment to settle','30 sec'],['Upper-back mobility','2 min 30 sec']]:[['Neck mobility','1 min'],['A moment to settle','15 sec'],['Upper-back mobility','2 min'],['A moment to settle','15 sec'],['Neck mobility','90 sec']];return '<ol class="movement-sequence">'+sequence.map(([name,time],i)=>'<li class="sequence-step"><span class="sequence-number" aria-hidden="true">'+(i+1)+'</span><div><strong>'+name+'</strong><small>'+time+(name==='A moment to settle'?' · transition':' · sample movement')+'</small></div>'+(name==='A moment to settle'?'':'<button type="button" class="textlink" data-go="preview" aria-label="Preview '+name+'">Preview</button>')+'</li>').join('')+'</ol>';};
 const planLengths={plan:'quick',standard:'standard',balanced:'quick'};
-const planScreen=(id,fixture={})=>{const level=id==='plan'?'Gentle':'Balanced',length=planLengths[id],long=length==='standard';return top('ready','Your plan')+planFocal(level,fixture.title||(level==='Gentle'?'Keep it gentle.':'A steady starting point.'),fixture.reason||(level==='Gentle'?'You described limited movement in your neck. Your check-in supports a Gentle option.':'Your neck check-in supports a Balanced option today.'),(long?'10 min · 7':'5 min · 5')+' guided steps')+'<section class="duration-choice" aria-label="Routine duration"><div class="seg" data-active-index="'+(length==='standard'?1:0)+'" role="group" aria-label="Choose a duration">'+['quick','standard'].map(v=>'<button type="button" class="'+(v===length?'active':'')+'" aria-pressed="'+(v===length)+'" data-plan-length="'+v+'" data-plan-id="'+id+'">'+(v==='quick'?'Quick · 5 min':'Standard · 10 min')+'</button>').join('')+'</div><p class="small seg-note">Same level, different length</p></section><details class="sequence-disclosure" open><summary>Your sequence <span>'+(long?'7':'5')+' steps</span></summary>'+movements(length)+'</details>'+(level==='Balanced'?button('Choose Gentle instead','plan','quiet'):'')+'<button type="button" class="btn" data-go="player" data-plan-start="'+id+'">'+icon('play')+'Begin routine</button>'+sampleNote;};
+const planScreen=(id,fixture={})=>{const level=id==='plan'?'Gentle':'Balanced',length=planLengths[id],long=length==='standard';return top('ready','Your plan')+planFocal(level,fixture.title||(level==='Gentle'?'Keep it gentle.':'A steady starting point.'),fixture.reason||(level==='Gentle'?'You described limited movement in your neck. Your check-in supports a Gentle option.':'Your neck check-in supports a Balanced option today.'),(long?'10 min · 7':'5 min · 5')+' guided steps')+'<section class="duration-choice" aria-label="Routine duration"><div class="seg" data-active-index="'+(length==='standard'?1:0)+'" role="group" aria-label="Choose a duration">'+['quick','standard'].map(v=>'<button type="button" class="'+(v===length?'active':'')+'" aria-pressed="'+(v===length)+'" data-plan-length="'+v+'" data-plan-id="'+id+'">'+(v==='quick'?'Quick · 5 min':'Standard · 10 min')+'</button>').join('')+'</div><p class="small seg-note">Same level, different length</p></section><details class="sequence-disclosure" open><summary><strong>Your sequence</strong> <span>'+(long?'7':'5')+' steps</span></summary>'+movements(length)+'</details>'+(level==='Balanced'?button('Choose Gentle instead','plan','quiet'):'')+'<button type="button" class="btn" data-go="player" data-plan-start="'+id+'">'+icon('play')+'Begin routine</button>'+sampleNote;};
 const routineSample={level:'Gentle',steps:5};
 const routineControls=(next=false,complete=false)=>complete?'<div class="routine-controls" role="group" aria-label="Completed movement options">'+button('Repeat step','player','secondary').replace('data-go="player"','data-go="player" data-repeat-step="" aria-label="Repeat step"')+button('Alternative','alternative','secondary')+button('Pause','paused','secondary').replace('data-go="paused"','data-go="paused" aria-label="Pause routine"')+'</div>':'<div class="routine-controls" role="group" aria-label="Movement options">'+button('Alternative','alternative','secondary')+button('Skip',next?'player-back':'skip','secondary')+button('Pause','paused','secondary')+'</div>';
 const activeRoutineScreens=new Set(['player','player-done','transition','player-back','last-step','alternative-active']);
@@ -1039,11 +1089,11 @@ add('feedback-back','06 · Feedback & completion','Upper-back feedback',top('fee
 add('saved','06 · Feedback & completion','Routine saved',brand()+mark('check')+headEditorial('Routine saved','A little time.<br>Well considered.','Your session is now in your history.')+panel(`<div class="spread"><h3>Gentle · Quick</h3>${pill('Saved')}</div><p>Neck + upper & mid back</p><div class="divider"></div><div class="spread"><span class="small">Today’s participation</span><b>Recorded</b></div>`)+button('Done','today-done')+button('Start another check-in','checkin','quiet'));
 add('saving','06 · Feedback & completion','Saving state',brand()+headEditorial('Finishing up','Saving your<br>routine…','Keep this screen open while we confirm it’s saved.')+`<div role="status" aria-live="polite"><span class="sr-only">Saving your routine.</span>`+panel(`<div class="skeleton" style="width:70%"></div><div class="skeleton"></div><div class="skeleton" style="width:50%"></div>`,true)+`</div><button class="btn" disabled>Saving…</button><div class="fine">This is not a success confirmation yet.</div>`);
 add('save-error','06 · Feedback & completion','Save failure',brand()+mark('cloud-off')+headNotice('Not saved yet','We couldn’t<br>confirm the save.','Your routine is not marked as saved. Try again when your connection is available.')+notice('Local copy preserved on this device','Retry now or return to Today while Kineo keeps this session ready to save.','cloud-off')+button('Try saving again','saved')+button('Get support','support','quiet'));
-add('history','07 · History','History overview',headEditorial('','History')+'<section class="consistency" aria-label="This week"><p><strong>1 of 3 days this week</strong></p><p class="small">Completed routines, pauses, and stops count equally.</p><p class="fine">Pause choices count when eligible.</p></section><section class="history-timeline" aria-label="Dated history"><h2 class="history-group"><time datetime="2026-10-13">Today, 13 October</time></h2><article class="history-entry"><div class="event-time">9:41</div><div><h3>Gentle routine completed</h3><p>Quick · Neck and upper & mid back</p><button type="button" class="textlink" data-go="session">View session</button></div></article><article class="history-entry"><div class="event-time">9:35</div><div><h3>Neck check-in</h3><p>Better than usual · Limited movement</p><button type="button" class="textlink" data-go="area-history">View area history</button></div></article><h2 class="history-group"><time datetime="2026-10-12">Yesterday, 12 October</time></h2><article class="history-entry"><div class="event-time">18:12</div><div><h3>Chose to stop early</h3><p>Balanced · Quick</p><p class="small">No after-routine response</p></div></article></section><p class="fine tail">Events appear together as history. Kineo does not claim one caused another.</p>'+areaBrowseGrid(),'history');
+add('history','07 · History','History overview',headEditorial('','History')+'<section class="consistency rhythm-summary" aria-label="This week"><p><strong>1 of 3 days this week</strong></p><p class="small">Completed routines, eligible pauses, and stops count equally.</p></section><section class="history-timeline" aria-label="Dated history"><h2 class="history-group"><time datetime="2026-10-13">Today, 13 October</time></h2><article class="history-entry"><div class="event-time">9:41</div><div><h3>Gentle routine completed</h3><p>Quick · Neck and upper & mid back</p><button type="button" class="textlink" data-go="session">View session</button></div></article><article class="history-entry"><div class="event-time">9:35</div><div><h3>Neck check-in</h3><p>Better than usual · Limited movement</p><button type="button" class="textlink" data-go="area-history">View area history</button></div></article><h2 class="history-group"><time datetime="2026-10-12">Yesterday, 12 October</time></h2><article class="history-entry"><div class="event-time">18:12</div><div><h3>Chose to stop early</h3><p>Balanced · Quick</p><p class="small">No after-routine response</p></div></article></section><p class="fine tail">Events appear together as history. Kineo does not claim one caused another.</p>'+areaBrowseGrid(),'history');
 add('area-history','07 · History','Neck history',areaHistoryScreen('Neck'),'history');
 add('back-history','07 · History','Upper-back history',areaHistoryScreen('Upper & mid back'),'history');
 add('session','07 · History','Session detail',top('history','Today · 9:41')+headEditorial('Session record','Gentle.<br>At your pace.')+`<div class="keyline">${pill('Quick')}${pill('Completed','check')}</div>`+panel(`<span class="plan-level">Included areas</span><h3>Neck + upper & mid back</h3><p>Routine and response are saved separately.</p>`,true)+section('Step record')+row('Neck mobility','Completed','','check')+row('Upper-back mobility','Completed','','check')+row('Final neck movement','Completed','','check')+section('Your responses')+row('Neck','Better','','message-circle')+row('Upper & mid back','About the same','','message-circle')+`<div class="fine">Illustrative completed session. An ended-early session retains its actual unfinished and skipped steps.</div>`,'history');
-add('empty-history','07 · History','Empty history',brand()+headEditorial('Your history','Start with<br>one check-in.')+mark('notebook-pen')+`<p>Your choices will appear here after you take part. There’s no score to catch up with.</p>`+panel(`<h3>What you’ll see</h3>`+check('Check-ins by area')+check('Completed routines and intentional stops')+check('Optional after-routine responses'),true)+button('Go to Today','today'),'history');
+add('empty-history','07 · History','Empty history',brand()+headEditorial('Your history','Start with<br>one check-in.')+mark('notebook-pen')+`<p>Your choices will appear here after you take part. There’s no score to catch up with.</p>`+'<section class="consistency rhythm-summary" aria-label="How participation is counted"><p class="small">Completed routines, eligible pauses, and stops count equally.</p></section>'+panel(`<h3>What you’ll see</h3>`+check('Check-ins by area')+check('Completed routines and intentional stops')+check('Optional after-routine responses'),true)+button('Go to Today','today'),'history');
 add('you','08 · You & preferences','You overview',brand()+headEditorial('Your space','Make it<br>work for you.')+section('Your routine')+row('Focus areas','Neck + upper & mid back','change-areas','area')+row('Weekly intention','3 days','edit-goal','calendar-days')+section('Preferences')+row('Appearance','Use device setting','appearance','sun-moon')+row('Reminders','Off','reminders','bell')+section('Account & data')+row('Account security','Signed in with email','security','lock-keyhole')+row('Privacy & your data','Export, reset, or delete','data','shield-check')+section('About Kineo')+row('Safety & support','','support','circle-help')+row('About this guidance','Content and app information','content-info','badge-info'),'you');
 add('change-areas','08 · You & preferences','Change areas',top('you')+headQuestion('Your routine','Choose your<br>focus areas.','One main area and an optional second area.')+areaSelectionList()+notice('History stays with its area','Changing your areas does not erase history or remove a current safety restriction.','history')+'<button type="button" class="btn" data-save-areas data-go="you">Save areas</button>');
 add('edit-goal','08 · You & preferences','Edit weekly intention',top('you')+headQuestion('Your rhythm','An intention<br>you can adjust.')+answerList('edit-goal','Adjust weekly intention',[['2 days a week','A little space to begin','you'],['3 days a week','Room for movement and rest','you'],['4 days a week','A more regular check-in','you']],'Save intention')+'<p class="question-tail"><strong>No broken streaks.</strong> Rest and intentional stops can be part of participating.</p>');
@@ -1091,7 +1141,7 @@ function stressMarkup(s,fallback){
  if(activeRoutineScreens.has(s.id))return routineScreen(s.id,{title:f.context});
  if(s.id==='checkin')return top('today')+headQuestion(f.area,1,2,f.question,'Choose the closest answer for this area, including when your experience is mixed.')+answerList('checkin','How does your neck compare with its usual pattern?',[['Better','Feels easier than your usual recurring pattern','movement'],['Similar','About your usual recurring pattern right now','movement'],['Worse','Feels worse than your usual recurring pattern','safety-check']])+button('Why we ask','checkin-help','quiet');
  if(['today','ready'].includes(s.id))return headEditorial('Tuesday, 13 October',s.id==='today'?'Start with how you feel.':'A little space to move.',f.context)+hero(s.id==='today'?'A few minutes for yourself.':'Your gentle 5-minute plan.',f.reason,s.id==='today'?'Check in':'Review your plan',s.id==='today'?'checkin':'plan')+rhythm()+focusRow();
- if(s.id==='history')return headEditorial('', 'History',f.context)+'<section class="consistency"><p><strong>1 of 3 days this week</strong></p><p>Completed routines, eligible pauses, and stops count equally.</p></section><section class="history-timeline" aria-label="Dated history"><h2>Today, 13 October</h2>'+historyEntry('9:41','Gentle routine completed',f.context,'Afterward: No response')+historyEntry('9:35','Neck check-in','Better than usual · Limited movement','','area-history','View area history')+'</section><p class="fine">Events appear together as history. Kineo does not claim one caused another.</p>';
+ if(s.id==='history')return headEditorial('', 'History',f.context)+'<section class="consistency rhythm-summary"><p><strong>1 of 3 days this week</strong></p><p>Completed routines, eligible pauses, and stops count equally.</p></section><section class="history-timeline" aria-label="Dated history"><h2>Today, 13 October</h2>'+historyEntry('9:41','Gentle routine completed',f.context,'Afterward: No response')+historyEntry('9:35','Neck check-in','Better than usual · Limited movement','','area-history','View area history')+'</section><p class="fine">Events appear together as history. Kineo does not claim one caused another.</p>';
  return fallback;
 }
 function applyTextStress(){
@@ -1247,7 +1297,7 @@ function mountLiveTimer(saved=null){
   if(!effectiveReduced()||seconds!==lastReducedSecond||state.complete){
    arc.setAttribute('stroke-dashoffset',String(100*(1-p)));
    const angle=(135+270*p)*Math.PI/180;node.setAttribute('cx',String(60+Math.cos(angle)*45));node.setAttribute('cy',String(56+Math.sin(angle)*45));
-   const currentTick=Math.floor(p*27);if(currentTick!==lastTick){ticks.forEach((tick,i)=>tick.setAttribute('opacity',i<=currentTick?'.85':'.3'));lastTick=currentTick;}lastReducedSecond=seconds;
+   const currentTick=Math.floor(p*Math.max(0,ticks.length-1));if(currentTick!==lastTick){ticks.forEach((tick,i)=>tick.setAttribute('opacity',i<=currentTick?'1':'.85'));lastTick=currentTick;}lastReducedSecond=seconds;
   }
   const text=formatTimer(state.remaining),readoutChanged=text!==readout;if(readoutChanged){label.textContent=text;readout=text;}
   const caption=state.complete?'Step complete':state.paused?'Paused · resume when ready':'In progress · '+(state.total/60)+' min step';
@@ -1307,7 +1357,7 @@ function phone(s){
  let actions='';
  if(pinnedActionScreens.has(s.id)){
   const primary=html.match(/<button type="button" class="btn ?"[\s\S]*?<\/button>/);if(primary){html=html.replace(primary[0],'');actions+=primary[0];}
-  const safety=html.match(/<button type="button" class="btn quiet" data-go="stop">[\s\S]*?<\/button>/);if(safety){html=html.replace(safety[0],'');actions+=safety[0];}
+  const safety=html.match(/<button type="button" class="btn quiet(?: [^"]*)?" data-go="stop">[\s\S]*?<\/button>/);if(safety){html=html.replace(safety[0],'');actions+=safety[0];}
  }
  const actionLabel=s.id==='change-areas'?'Focus area actions':'Routine actions';
  const actionMarkup=actions?`<div class="action-zone" role="group" aria-label="${actionLabel}">${actions}</div>`:'';

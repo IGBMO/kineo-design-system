@@ -27,7 +27,7 @@
 #kineo-studio .content { min-width: 0; }
 #kineo-studio .topline, #kineo-studio .spread, #kineo-studio .sectiontitle { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 #kineo-studio .brand { font-weight: 650; font-size: 22px; display: flex; align-items: center; gap: 8px; }
-#kineo-studio .seed { width: 8px; height: 16px; border-radius: 12px 4px; transform: rotate(28deg); display: inline-block; }
+
 #kineo-studio h2 { font-weight: 600; margin: 0 0 12px; }
 #kineo-studio h3 { font-weight: 600; margin: 0 0 4px; }
 #kineo-studio p { margin: 0 0 16px; }
@@ -136,6 +136,9 @@
   --ks-link: light-dark(#235C4B, #A9C9B7);
   --ks-tab-active: light-dark(#1D463B, #DCE9DC);
   --ks-selection: light-dark(#1D463B, #C7F36A);
+  --ks-select-edge: var(--ks-selection);
+  --ks-danger: var(--ks-safety);
+  --ks-font-display: var(--kineo-font-product);
   --ks-selected-surface: light-dark(var(--ks-surface), #263E33);
   --ks-selected-highlight: light-dark(rgba(255,255,255,.9), rgba(255,255,255,.18));
   --ks-warn: light-dark(#FFF1DE, #342619);
@@ -187,7 +190,7 @@
 #kineo-studio .small, #kineo-studio .fine { font-size: .8125rem; line-height: 1.5; }
 #kineo-studio .fine { margin-block-start: 12px; }
 #kineo-studio .brand { letter-spacing: -.02em; }
-#kineo-studio .seed { background: var(--ks-action); }
+
 #kineo-studio .btn { min-height: 52px; padding: 12px 16px; border-radius: 16px; background: var(--ks-action); color: var(--ks-on); font-size: 1rem; line-height: 1.25; margin-block-start: 12px; }
 #kineo-studio .btn.secondary { background: transparent; border: 1px solid var(--ks-line); color: var(--ks-ink); }
 #kineo-studio .btn.quiet { min-height: 48px; background: transparent; color: var(--ks-link); }
@@ -299,9 +302,10 @@
 #kineo-studio .row > .area-emblem { width: 40px; height: 40px; flex: 0 0 40px; }
 #kineo-studio .area-choice { min-height: 80px; gap: 16px; }
 #kineo-studio .media { height: 224px; min-height: 224px; flex-shrink: 0; padding: 0; background: var(--ks-soft); color: var(--ks-ink); }
-#kineo-studio .media .movement-stage { width: 100%; height: 224px; }
-/* Pass 5M: quiet provenance, with opaque muted text to retain AA contrast. */
-#kineo-studio .media-review { position: absolute; inset-inline-end: 14px; inset-inline-start: auto; bottom: 8px; display: inline-flex; align-items: center; gap: 5px; max-width: calc(100% - 28px); padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; color: var(--ks-muted); font-size: 11px; line-height: 1.2; font-weight: 500; opacity: 1; pointer-events: none; }
+#kineo-studio .media.diagram { overflow: hidden; padding-block-end: 26px; }
+#kineo-studio .media .movement-stage { width: 100%; height: 100%; min-height: 0; flex-shrink: 1; }
+/* Pass 5O: an opaque architectural footer, outside the SVG image bounds. */
+#kineo-studio .media-review { position: absolute; inset-inline: 0; bottom: 0; height: 26px; display: flex; align-items: center; justify-content: space-between; gap: 8px; max-width: none; padding: 0 14px; border: 0; border-top: 1px solid color-mix(in srgb, var(--ks-line) 55%, transparent); border-radius: 0; background-color: var(--ks-soft); box-shadow: none; color: var(--ks-muted); font-size: .6875rem; line-height: 1.2; font-weight: 500; opacity: 1; pointer-events: none; }
 #kineo-studio .review-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--ks-muted); opacity: .7; flex-shrink: 0; }
 #kineo-studio .timer-instrument { width: 100%; height: 144px; margin: 0 auto 8px; }
 #kineo-studio .hero { isolation: isolate; }
@@ -412,6 +416,7 @@
   --ks-link: light-dark(#234E37, #BAD1B9);
   --ks-tab-active: light-dark(#142A21, #F1F6EB);
   --ks-art-fill: light-dark(#6A9276, #729878);
+  --ks-font-display: "Avenir Next", "Futura", "Plus Jakarta Sans", -apple-system, sans-serif;
 }
 #kineo-studio[data-variant="sculptural"] .phone h1 { font-size: 38px; line-height: 1.06; letter-spacing: -.045em; font-weight: 750; }
 #kineo-studio[data-variant="sculptural"] .phone h2 { font-size: 28px; line-height: 1.12; letter-spacing: -.03em; font-weight: 700; }
@@ -618,17 +623,17 @@
 #kineo-studio .phone .area-selection input:checked ~ .checkbox-ring::after { transform: rotate(-45deg) scale(1); opacity: 1; }
 #kineo-studio .phone .radio-choice:has(input:focus-visible) { outline: 3px solid var(--ks-ink); outline-offset: 4px; transition: none; }
 #kineo-studio .phone .duration-choice .seg { position: relative; isolation: isolate; gap: 0; }
-#kineo-studio .phone .duration-choice .seg::before { content: ''; position: absolute; inline-size: calc(50% - 4px); inset-block: 4px; inset-inline-start: 4px; border-radius: 999px; background: var(--ks-selected-surface); border: 2px solid var(--ks-selection); box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); z-index: 0; pointer-events: none; transform: translate3d(0%, 0, 0); }
+#kineo-studio .phone .duration-choice .seg::before { content: ''; position: absolute; inline-size: calc(50% - 4px); inset-block: 4px; inset-inline-start: 4px; border-radius: 999px; background: var(--ks-selected-surface); border: 2px solid var(--ks-select-edge); box-shadow: var(--ks-shadow-sm); z-index: 0; pointer-events: none; transform: translate3d(0%, 0, 0); }
 #kineo-studio .phone .duration-choice .seg[data-active-index="1"]::before { transform: translate3d(100%, 0, 0); }
 #kineo-studio .phone .duration-choice .seg[data-active-index="1"]:dir(rtl)::before { transform: translate3d(-100%, 0, 0); }
 #kineo-studio[data-variant] .phone .duration-choice .seg button { position: relative; z-index: 1; background: transparent; box-shadow: none; border: 0; font-weight: 500; color: var(--ks-muted); }
 #kineo-studio[data-variant] .phone .duration-choice .seg button.active { font-weight: 700; color: var(--ks-ink); }
-#kineo-studio[data-variant="tactile"] .phone .duration-choice .seg::before { box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); }
-#kineo-studio[data-variant="editorial"] .phone .duration-choice .seg::before { --ks-selected-surface: light-dark(var(--ks-surface), #2A362D); border-radius: 4px; box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); }
-#kineo-studio[data-variant="sculptural"] .phone .duration-choice .seg::before { border-radius: 999px; box-shadow: var(--ks-shadow-sm), inset 0 1px 0 var(--ks-selected-highlight); }
-#kineo-studio[data-appearance="dark"] .phone .duration-choice .seg::before { box-shadow: 0 2px 8px rgba(0,0,0,.36), inset 0 1px 0 rgba(255,255,255,.18); }
+#kineo-studio[data-variant="tactile"] .phone .duration-choice .seg::before { box-shadow: var(--ks-shadow-sm); }
+#kineo-studio[data-variant="editorial"] .phone .duration-choice .seg::before { --ks-selected-surface: light-dark(var(--ks-surface), #2A362D); border-radius: 4px; box-shadow: var(--ks-shadow-sm); }
+#kineo-studio[data-variant="sculptural"] .phone .duration-choice .seg::before { border-radius: 999px; box-shadow: var(--ks-shadow-sm); }
+#kineo-studio[data-appearance="dark"] .phone .duration-choice .seg::before { box-shadow: none; }
 @media (prefers-color-scheme: dark) {
-  #kineo-studio[data-appearance="system"] .phone .duration-choice .seg::before { box-shadow: 0 2px 8px rgba(0,0,0,.36), inset 0 1px 0 rgba(255,255,255,.18); }
+  #kineo-studio[data-appearance="system"] .phone .duration-choice .seg::before { box-shadow: none; }
 }
 #kineo-studio .phone .flow-progress { position: relative; block-size: 4px; margin-block: 0 16px; border-radius: 999px; background: var(--ks-soft); overflow: hidden; contain: layout paint; }
 #kineo-studio .phone .flow-progress-fill { position: absolute; inset-block: 0; inset-inline-start: 0; border-radius: inherit; background: var(--ks-ink); }
@@ -757,15 +762,15 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) .head-editorial h1 { font-size: 2rem; font-weight: 700; line-height: 1.12; letter-spacing: -.025em; }
 #kineo-studio .phone .hero h2 { font-size: 1.375rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
 #kineo-studio[data-variant="tactile"] .phone .hero h2 { font-size: 1.375rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
-#kineo-studio[data-variant="editorial"] .phone .hero h2 { font-size: 1.625rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
+#kineo-studio[data-variant="editorial"] .phone .hero h2 { font-size: 1.28125rem; line-height: 1.24; font-weight: 600; margin: 10px 0 8px; max-width: 24ch; }
 #kineo-studio[data-variant="sculptural"] .phone .hero h2 { font-size: 1.375rem; line-height: 1.22; font-weight: 620; margin: 10px 0 8px; max-width: 22ch; }
-/* Lower routine console: free space sits before its controls, never between them and the footer.
-   Large text keeps the existing normal-flow layout, and smaller viewports remain scrollable. */
+/* Routine layout: cohesive pacing console with remaining space below its controls.
+   Large text keeps normal flow; smaller viewports remain scrollable. */
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content { display: flex; flex-direction: column; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content > * { flex-shrink: 0; }
 /* Pass 5M: the instrument, caption and secondary actions form one pacing console. */
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media.diagram { height: 224px; min-height: 224px; margin-block: 6px 14px; }
-#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media .movement-stage { height: 224px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media .movement-stage { height: 100%; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .pacing-state { margin-block: 6px 0; gap: 6px; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) :is(.timer-instrument,.timer-preview-dial) { width: 144px; height: 144px; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .routine-caption { margin-block: 4px 0; }
@@ -776,7 +781,7 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio .phone :is(.focus-summary,.rhythm,.sequence-step) .textlink { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 4px 12px; border-radius: 999px; background: var(--ks-soft); color: var(--ks-ink); font-size: .78125rem; font-weight: 600; text-decoration: none; }
 #kineo-studio[data-stress="large-text"] .phone :is(.focus-summary,.rhythm,.sequence-step) .textlink { min-height: 60px; font-size: 1rem; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .plan-focal h1 { font-size: 1.625rem; }
-#kineo-studio .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { background: var(--ks-surface); border: 1px solid color-mix(in srgb, var(--ks-line) 65%, transparent); border-radius: 20px; padding: 16px; margin-block-start: 14px; }
+#kineo-studio .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { background: var(--ks-surface); border: 1px solid color-mix(in srgb, var(--ks-line) 65%, transparent); border-radius: 20px; padding: 18px 16px; margin-block-start: 18px; }
 #kineo-studio[data-variant="editorial"] .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { border-radius: 8px; background: var(--ks-soft); }
 
 #kineo-studio .phone.screen-history .head-editorial { margin-block-end: 10px; }
@@ -838,6 +843,34 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio[data-variant="sculptural"] .phone .media.diagram { background: light-dark(#F7FAF4,#14221B); border: 1.5px solid light-dark(rgba(16,36,27,.15),rgba(244,247,240,.14)); box-shadow: 0 8px 20px light-dark(rgba(16,36,27,.05),rgba(0,0,0,.28)); }
 #kineo-studio[data-variant="sculptural"] .phone .routine-controls .btn { background: light-dark(#F7FAF4,#14221B); border: 1.5px solid light-dark(rgba(16,36,27,.16),rgba(244,247,240,.16)); }
 
+/* Pass 5O: geometric Sculptural identity and authored instrumentation. */
+#kineo-studio .phone .brand-mark { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; flex: 0 0 18px; background: transparent; transform: none; }
+#kineo-studio .phone .brand-mark svg { display: block; width: 18px; height: 18px; }
+/* Accent and action coincide in Dark; use on-action ink to preserve the path. */
+#kineo-studio .phone .brand-mark .brand-path { stroke: light-dark(var(--ks-accent),var(--ks-on)); }
+#kineo-studio[data-variant="sculptural"] .phone h1 { font-family: var(--ks-font-display); font-weight: 600; letter-spacing: -.035em; }
+#kineo-studio[data-variant="sculptural"] .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) .head-editorial h1 { font-family: var(--ks-font-display); font-weight: 600; letter-spacing: -.035em; }
+#kineo-studio[data-variant="sculptural"] .phone :is(.rhythm h2,.rhythm h3,.history-browse h2,.area-browse h2,.sequence-disclosure summary strong,.focus-summary .meta) { font-family: var(--kineo-font-product); font-size: .71875rem; line-height: 1.35; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+#kineo-studio[data-variant="sculptural"] .phone .hero { border-radius: 30px 10px 30px 10px; }
+#kineo-studio[data-variant="sculptural"] .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { border-radius: 22px 8px 22px 8px; border-inline-start: 3px solid var(--ks-action); }
+#kineo-studio[data-variant="sculptural"] .phone :is(.rhythm-summary,.plan-focal) { border-radius: 26px 8px 26px 8px; }
+#kineo-studio .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) .hero { margin-block-start: 6px; }
+#kineo-studio .phone .rhythm-summary { padding: 12px 16px; margin-block: 8px 16px; border-radius: 16px; background: var(--ks-soft); }
+#kineo-studio .phone.screen-history .consistency.rhythm-summary { padding: 12px 16px; margin-block: 8px; }
+#kineo-studio[data-variant="editorial"] .phone .rhythm-summary { border-radius: 8px; }
+#kineo-studio .phone .head-routine .routine-context { display: flex; flex-wrap: wrap; align-items: center; gap: 0; }
+#kineo-studio .phone .routine-context span + span::before { content: "·"; margin-inline: 7px; color: var(--ks-muted); font-weight: 600; }
+#kineo-studio .phone .timer-track { stroke: light-dark(rgba(20,42,33,.16),rgba(236,243,238,.24)); stroke-width: 7.5; }
+/* The feather lives on the existing 32px scroll-edge host, outside the footer's
+   scrolling overflow box. No clipped negative-position footer pseudo-element. */
+#kineo-studio .phone .gradient-blur.bottom::before { background: linear-gradient(180deg, rgba(0,0,0,0) 0%, color-mix(in srgb, var(--ks-bg) 42%, transparent) 48%, color-mix(in srgb, var(--ks-bg) 88%, transparent) 82%, var(--ks-bg) 100%); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); pointer-events: none; }
+#kineo-studio[data-variant] .phone .btn.safety-exit { color: var(--ks-danger); font-size: .875rem; font-weight: 560; background: light-dark(#FDF5F2,rgba(242,184,162,.08)); border: 1px solid light-dark(rgba(161,58,34,.28),rgba(242,184,162,.32)); }
+#kineo-studio[data-stress="large-text"] .phone .media.diagram { height: auto; padding-block-end: 0; }
+#kineo-studio[data-stress="large-text"] .phone .media.diagram > .movement-stage { height: 198px; min-height: 198px; flex: 0 0 auto; }
+#kineo-studio[data-stress="large-text"] .phone .media-review { position: static; width: 100%; height: auto; min-height: 52px; padding-block: 8px; flex-shrink: 0; }
+@media (prefers-reduced-transparency: reduce) {
+ #kineo-studio .phone .gradient-blur.bottom::before { background: var(--ks-bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
 @media (forced-colors: active) {
  #kineo-studio .phone :is(button,input,select,summary):focus-visible,
  #kineo-studio .phone .radio-choice:has(input:focus-visible) { outline: 3px solid Highlight; }

@@ -1,0 +1,212 @@
+{
+  "judging": "Two fresh independent still-image reviewers; prior scores and target withheld. Lower whole-dimension total retained, no averaging or upward rounding.",
+  "visualScores": {
+    "identity": 9,
+    "spatial": 9.4,
+    "typography": 9.2,
+    "surfaces": 9.2,
+    "ergonomicsVisiblePresentationOnly": 9.2
+  },
+  "criteria": {
+    "identity": [
+      1.9,
+      1.9,
+      1.6,
+      1.7,
+      1.9
+    ],
+    "spatial": [
+      1.9,
+      1.9,
+      1.9,
+      1.8,
+      1.9
+    ],
+    "typography": [
+      2,
+      1.9,
+      1.9,
+      1.9,
+      1.5
+    ],
+    "surfaces": [
+      1.9,
+      1.9,
+      1.9,
+      1.9,
+      1.6
+    ],
+    "ergonomicsVisiblePresentationOnly": [
+      1.9,
+      1.9,
+      1.5,
+      2,
+      1.9
+    ]
+  },
+  "judgeA": {
+    "report": "kineo-pass5p-blind-review-a.md",
+    "criteria": {
+      "identity": [
+        1.9,
+        2,
+        1.6,
+        1.9,
+        1.9
+      ],
+      "spatial": [
+        1.9,
+        1.9,
+        2,
+        1.9,
+        1.9
+      ],
+      "typography": [
+        2,
+        1.9,
+        1.9,
+        1.9,
+        1.5
+      ],
+      "surfaces": [
+        1.9,
+        1.9,
+        1.9,
+        1.9,
+        1.8
+      ],
+      "ergonomicsVisiblePresentationOnly": [
+        1.9,
+        1.9,
+        1.5,
+        2,
+        1.9
+      ]
+    },
+    "totals": {
+      "identity": 9.3,
+      "spatial": 9.6,
+      "typography": 9.2,
+      "surfaces": 9.4,
+      "ergonomicsVisiblePresentationOnly": 9.2
+    }
+  },
+  "judgeB": {
+    "report": "kineo-pass5p-blind-review-b.md",
+    "criteria": {
+      "identity": [
+        1.9,
+        1.9,
+        1.6,
+        1.7,
+        1.9
+      ],
+      "spatial": [
+        1.9,
+        1.9,
+        1.9,
+        1.8,
+        1.9
+      ],
+      "typography": [
+        1.9,
+        1.6,
+        1.9,
+        1.9,
+        1.9
+      ],
+      "surfaces": [
+        1.9,
+        1.9,
+        1.9,
+        1.9,
+        1.6
+      ],
+      "ergonomicsVisiblePresentationOnly": [
+        1.9,
+        1.9,
+        1.6,
+        1.9,
+        1.9
+      ]
+    },
+    "totals": {
+      "identity": 9,
+      "spatial": 9.4,
+      "typography": 9.2,
+      "surfaces": 9.2,
+      "ergonomicsVisiblePresentationOnly": 9.2
+    }
+  },
+  "standingTargetPerDimension": 9.2,
+  "targetReached": false,
+  "remainingFindings": [
+    {
+      "id": "A1",
+      "severity": "important",
+      "screen": "38 Upper-back movement",
+      "direction": "Tactile/main",
+      "theme": "Dark",
+      "observation": "The in-progress guidance reads “Take your time. Continue when you’re ready.” The bottom action reads “Continue when timer ends” and is visibly disabled. Those two statements describe different availability conditions.",
+      "why": "The user should be able to trust the instruction immediately above the controls.",
+      "fix": "For this in-progress state replace the guidance with “Take your time. You can pause whenever you need.” Keep the current timer-end CTA label, and reserve “Continue when you’re ready” for the complete state.",
+      "scope": "Visible copy/state presentation only; no assertion about implemented timer behavior."
+    },
+    {
+      "id": "A2",
+      "severity": "polish",
+      "screen": "38 Upper-back movement",
+      "direction": "Tactile/main",
+      "theme": "Dark",
+      "observation": "The two small dark-centered, pale-ringed dots placed symmetrically on the lime shoulder panel read briefly as a second pair of eyes. Combined with the center point, the upper-back highlight can resemble a face.",
+      "why": "It introduces a playful semantic distraction into otherwise calm body-region artwork.",
+      "fix": "Reduce the paired markers to small low-contrast registration ticks or simple non-ringed points, keeping the shoulder silhouette and outward arrows.",
+      "scope": "Optional illustration refinement; body-area semantics remain understandable."
+    },
+    {
+      "id": "A3",
+      "severity": "polish",
+      "screen": "19 Balanced / Standard plan",
+      "direction": "Sculptural/comparison",
+      "theme": "Dark",
+      "observation": "The plan footer treatment in inspection-12 shows a comparatively straight horizontal top boundary across the width, more visible than the softer main Tactile plan fade.",
+      "why": "The abrupt edge makes the fixed action layer read slightly more like a flat band than a graded foreground plane.",
+      "fix": "Feather the topmost roughly 12–16 logical pixels of the footer treatment; preserve the preferred natural step-5 peek and current CTA position.",
+      "scope": "Minor compositing refinement, not a request to remove the scroll affordance."
+    },
+    {
+      "id": "B1",
+      "severity": "important",
+      "screen": "38 Upper-back movement",
+      "theme": "Dark",
+      "direction": "Tactile",
+      "issue": "The helper says “Take your time. Continue when you’re ready.” while the disabled bottom action says “Continue when timer ends.”",
+      "impact": "The screen gives two different conditions for the next action, forcing the user to resolve the contradiction during a movement.",
+      "fix": "Use one explicit condition in both places. With the displayed disabled state, change the helper to “Take your time. Continue when the timer ends.” If readiness is the intended condition, enable and relabel the action accordingly.",
+      "evidence": "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/dark/38 upper back movement dark.png"
+    },
+    {
+      "id": "B2",
+      "severity": "polish",
+      "screen": "38 Upper-back movement",
+      "theme": "Dark",
+      "direction": "Tactile",
+      "issue": "Two black-centered circular landmarks on mirrored lime shoulder lobes create a second face-like shape below the head.",
+      "impact": "The upper-back region has a less immediate anatomical reading than the clean neck and lumbar choice glyphs; the circles compete with the outward movement arrows.",
+      "fix": "Replace the paired circular landmarks with short scapular contour strokes or remove their dark centers, preserving the single highlighted upper-back silhouette and outward arrows.",
+      "evidence": "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/dark/38 upper back movement dark.png"
+    },
+    {
+      "id": "B3",
+      "severity": "polish",
+      "screen": "36 Movement timer complete and 38 Upper-back movement",
+      "theme": "Light and Dark",
+      "direction": "Tactile; also visible in comparison movement screens",
+      "issue": "The media caption strip places a lone bullet at its far left and “Sample media · pending review” at the far right, leaving the status mark visually detached.",
+      "impact": "It reads as a stray pagination or status mark rather than part of a deliberate caption, slightly weakening an otherwise clean illustration panel.",
+      "fix": "Place the bullet directly before the caption with an approximately 6px logical gap, or remove it and keep the caption alignment.",
+      "evidence": "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/light/36 movement timer complete light.png"
+    }
+  ],
+  "scoreLimit": "Still-image craft and visible ergonomics only. Motion, real-device ergonomics, assistive technology and clinical content validity remain unscored."
+}
