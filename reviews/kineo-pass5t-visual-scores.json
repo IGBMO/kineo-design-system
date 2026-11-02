@@ -1,0 +1,322 @@
+{
+  "judging": "Two fresh blind still-image reviewers; prior scores, target, other reviewer and implementation/audit results withheld. Lower whole-dimension total retained without upward rounding.",
+  "visualScores": {
+    "identity": 8.75,
+    "spatial": 9.4,
+    "typography": 8.7,
+    "surfaces": 9.1,
+    "ergonomicsVisiblePresentationOnly": 9.75
+  },
+  "criteria": {
+    "identity": [
+      2,
+      1.75,
+      1.75,
+      1.5,
+      1.75
+    ],
+    "spatial": [
+      1.9,
+      1.9,
+      1.6,
+      2,
+      2
+    ],
+    "typography": [
+      1.9,
+      1.6,
+      1.9,
+      1.6,
+      1.7
+    ],
+    "surfaces": [
+      1.8,
+      1.9,
+      1.9,
+      1.9,
+      1.6
+    ],
+    "ergonomicsVisiblePresentationOnly": [
+      2,
+      2,
+      1.75,
+      2,
+      2
+    ]
+  },
+  "judgeA": {
+    "report": "kineo-pass5t-blind-review-a.md",
+    "criteria": {
+      "identity": [
+        2,
+        1.75,
+        1.75,
+        1.5,
+        1.75
+      ],
+      "spatial": [
+        2,
+        2,
+        1.5,
+        2,
+        2
+      ],
+      "typography": [
+        2,
+        1.75,
+        2,
+        1.5,
+        1.75
+      ],
+      "surfaces": [
+        2,
+        2,
+        1.75,
+        2,
+        1.5
+      ],
+      "ergonomicsVisiblePresentationOnly": [
+        2,
+        2,
+        1.75,
+        2,
+        2
+      ]
+    },
+    "totals": {
+      "identity": 8.75,
+      "spatial": 9.5,
+      "typography": 9,
+      "surfaces": 9.25,
+      "ergonomicsVisiblePresentationOnly": 9.75
+    },
+    "remainingFindings": [
+      {
+        "id": "A1",
+        "severity": "important",
+        "screens": [
+          "Tactile 36 Light; current 5T bottom row",
+          "Editorial 36 Light (inspection-09)",
+          "Sculptural 36 Light/Dark (inspection-11/12)"
+        ],
+        "finding": "The completion dial places “Done · Your pace” across the lower curved track and its terminal geometry. The full-size Tactile 36 image confirms the lettering occupies the same plane as the arc. This is an obvious compositional collision in an otherwise carefully spaced player. Completion also appears in the pill immediately below, making the small dial caption work unnecessarily hard.",
+        "fix": "Keep 00:00 centered; remove the redundant “Done” from the dial and place “Your pace” on a clear line at least 12 logical px below the lowest arc endpoint. Keep the existing Step complete pill and explanatory sentence. Preserve all safety actions and sample-media provenance."
+      },
+      {
+        "id": "A2",
+        "severity": "polish",
+        "screens": [
+          "Tactile 11 Light full-size",
+          "Tactile 36 Light full-size",
+          "Tactile 38 Dark full-size",
+          "Editorial/Sculptural Today Light full-size"
+        ],
+        "finding": "The illustration family is coherent in palette but less coherent in physical language: the focus-area icons have a rounded full-torso outline, the player neck demonstration uses a broad triangular shoulder silhouette, and the Today card uses an abstract technical path. The welcome diagram has substantially more distinctive construction than the movement illustration. This leaves the bespoke art below the very best consumer-health craft, even accepting that these are truthfully labeled samples.",
+        "fix": "For the eventual approved asset family, share the same shoulder contour, head-to-torso proportion, stroke scale, and highlighted-area shape between the focus icons and player illustrations. Retain the visible sample/pending-review label until approval. Do not imply the current sample illustration demonstrates validated movement instruction."
+      },
+      {
+        "id": "A3",
+        "severity": "polish",
+        "screens": [
+          "Tactile 36 Light",
+          "Tactile 38 Dark",
+          "comparison player 36 across directions"
+        ],
+        "finding": "The player presents a detailed illustration plane, a mechanically detailed dial, a status capsule, an explanatory sentence, a three-button auxiliary row, and the two footer actions. All remain legible, but the dial furniture and repeated state labels create more visual work than the otherwise calm product language. This is most apparent in the completed state, where the ring ticks no longer communicate a changing duration.",
+        "fix": "Simplify the completed dial by reducing tick opacity and retaining only the end marker plus time value; use the existing Step complete capsule as the single explicit completion label. Keep the running dial richer if needed for progression. Do not reduce the visibility of Something feels wrong."
+      }
+    ],
+    "inspected": [
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-01.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-03.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-04.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-06.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-07.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-09.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-11.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-12.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/pass5t-final-before-after.jpg",
+      "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/light/11 focus area light.png",
+      "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/light/36 movement timer complete light.png",
+      "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/dark/38 upper back movement dark.png",
+      "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/light/69 data controls light.png",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/editorial 16 today needs check in light.png",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/sculptural 16 today needs check in light.png"
+    ]
+  },
+  "judgeB": {
+    "report": "kineo-pass5t-blind-review-b.md",
+    "criteria": {
+      "identity": [
+        1.9,
+        1.7,
+        1.9,
+        1.9,
+        1.9
+      ],
+      "spatial": [
+        1.9,
+        1.9,
+        1.6,
+        2,
+        2
+      ],
+      "typography": [
+        1.9,
+        1.6,
+        1.9,
+        1.6,
+        1.7
+      ],
+      "surfaces": [
+        1.8,
+        1.9,
+        1.9,
+        1.9,
+        1.6
+      ],
+      "ergonomicsVisiblePresentationOnly": [
+        2,
+        2,
+        1.9,
+        2,
+        2
+      ]
+    },
+    "totals": {
+      "identity": 9.3,
+      "spatial": 9.4,
+      "typography": 8.7,
+      "surfaces": 9.1,
+      "ergonomicsVisiblePresentationOnly": 9.9
+    },
+    "remainingFindings": [
+      {
+        "id": "B1",
+        "severity": "Important",
+        "screens": [
+          "Tactile 36 Light/Dark",
+          "Editorial 36 Light",
+          "Sculptural 36 Light/Dark"
+        ],
+        "finding": "The completed timer places “Done · Your pace” across the lower curved stroke. In the full-size Tactile originals the ring visibly intersects the text at both ends. Active 38 Dark keeps the shorter “Your pace” comfortably inside the dial.",
+        "fix": "Use “Your pace” inside the dial in both states; keep its baseline at least 12 logical px above the bottom arc endpoints. Let the separate Step complete pill identify completion. Do not reduce the font to fit."
+      },
+      {
+        "id": "B2",
+        "severity": "Polish",
+        "screens": [
+          "Tactile 36 Light/Dark",
+          "Editorial 36 Light",
+          "Sculptural 36 Light/Dark"
+        ],
+        "finding": "Completion is announced three times in one compact cluster: Done, Step complete, and The timer ended. The repetition gives a routine state more emphasis than the next decision and makes this screen busier than the otherwise restrained product.",
+        "fix": "After removing Done from the dial, retain the Step complete pill and shorten the sentence to “Continue when you choose.” Set 12 logical px from pill to sentence and 20 px from sentence to the three secondary controls."
+      },
+      {
+        "id": "B3",
+        "severity": "Polish",
+        "screens": [
+          "Tactile 36 Light/Dark",
+          "Tactile 38 Dark",
+          "Editorial 36 Light",
+          "Sculptural 36 Light/Dark"
+        ],
+        "finding": "“Sample media · pending review” is the smallest, most peripheral text in the main movement presentation: a right-anchored footer near the card’s curved edge. It is readable at full size but more fragile at normal phone scale than the surrounding metadata. This is a label-scale and contrast-presentation refinement, not grounds to remove provenance.",
+        "fix": "Keep the exact truthful pending-review wording. Use 13 logical px text with 18 px line height, 16 px horizontal inset, and at least 4.5:1 text-to-footer contrast in each theme. Keep it integrated into the media frame rather than adding another badge."
+      }
+    ],
+    "inspected": [
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-01.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-03.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-04.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-06.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-07.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-09.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-11.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/inspection-12.jpg",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/pass5t-final-before-after.jpg",
+      "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/light/11 focus area light.png",
+      "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/dark/11 focus area dark.png",
+      "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/light/36 movement timer complete light.png",
+      "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/dark/36 movement timer complete dark.png",
+      "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/dark/38 upper back movement dark.png",
+      "/Users/chiemerieonyeanusi/Pictures/Kineo-frontend/after/v1.1/light/69 data controls light.png",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/editorial 16 today needs check in light.png",
+      "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass5-variant-proofs/sculptural 16 today needs check in light.png"
+    ]
+  },
+  "standingTargetPerDimension": 9.2,
+  "targetReached": false,
+  "remainingFindings": [
+    {
+      "id": "A1",
+      "severity": "important",
+      "screens": [
+        "Tactile 36 Light; current 5T bottom row",
+        "Editorial 36 Light (inspection-09)",
+        "Sculptural 36 Light/Dark (inspection-11/12)"
+      ],
+      "finding": "The completion dial places “Done · Your pace” across the lower curved track and its terminal geometry. The full-size Tactile 36 image confirms the lettering occupies the same plane as the arc. This is an obvious compositional collision in an otherwise carefully spaced player. Completion also appears in the pill immediately below, making the small dial caption work unnecessarily hard.",
+      "fix": "Keep 00:00 centered; remove the redundant “Done” from the dial and place “Your pace” on a clear line at least 12 logical px below the lowest arc endpoint. Keep the existing Step complete pill and explanatory sentence. Preserve all safety actions and sample-media provenance."
+    },
+    {
+      "id": "A2",
+      "severity": "polish",
+      "screens": [
+        "Tactile 11 Light full-size",
+        "Tactile 36 Light full-size",
+        "Tactile 38 Dark full-size",
+        "Editorial/Sculptural Today Light full-size"
+      ],
+      "finding": "The illustration family is coherent in palette but less coherent in physical language: the focus-area icons have a rounded full-torso outline, the player neck demonstration uses a broad triangular shoulder silhouette, and the Today card uses an abstract technical path. The welcome diagram has substantially more distinctive construction than the movement illustration. This leaves the bespoke art below the very best consumer-health craft, even accepting that these are truthfully labeled samples.",
+      "fix": "For the eventual approved asset family, share the same shoulder contour, head-to-torso proportion, stroke scale, and highlighted-area shape between the focus icons and player illustrations. Retain the visible sample/pending-review label until approval. Do not imply the current sample illustration demonstrates validated movement instruction."
+    },
+    {
+      "id": "A3",
+      "severity": "polish",
+      "screens": [
+        "Tactile 36 Light",
+        "Tactile 38 Dark",
+        "comparison player 36 across directions"
+      ],
+      "finding": "The player presents a detailed illustration plane, a mechanically detailed dial, a status capsule, an explanatory sentence, a three-button auxiliary row, and the two footer actions. All remain legible, but the dial furniture and repeated state labels create more visual work than the otherwise calm product language. This is most apparent in the completed state, where the ring ticks no longer communicate a changing duration.",
+      "fix": "Simplify the completed dial by reducing tick opacity and retaining only the end marker plus time value; use the existing Step complete capsule as the single explicit completion label. Keep the running dial richer if needed for progression. Do not reduce the visibility of Something feels wrong."
+    },
+    {
+      "id": "B1",
+      "severity": "Important",
+      "screens": [
+        "Tactile 36 Light/Dark",
+        "Editorial 36 Light",
+        "Sculptural 36 Light/Dark"
+      ],
+      "finding": "The completed timer places “Done · Your pace” across the lower curved stroke. In the full-size Tactile originals the ring visibly intersects the text at both ends. Active 38 Dark keeps the shorter “Your pace” comfortably inside the dial.",
+      "fix": "Use “Your pace” inside the dial in both states; keep its baseline at least 12 logical px above the bottom arc endpoints. Let the separate Step complete pill identify completion. Do not reduce the font to fit."
+    },
+    {
+      "id": "B2",
+      "severity": "Polish",
+      "screens": [
+        "Tactile 36 Light/Dark",
+        "Editorial 36 Light",
+        "Sculptural 36 Light/Dark"
+      ],
+      "finding": "Completion is announced three times in one compact cluster: Done, Step complete, and The timer ended. The repetition gives a routine state more emphasis than the next decision and makes this screen busier than the otherwise restrained product.",
+      "fix": "After removing Done from the dial, retain the Step complete pill and shorten the sentence to “Continue when you choose.” Set 12 logical px from pill to sentence and 20 px from sentence to the three secondary controls."
+    },
+    {
+      "id": "B3",
+      "severity": "Polish",
+      "screens": [
+        "Tactile 36 Light/Dark",
+        "Tactile 38 Dark",
+        "Editorial 36 Light",
+        "Sculptural 36 Light/Dark"
+      ],
+      "finding": "“Sample media · pending review” is the smallest, most peripheral text in the main movement presentation: a right-anchored footer near the card’s curved edge. It is readable at full size but more fragile at normal phone scale than the surrounding metadata. This is a label-scale and contrast-presentation refinement, not grounds to remove provenance.",
+      "fix": "Keep the exact truthful pending-review wording. Use 13 logical px text with 18 px line height, 16 px horizontal inset, and at least 4.5:1 text-to-footer contrast in each theme. Keep it integrated into the media frame rather than adding another badge."
+    }
+  ],
+  "scoreLimit": "Still-image craft and visible ergonomics only. Motion, native-device behavior, assistive technology and movement-content validity remain unscored."
+}

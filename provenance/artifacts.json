@@ -115,6 +115,12 @@
       "message": "fix(canvas): align timer guidance and progressive blur",
       "date": "2026-10-28T16:21:02-05:00",
       "anchor": "outputs/kineo-pass5r-visual-scores.json"
+    },
+    {
+      "number": 20,
+      "message": "refactor(canvas): simplify editorial sections and completion states",
+      "date": "2026-11-02T13:32:18-06:00",
+      "anchor": "outputs/kineo-pass5t-visual-scores.json"
     }
   ],
   "artifacts": [
@@ -1458,6 +1464,42 @@
       "modifiedAt": "2026-10-28T16:21:02.505801-05:00",
       "mtimeNs": "1793222462505801036",
       "sha256": "aaacf8a2c168b718c5a133c712c00193ac489c9b44e43fd489c87a2ce06ee21a"
+    },
+    {
+      "commit": 20,
+      "source": "outputs/kineo-pass5t-before/kineo-v1.1-canvas.html",
+      "destination": "canvas/kineo-v1.1-canvas.html",
+      "bytes": 192396,
+      "modifiedAt": "2026-11-02T13:14:43.148153-06:00",
+      "mtimeNs": "1793646883148152659",
+      "sha256": "30eaf9a66df45def2acf9c4e528e838a239dfb49a9af41cc8c11856c43b26191"
+    },
+    {
+      "commit": 20,
+      "source": "outputs/kineo-pass5t-before/kineo-tokens.css",
+      "destination": "canvas/kineo-tokens.css",
+      "bytes": 87606,
+      "modifiedAt": "2026-11-02T13:14:43.148314-06:00",
+      "mtimeNs": "1793646883148313659",
+      "sha256": "38b7d610f751cba7a03ac9162c8be67cb099023e0a8473ab76e32bc81a7aa095"
+    },
+    {
+      "commit": 20,
+      "source": "outputs/capture-kineo-pass5t.mjs",
+      "destination": "scripts/capture-kineo-pass5t.mjs",
+      "bytes": 2203,
+      "modifiedAt": "2026-11-02T13:17:45.529985-06:00",
+      "mtimeNs": "1793647065529984682",
+      "sha256": "bd8e24f0a0faf6904238415a5f242b8ce87af1d499dc7452f488e775e7a4fdcd"
+    },
+    {
+      "commit": 20,
+      "source": "outputs/kineo-pass5t-visual-scores.json",
+      "destination": "reviews/kineo-pass5t-visual-scores.json",
+      "bytes": 17041,
+      "modifiedAt": "2026-11-02T13:32:18.315201-06:00",
+      "mtimeNs": "1793647938315200519",
+      "sha256": "f3b525fcfb2510db4d324c4e179e55ba5bb6e9bb493f2fa13a9e911ac58b11d0"
     }
   ]
 }

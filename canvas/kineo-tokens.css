@@ -539,7 +539,7 @@
 #kineo-studio .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content { padding-block: 12px; }
 #kineo-studio .phone .pacing-state { display: flex; flex-direction: column; align-items: center; gap: 4px; margin-block: 6px; }
 #kineo-studio .phone .pacing-state .timer-instrument { width: 120px; height: 120px; margin: 0; }
-#kineo-studio .phone .timer-state-pill { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; text-align: center; margin-block-start: 4px; padding: 4px 12px; border-radius: 999px; background: var(--ks-soft); color: var(--ks-ink); font-size: .8125rem; line-height: 1.35; font-weight: 600; letter-spacing: -.01em; overflow-wrap: anywhere; }
+#kineo-studio .phone .timer-state-pill { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; text-align: center; margin-block-start: 0; padding: 5px 14px; border: 1px solid color-mix(in srgb, var(--ks-line) 75%, transparent); border-radius: 999px; background-color: var(--ks-soft); color: var(--ks-ink); font-size: .84375rem; line-height: 1.35; font-weight: 700; letter-spacing: -.01em; overflow-wrap: anywhere; }
 #kineo-studio .phone .routine-caption { font-size: 14px; line-height: 1.4; font-weight: 500; color: var(--ks-muted); text-align: center; margin: 4px 0 12px; }
 #kineo-studio .phone .routine-controls { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
 #kineo-studio .phone .routine-controls .btn { margin: 0; min-height: 48px; padding: 12px 10px; font-size: .84375rem; border-radius: 12px; }
@@ -769,9 +769,9 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content { display: flex; flex-direction: column; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content > * { flex-shrink: 0; }
 /* Pass 5M: the instrument, caption and secondary actions form one pacing console. */
-#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media.diagram { height: 224px; min-height: 224px; margin-block: 6px 14px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media.diagram { height: 206px; min-height: 206px; margin-block: 4px 10px; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media .movement-stage { height: 100%; }
-#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .pacing-state { margin-block: 6px 0; gap: 6px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .pacing-state { margin-block: 2px 0; gap: 3px; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) :is(.timer-instrument,.timer-preview-dial) { width: 144px; height: 144px; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .routine-caption { margin-block: 4px 0; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .routine-controls { margin-block: 16px auto; padding-block-start: 0; }
@@ -782,7 +782,7 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio[data-stress="large-text"] .phone :is(.focus-summary,.rhythm,.sequence-step) .textlink { min-height: 60px; font-size: 1rem; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-plan,.screen-standard,.screen-balanced) .plan-focal h1 { font-size: 1.625rem; }
 #kineo-studio .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { background: var(--ks-surface); border: 1px solid color-mix(in srgb, var(--ks-line) 65%, transparent); border-radius: 20px; padding: 18px 16px; margin-block-start: 18px; }
-#kineo-studio[data-variant="editorial"] .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { border-radius: 8px; background: var(--ks-soft); }
+#kineo-studio[data-variant="editorial"] .phone:is(.screen-today,.screen-ready,.screen-today-paused,.screen-today-done) :is(.rhythm,.focus-summary) { background: transparent; border: 0; border-top: 1px solid var(--ks-line); border-radius: 0; padding: 16px 0 4px; box-shadow: none; }
 
 #kineo-studio .phone.screen-history .head-editorial { margin-block-end: 10px; }
 #kineo-studio .phone.screen-history .consistency { padding-block: 10px; margin-block-end: 8px; }
