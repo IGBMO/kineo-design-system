@@ -121,6 +121,12 @@
       "message": "refactor(canvas): simplify editorial sections and completion states",
       "date": "2026-11-02T13:32:18-06:00",
       "anchor": "outputs/kineo-pass5t-visual-scores.json"
+    },
+    {
+      "number": 21,
+      "message": "feat(routine): choreograph completion and clarify controls",
+      "date": "2026-11-03T18:13:15-06:00",
+      "anchor": "outputs/kineo-pass5y-visual-scores.json"
     }
   ],
   "artifacts": [
@@ -1500,6 +1506,42 @@
       "modifiedAt": "2026-11-02T13:32:18.315201-06:00",
       "mtimeNs": "1793647938315200519",
       "sha256": "f3b525fcfb2510db4d324c4e179e55ba5bb6e9bb493f2fa13a9e911ac58b11d0"
+    },
+    {
+      "commit": 21,
+      "source": "outputs/kineo-pass5y-before/kineo-v1.1-canvas.html",
+      "destination": "canvas/kineo-v1.1-canvas.html",
+      "bytes": 199783,
+      "modifiedAt": "2026-11-03T18:04:04.022455-06:00",
+      "mtimeNs": "1793750644022454455",
+      "sha256": "cf2e4e8051c027b8426dc15e210601cbd292f68f3c57f483e98c938460ce2a36"
+    },
+    {
+      "commit": 21,
+      "source": "outputs/kineo-pass5y-before/kineo-tokens.css",
+      "destination": "canvas/kineo-tokens.css",
+      "bytes": 89916,
+      "modifiedAt": "2026-11-03T18:04:04.022593-06:00",
+      "mtimeNs": "1793750644022592956",
+      "sha256": "c21feef989d21e47a85391f9c591c1ee4b7611127a65232af3fe363826c0f935"
+    },
+    {
+      "commit": 21,
+      "source": "outputs/capture-kineo-pass5y.mjs",
+      "destination": "scripts/capture-kineo-pass5y.mjs",
+      "bytes": 2203,
+      "modifiedAt": "2026-11-03T18:04:04.039087-06:00",
+      "mtimeNs": "1793750644039086593",
+      "sha256": "9637b73fcc5cc8c74160565225b5ee6299cb4288e18aadbf165a6d2625c883a0"
+    },
+    {
+      "commit": 21,
+      "source": "outputs/kineo-pass5y-visual-scores.json",
+      "destination": "reviews/kineo-pass5y-visual-scores.json",
+      "bytes": 18762,
+      "modifiedAt": "2026-11-03T18:13:15.450605-06:00",
+      "mtimeNs": "1793751195450605505",
+      "sha256": "df8a0b98098e5b42f4214c9e28cfbb8e1c4627048bcd864e4be34960fc345e22"
     }
   ]
 }

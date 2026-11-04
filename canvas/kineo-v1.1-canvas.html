@@ -117,6 +117,12 @@
   --kineo-dur-stage: 180ms;
   --kineo-dur-progress: 260ms;
   --kineo-dur-reduced: 150ms;
+  --kineo-dur-complete-hold: 280ms;
+  --kineo-dur-complete-fold: 520ms;
+  --kineo-dur-complete-stagger: 55ms;
+  --kineo-dur-complete-glow: 640ms;
+  --kineo-ease-complete-fold: cubic-bezier(0.22, 1, 0.36, 1);
+  --kineo-ease-complete-rise: cubic-bezier(0.16, 1, 0.3, 1);
   --kineo-space-1: 4px;
   --kineo-space-2: 8px;
   --kineo-space-3: 12px;
@@ -310,11 +316,11 @@
 #kineo-studio .choice.area-choice > .area-emblem { display: block; width: 44px; height: 44px; flex: 0 0 44px; }
 #kineo-studio .row > .area-emblem { width: 40px; height: 40px; flex: 0 0 40px; }
 #kineo-studio .area-choice { min-height: 80px; gap: 16px; }
-#kineo-studio .media { height: 224px; min-height: 224px; flex-shrink: 0; padding: 0; background: var(--ks-soft); color: var(--ks-ink); }
-#kineo-studio .media.diagram { overflow: hidden; padding-block-end: 26px; }
+#kineo-studio .media { height: 224px; min-height: 224px; flex-shrink: 0; padding: 0 0 30px; background: var(--ks-soft); color: var(--ks-ink); }
+#kineo-studio .media.diagram { height: 208px; min-height: 208px; overflow: hidden; padding-block-end: 30px; }
 #kineo-studio .media .movement-stage { width: 100%; height: 100%; min-height: 0; flex-shrink: 1; }
 /* Pass 5O: an opaque architectural footer, outside the SVG image bounds. */
-#kineo-studio .media-review { position: absolute; inset-inline: 0; bottom: 0; height: 26px; display: flex; align-items: center; justify-content: flex-end; gap: 6px; max-width: none; padding: 0 14px; border: 0; border-top: 1px solid color-mix(in srgb, var(--ks-line) 55%, transparent); border-radius: 0; background-color: var(--ks-soft); box-shadow: none; color: var(--ks-muted); font-size: .6875rem; line-height: 1.2; font-weight: 500; opacity: 1; pointer-events: none; }
+#kineo-studio .media-review { position: absolute; inset-inline: 0; bottom: 0; height: 30px; display: flex; align-items: center; justify-content: flex-end; gap: 6px; padding: 0 16px; border: 0; border-top: 1px solid color-mix(in srgb, var(--ks-line) 55%, transparent); border-radius: 0; background-color: var(--ks-soft); box-shadow: none; color: var(--ks-muted); font-size: 13px; line-height: 18px; font-weight: 500; opacity: 1; pointer-events: none; }
 #kineo-studio .review-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--ks-muted); opacity: .7; flex-shrink: 0; }
 #kineo-studio .timer-instrument { width: 100%; height: 144px; margin: 0 auto 8px; }
 #kineo-studio .hero { isolation: isolate; }
@@ -778,12 +784,12 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content { display: flex; flex-direction: column; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .content > * { flex-shrink: 0; }
 /* Pass 5M: the instrument, caption and secondary actions form one pacing console. */
-#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media.diagram { height: 206px; min-height: 206px; margin-block: 4px 10px; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media.diagram { height: 208px; min-height: 208px; margin-block: 4px 10px; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .media .movement-stage { height: 100%; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .pacing-state { margin-block: 2px 0; gap: 3px; }
 #kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) :is(.timer-instrument,.timer-preview-dial) { width: 144px; height: 144px; }
-#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .routine-caption { margin-block: 4px 0; }
-#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .routine-controls { margin-block: 16px auto; padding-block-start: 0; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .routine-caption { margin: 12px 0 0; }
+#kineo-studio:not([data-stress="large-text"]) .phone:is(.screen-player,.screen-player-done,.screen-transition,.screen-player-back,.screen-last-step,.screen-alternative-active) .routine-controls { margin-block: 20px auto; padding-block-start: 0; }
 #kineo-studio:not([data-stress="large-text"]) .phone.screen-player-done .routine-controls .btn { font-size: .8125rem; padding-inline: 8px; }
 
 /* Quiet secondary chips retain the existing 44px minimum hit area. */
@@ -882,6 +888,20 @@ html { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%;
  #kineo-studio[data-variant] .phone .tab-lens { display: none; }
  #kineo-studio[data-variant] .phone .tabs button.active { background-color: Canvas; color: ButtonText; outline: 2px solid Highlight; outline-offset: -2px; }
 }
+
+/* Pass 5V: the instrument is present only while a movement is counting. */
+#kineo-studio .phone .timer-dial-stage { display: flex; justify-content: center; width: 100%; max-height: 156px; opacity: 1; transform: scale(1) translateY(0); overflow: hidden; transition: max-height 240ms var(--kineo-ease-out-quart), opacity 180ms var(--kineo-ease-out-quart), transform 220ms var(--kineo-ease-out-quart), margin 220ms var(--kineo-ease-out-quart); }
+#kineo-studio .phone .timer-dial-stage.is-collapsed { display: none; max-height: 0; opacity: 0; margin: 0; pointer-events: none; }
+#kineo-studio .phone .timer-dial-stage.is-collapsing { max-height: 0; opacity: 0; transform: scale(0.9) translateY(-10px); margin: 0; pointer-events: none; }
+#kineo-studio .phone .pacing-state:is(.is-complete,:has(.timer-dial-stage.is-collapsed)) { margin-block-start: 6px; }
+#kineo-studio .phone .pacing-state:is(.is-complete,:has(.timer-dial-stage.is-collapsed)) .timer-state-pill { margin-block-start: 8px; padding: 8px 18px; font-size: 14.5px; font-weight: 700; border-radius: 999px; background-color: var(--ks-soft); border: 1.5px solid color-mix(in srgb, var(--ks-action) 32%, var(--ks-line)); box-shadow: var(--ks-shadow-sm); }
+#kineo-studio .phone .pacing-state:is(.is-complete,:has(.timer-dial-stage.is-collapsed)) + .routine-caption { margin-block-start: 12px; font-size: 15px; line-height: 1.45; font-weight: 500; color: var(--ks-ink); }
+#kineo-studio[data-motion="reduced"] .phone .timer-dial-stage, #kineo-studio[data-input="keyboard"] .phone .timer-dial-stage { transform: none; transition: none; }
+@media (prefers-reduced-motion: reduce) { #kineo-studio .phone .timer-dial-stage { transform: none; transition: none; } }
+
+/* Pass 5X: completed steps have two meaningful secondary actions. */
+#kineo-studio .phone .routine-controls.is-complete { grid-template-columns: repeat(2,minmax(0,1fr)); }
+#kineo-studio:is([data-stress="compact"],[data-stress="large-text"]) .phone .routine-controls.is-complete { grid-template-columns: 1fr; }
 </style>
 <script>
 (()=>{
@@ -919,9 +939,9 @@ function welcomePreviewSvg() {
 // Movement-specific concept studies, not reviewed exercise instruction or measured ranges.
 function routineDiagramSvg(kind='neck-glide') {
  const variants={
-  'neck-glide':{label:'Neck mobility: side profile and a gentle backward glide',body:'<circle cx="144" cy="58" r="19" stroke="currentColor" stroke-opacity=".28" stroke-width="1.6" stroke-dasharray="4 4"/><path d="M137 77C137 88 132 96 114 106" stroke="currentColor" stroke-opacity=".24" stroke-width="1.6" stroke-dasharray="4 4" stroke-linecap="round"/><path d="M104 144C112 114 134 98 155 92V76H173V92C194 98 214 114 222 144Z" fill="var(--ks-action)" fill-opacity=".15" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="164" cy="56" r="20" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M144 54H153" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="153" y="76" width="22" height="14" rx="7" fill="var(--ks-accent)" fill-opacity=".62" stroke="currentColor" stroke-width="1.8"/><path d="M106 56H134M128 50L135 56L128 62" stroke="var(--ks-action)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>'},
-  'seated-nod':{label:'Seated chin nod: supported upright bust and a short downward arc',body:'<path d="M196 34V144" stroke="currentColor" stroke-opacity=".26" stroke-width="1.8" stroke-dasharray="5 4" stroke-linecap="round"/><path d="M112 144C120 114 140 98 157 92V76H175V92C186 96 192 112 194 144Z" fill="var(--ks-action)" fill-opacity=".15" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="164" cy="56" r="20" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M164 56L122 50A43 43 0 0 0 126 82Z" fill="var(--ks-accent)" fill-opacity=".38"/><path d="M122 50A43 43 0 0 0 126 82" stroke="var(--ks-action)" stroke-width="2.4" stroke-linecap="round"/><path d="M120 77L126 83L132 76" stroke="var(--ks-action)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'},
-  'thoracic-open':{label:'Upper-back opening: rear-view nape, shoulder-to-shoulder yoke and outward shoulder arrows',body:'<path d="M92 148C96 100 118 74 151 68V59H169V68C202 74 224 100 228 148Z" fill="var(--ks-action)" fill-opacity=".12" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="160" cy="44" r="16" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M148 49C153 53 167 53 172 49" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M106 86C116 73 138 69 160 69C182 69 204 73 214 86C210 100 192 104 174 101L160 108L146 101C128 104 110 100 106 86Z" fill="var(--ks-accent)" fill-opacity=".68" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M160 62V142" stroke="currentColor" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 3"/><path d="M96 84H70M77 77L69 84L77 91M224 84H250M243 77L251 84L243 91" stroke="var(--ks-action)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>'}
+  'neck-glide':{label:'Neck mobility: side profile and a gentle backward glide',body:'<circle cx="144" cy="58" r="19" stroke="currentColor" stroke-opacity=".28" stroke-width="1.6" stroke-dasharray="4 4"/><path d="M137 77C137 88 132 96 114 106" stroke="currentColor" stroke-opacity=".24" stroke-width="1.6" stroke-dasharray="4 4" stroke-linecap="round"/><path d="M114 144L108 118C108 101 128 93 155 90V75H173V90C200 93 220 101 220 118L214 144Z" fill="var(--ks-action)" fill-opacity=".14" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M126 108C142 113 186 113 202 108" stroke="currentColor" stroke-opacity=".32" stroke-width="1.4" stroke-linecap="round"/><circle cx="164" cy="55" r="19" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M144 54H153" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="152" y="75" width="24" height="14" rx="7" fill="var(--ks-accent)" fill-opacity=".62" stroke="currentColor" stroke-width="1.8"/><path d="M106 56H134M128 50L135 56L128 62" stroke="var(--ks-action)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>'},
+  'seated-nod':{label:'Seated chin nod: supported upright bust and a short downward arc',body:'<path d="M196 34V144" stroke="currentColor" stroke-opacity=".26" stroke-width="1.8" stroke-dasharray="5 4" stroke-linecap="round"/><path d="M120 144L115 118C115 102 134 94 156 90V75H174V90C188 94 194 104 194 118L190 144Z" fill="var(--ks-action)" fill-opacity=".14" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M130 108C146 112 174 112 186 108" stroke="currentColor" stroke-opacity=".32" stroke-width="1.4" stroke-linecap="round"/><circle cx="164" cy="56" r="20" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M164 56L122 50A43 43 0 0 0 126 82Z" fill="var(--ks-accent)" fill-opacity=".38"/><path d="M122 50A43 43 0 0 0 126 82" stroke="var(--ks-action)" stroke-width="2.4" stroke-linecap="round"/><path d="M120 77L126 83L132 76" stroke="var(--ks-action)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'},
+  'thoracic-open':{label:'Upper-back opening: rear-view nape, shoulder-to-shoulder yoke and outward shoulder arrows',body:'<path d="M104 146L96 108C96 84 118 72 151 68V58H169V68C202 72 224 84 224 108L216 146Z" fill="var(--ks-action)" fill-opacity=".12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="160" cy="44" r="16" fill="var(--ks-surface)" stroke="currentColor" stroke-width="2.2"/><path d="M148 49C153 53 167 53 172 49" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M106 86C116 73 138 69 160 69C182 69 204 73 214 86C210 100 192 104 174 101L160 108L146 101C128 104 110 100 106 86Z" fill="var(--ks-accent)" fill-opacity=".68" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M160 62V142" stroke="currentColor" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 3"/><path d="M96 84H70M77 77L69 84L77 91M224 84H250M243 77L251 84L243 91" stroke="var(--ks-action)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>'}
  };
  const key=Object.hasOwn(variants,kind)?kind:'neck-glide',v=variants[key];
  const stage='<circle cx="160" cy="94" r="58" fill="var(--ks-action)" fill-opacity=".06"/><path d="M56 148H264" stroke="currentColor" stroke-opacity=".14" stroke-width="1.2"/>';
@@ -935,7 +955,6 @@ function movementStageSvg(kind='neck',stepLabel='Neck mobility') {
 }
 function timerArcSvg(progress,label,sublabel) {
   const p=Math.max(0,Math.min(1,Number(progress)||0));
-  const dialContext=label==='00:00'||label==='Done'?'Done · Your pace':'Your pace';
   const point=(angle,r)=>[60+Math.cos(angle*Math.PI/180)*r,56+Math.sin(angle*Math.PI/180)*r];
   const xy=a=>a.map(n=>n.toFixed(2)).join(' ');
   const start=point(135,45),end=point(405,45),current=point(135+270*p,45);
@@ -945,7 +964,7 @@ function timerArcSvg(progress,label,sublabel) {
   }).join('');
   const track='M'+xy(start)+'A45 45 0 1 1 '+xy(end);
   const active='<path class="timer-progress" d="'+track+'" pathLength="100" stroke-dasharray="100" stroke-dashoffset="'+(100*(1-p))+'" stroke="var(--ks-action)" stroke-width="3" stroke-linecap="round"/>';
-  return artSvg('timer-instrument','0 0 120 120',label+' — '+sublabel,'<path d="M14 88A55 55 0 1 1 106 88" stroke="var(--ks-line)" stroke-width=".6" opacity=".6"/><g class="timer-ticks" stroke="var(--ks-muted)" stroke-width="1" stroke-linecap="round">'+ticks+'</g><path class="timer-track" d="'+track+'" stroke="var(--ks-soft)" stroke-width="7.5" stroke-linecap="round"/>'+active+'<circle class="timer-node" cx="'+current[0].toFixed(2)+'" cy="'+current[1].toFixed(2)+'" r="3" fill="var(--ks-surface)" stroke="var(--ks-action)" stroke-width="1.5"/><path d="M56 22H64" stroke="var(--ks-line)" stroke-width="1.2" stroke-linecap="round"/><text class="timer-label" data-timer-text="" x="60" y="62" text-anchor="middle" fill="var(--ks-ink)" font-size="22" font-weight="700" letter-spacing="-.03em">'+escapeSvg(label)+'</text><text class="timer-context" x="60" y="80" text-anchor="middle" fill="var(--ks-muted)" font-size="11.5" font-weight="600">'+dialContext+'</text>');
+  return artSvg('timer-instrument','0 0 120 120',label+' — '+sublabel,'<path d="M14 88A55 55 0 1 1 106 88" stroke="var(--ks-line)" stroke-width=".6" opacity=".6"/><g class="timer-ticks" stroke="var(--ks-muted)" stroke-width="1" stroke-linecap="round" opacity="'+(p>=1?'.24':'1')+'">'+ticks+'</g><path class="timer-track" d="'+track+'" stroke="var(--ks-soft)" stroke-width="7.5" stroke-linecap="round"/>'+active+'<circle class="timer-node" cx="'+current[0].toFixed(2)+'" cy="'+current[1].toFixed(2)+'" r="3" fill="var(--ks-surface)" stroke="var(--ks-action)" stroke-width="1.5"/><path d="M56 22H64" stroke="var(--ks-line)" stroke-width="1.2" stroke-linecap="round"/><text class="timer-label" data-timer-text="" x="60" y="63" text-anchor="middle" fill="var(--ks-ink)" font-size="25" font-weight="700" letter-spacing="-.03em">'+escapeSvg(label)+'</text>');
 }
 function heroContourSvg() {
   const ticks=Array.from({length:7},(_,i)=>{const a=(140+i*25)*Math.PI/180;return '<path d="M'+(108+Math.cos(a)*31).toFixed(2)+' '+(118+Math.sin(a)*31).toFixed(2)+'L'+(108+Math.cos(a)*34).toFixed(2)+' '+(118+Math.sin(a)*34).toFixed(2)+'" stroke-width="1" stroke-opacity=".28"/>';}).join('');
@@ -1001,19 +1020,26 @@ const movements=(length='quick')=>{const sequence=length==='standard'?[['Neck mo
 const planLengths={plan:'quick',standard:'standard',balanced:'quick'};
 const planScreen=(id,fixture={})=>{const level=id==='plan'?'Gentle':'Balanced',length=planLengths[id],long=length==='standard';return top('ready','Your plan')+planFocal(level,fixture.title||(level==='Gentle'?'Keep it gentle.':'A steady starting point.'),fixture.reason||(level==='Gentle'?'You described limited movement in your neck. Your check-in supports a Gentle option.':'Your neck check-in supports a Balanced option today.'),(long?'10 min · 7':'5 min · 5')+' guided steps')+'<section class="duration-choice" aria-label="Routine duration"><div class="seg" data-active-index="'+(length==='standard'?1:0)+'" role="group" aria-label="Choose a duration">'+['quick','standard'].map(v=>'<button type="button" class="'+(v===length?'active':'')+'" aria-pressed="'+(v===length)+'" data-plan-length="'+v+'" data-plan-id="'+id+'">'+(v==='quick'?'Quick · 5 min':'Standard · 10 min')+'</button>').join('')+'</div><p class="small seg-note">Same level, different length</p></section><details class="sequence-disclosure" open><summary><strong>Your sequence</strong> <span>'+(long?'7':'5')+' steps</span></summary>'+movements(length)+'</details>'+(level==='Balanced'?button('Choose Gentle instead','plan','quiet'):'')+'<button type="button" class="btn" data-go="player" data-plan-start="'+id+'">'+icon('play')+'Begin routine</button>'+sampleNote;};
 const routineSample={level:'Gentle',steps:5};
-const routineControls=(next=false,complete=false)=>complete?'<div class="routine-controls" role="group" aria-label="Completed movement options">'+button('Repeat step','player','secondary').replace('data-go="player"','data-go="player" data-repeat-step="" aria-label="Repeat step"')+button('Alternative','alternative','secondary')+button('Pause','paused','secondary').replace('data-go="paused"','data-go="paused" aria-label="Pause routine"')+'</div>':'<div class="routine-controls" role="group" aria-label="Movement options">'+button('Alternative','alternative','secondary')+button('Skip',next?'player-back':'skip','secondary')+button('Pause','paused','secondary')+'</div>';
+let routineReturn='player',alternativeReturn='player';
+const completedRoutineButtons=(origin='player')=>button('Repeat step',origin,'secondary').replace('data-go="'+origin+'"','data-go="'+origin+'" data-repeat-step="" aria-label="Repeat step"')+button('Alternative','alternative','secondary').replace('data-go="alternative"','data-go="alternative" aria-label="Alternative"');
+const routineControls=(id='player')=>{
+ if(id==='player-done')return '<div class="routine-controls is-complete" role="group" aria-label="Completed movement options">'+completedRoutineButtons()+'</div>';
+ const alternative=id==='alternative-active';
+ return '<div class="routine-controls" role="group" aria-label="Movement options">'+(alternative?button('Original',alternativeReturn,'secondary'):button('Alternative','alternative','secondary'))+button('Skip',alternative&&alternativeReturn==='player-back'?'last-step':'skip','secondary')+button('Pause','paused','secondary')+'</div>';
+};
 const activeRoutineScreens=new Set(['player','player-done','transition','player-back','last-step','alternative-active']);
 const routineScreen=(id,fixture={})=>{
  const stages={
   player:{step:1,area:'Neck',title:'Neck mobility',kind:'neck-glide',progress:.3,label:'00:42',sub:'In progress · 1 min step'},
-  'player-done':{step:1,area:'Neck',title:'Neck mobility',kind:'neck-glide',progress:1,label:'00:00',sub:'Step complete',caption:'The timer ended. Continue when you choose.',cta:'Continue',next:'transition'},
+  'player-done':{step:1,area:'Neck',title:'Neck mobility',kind:'neck-glide',progress:1,label:'00:00',sub:'Step complete',caption:'Continue when you choose.',cta:'Continue',next:'transition'},
   transition:{step:2,area:'Upper & mid back',title:'Upper-back mobility',media:'Next: upper-back mobility',kind:'thoracic-open',progress:0,label:'Ready',sub:'Next step ready · 30 sec rest',caption:'A short transition before your next movement.',cta:'Continue to movement',next:'player-back'},
   'player-back':{step:3,area:'Upper & mid back',title:'Upper-back mobility',kind:'thoracic-open',progress:23/120,label:'01:37',sub:'In progress · 2 min step'},
   'last-step':{step:routineSample.steps,area:'Neck',title:'Your sequence is complete.',media:'Upper-back mobility',kind:'thoracic-open',progress:1,label:'Done',sub:'Routine complete',caption:'Take a moment before you move on.',cta:'Finish routine',next:'feedback',final:true},
   'alternative-active':{step:1,area:'Neck',title:'Alternative movement',media:'Alternative neck movement',kind:'seated-nod',progress:0,label:'01:00',sub:'In progress · 1 min step'}
  };
  const s=stages[id];if(!s)throw new Error('Unknown routine screen: '+id);
- return headRoutine(s.step,routineSample.steps,s.area,routineSample.level,fixture.title||s.title)+media(s.media||s.title,s.kind)+'<div class="pacing-state">'+(!s.next?'<button type="button" class="timer-preview-dial" data-timer-preview-complete aria-label="Complete preview timer" title="Click dial to fast-forward preview timer">'+timerArcSvg(s.progress,s.label,s.sub)+'</button>':timerArcSvg(s.progress,s.label,s.sub))+'<div class="timer-state-pill" data-timer-sub>'+escapeSvg(s.sub)+'</div></div>'+(!s.next?'<div class="timer-controls" hidden role="group" aria-label="Preview timer controls"><button type="button" data-timer-toggle>Pause timer</button><button type="button" data-timer-complete>Complete timer · 00:00</button></div><span class="sr-only" data-timer-announcement aria-live="polite"></span>':'')+'<p class="routine-caption">'+(s.caption||'Take your time. Continue when the timer ends.')+'</p>'+(s.final?'':routineControls(id==='transition',id==='player-done'))+(s.next?button(s.cta,s.next,'',s.final?'check':''):'<button type="button" class="btn" disabled>Continue when timer ends</button>')+button('Something feels wrong','stop','quiet');
+ const isCounting=!s.next;
+ return headRoutine(s.step,routineSample.steps,s.area,routineSample.level,fixture.title||s.title)+media(s.media||s.title,s.kind)+'<div class="pacing-state"><div class="timer-dial-stage'+(isCounting?'':' is-collapsed')+'" data-timer-dial-stage'+(isCounting?'':' aria-hidden="true" inert')+'>'+(isCounting?'<button type="button" class="timer-preview-dial" data-timer-preview-complete aria-label="Complete preview timer" title="Click dial to fast-forward preview timer">'+timerArcSvg(s.progress,s.label,s.sub)+'</button>':timerArcSvg(s.progress,s.label,s.sub))+'</div><div class="timer-state-pill" data-timer-sub>'+escapeSvg(s.sub)+'</div></div>'+(!s.next?'<div class="timer-controls" hidden role="group" aria-label="Preview timer controls"><button type="button" data-timer-toggle>Pause timer</button><button type="button" data-timer-complete>Complete timer · 00:00</button></div><span class="sr-only" data-timer-announcement aria-live="polite"></span>':'')+'<p class="routine-caption">'+(s.caption||'Take your time. Continue when the timer ends.')+'</p>'+((s.final||id==='transition')?'':routineControls(id))+(s.next?button(s.cta,s.next,'',s.final?'check':''):'<button type="button" class="btn" disabled>Continue when timer ends</button>')+button('Something feels wrong','stop','quiet');
 };
 const sampleNote=`<div class="reviewflag">Illustrative movement labels and timings. Final instruction and media require content review.</div>`;
 
@@ -1048,7 +1074,7 @@ add('balanced','03 · Today & plan','Balanced / Quick plan',planScreen('balanced
 add('why','03 · Today & plan','Plan explanation',top('plan','Why this plan')+headEditorial('Your answers → your options','Nothing<br>mysterious here.')+'<section class="why-breakdown" aria-label="Your check-in by area"><div><h3>Neck</h3><p>Better than usual · Limited movement</p><p>Your movement answer supports a Gentle option today.</p></div><div><h3>Upper & mid back</h3><p>Similar to usual · Okay movement</p><p>This area is included in your routine.</p></div></section>'+check('Quick and Standard change duration—not level.')+check('You can always choose a gentler available option.')+'<p class="small">These answers guide a wellness routine. They do not diagnose a condition or measure recovery.</p>'+button('Back to my plan','plan'));
 add('preview','03 · Today & plan','Movement preview',top('plan','Movement 1')+headEditorial('Neck · Gentle','Neck mobility.')+media('Demonstration preview','neck-glide')+`<div class="keyline">${pill('1 min','clock-3')}${pill('No equipment')}</div>`+section('Before you begin')+`<p>Get comfortable before you begin. You can pause or stop whenever you choose.</p>`+row('About this guidance','How movement content is prepared','content-info','badge-info')+button('Back to sequence','plan'));
 add('today-paused','03 · Today & plan','Today / paused',brand()+headEditorial('Your place is saved','Come back<br>at your pace.')+hero('Step 1 is<br>waiting for you.','Neck mobility · 00:42 remaining<br>Your timer is paused.','Resume routine','paused')+button('End routine','end','secondary')+rhythm()+focusRow()+`<p class="small">There’s no need to make up time.</p>`,'today');
-add('today-done','03 · Today & plan','Today / after participation',headEditorial('Tuesday, 13 October','You made space for yourself.')+'<section class="plan-focal" aria-label="Completed session">'+pill('Saved','check')+'<h2>Today’s routine</h2><p>Gentle · Quick · Neck + upper back</p>'+row('See session','Completed today at 9:41','session','list-checks')+'</section>'+rhythm()+focusRow()+'<p class="small">Multiple sessions today still count as one participation day.</p>'+button('Start another check-in','checkin','secondary'),'today');
+add('today-done','03 · Today & plan','Today / after participation',headEditorial('Tuesday, 13 October','You made space for yourself.')+'<section class="plan-focal" aria-label="Completed session">'+pill('Saved','check')+'<h2>Today’s routine</h2><p>Gentle · Quick · Neck · Upper & mid back</p>'+row('See session','Completed today at 9:41','session','list-checks')+'</section>'+rhythm()+focusRow()+'<p class="small">Multiple sessions today still count as one participation day.</p>'+button('Start another check-in','checkin','secondary'),'today');
 add('checkin','04 · Check-in & safety','Usual pattern question',top('today')+headQuestion('Neck',1,2,'Compared with your usual pattern…','Choose the closest answer for right now.')+answerList('checkin','How does your neck compare with its usual pattern?',[['Better','Feels easier than usual','movement'],['Similar','About your usual pattern','movement'],['Worse','Feels worse than usual','safety-check']])+'<button type="button" class="textlink question-help" data-go="checkin-help">Why we ask</button>');
 add('movement','04 · Check-in & safety','Movement question',top('checkin')+headQuestion('Neck',2,2,'How does movement feel?','Answer for this area, not your whole body.')+answerList('movement','How does neck movement feel?',[['Limited','Less comfortable or more restricted','safety-check'],['Okay','Manageable today','checkin-second'],['Good','Comfortable today','checkin-second']])+'<p class="fine">There is no right answer. Choose what feels closest.</p>');
 add('checkin-second','04 · Check-in & safety','Second-area question',top('movement')+headQuestion('Upper & mid back',1,2,'And how is this area today?','Compared with your usual pattern for upper & mid back.')+answerList('checkin-second','How does your upper and mid back compare with its usual pattern?',[['Better','Feels easier than usual','second-movement'],['Similar','About your usual pattern','second-movement'],['Worse','Feels worse than usual','safety-check']],'Continue'));
@@ -1070,16 +1096,16 @@ add('alternative-active','05 · Routine player','Alternative active',routineScre
 add('skip','05 · Routine player','Skip step',top('player')+mark('skip-forward')+headRoutine('Your routine, your choice','Move past<br>this step?','It will be recorded as skipped, not completed.')+panel(`<span class="plan-level">Up next</span><h3>A short transition</h3><p>Then upper-back mobility.</p>`,true)+button('Skip this step','transition')+button('Stay on this step','player','secondary'));
 add('stop','05 · Routine player','Something feels wrong',top('paused','Routine paused')+mark('shield-alert')+headNotice('Stop and check in','Listen to<br>that feeling.','Kineo cannot assess a new or concerning change.')+notice('When to seek care','Seek professional support if needed, or contact urgent or emergency services if this feels like an emergency.','heart-handshake')+button('End routine','ended')+button('I tapped this by mistake','paused','secondary')+`<div class="fine">Returning leaves the routine paused. Resume only when you choose.</div>`);
 add('end','05 · Routine player','End confirmation',top('paused')+mark('square')+headNotice('It’s okay to stop','End this<br>routine here?','What you’ve done will be saved. Unfinished steps won’t be marked complete.')+button('End and save','ended')+button('Keep my place','paused','secondary'));
-add('ended','06 · Feedback & completion','Intentional stop saved',mark('check')+headNotice('Saved','You chose<br>to stop.','That choice matters. Your routine is saved as ended early.')+panel(`<h3>Gentle · Quick</h3><p>Neck + upper & mid back</p><div class="small">Completed, skipped, and unfinished steps stay distinct in your history.</div>`,true)+button('Done','today-done')+button('View session','session','quiet'));
+add('ended','06 · Feedback & completion','Intentional stop saved',mark('check')+headNotice('Saved','You chose<br>to stop.','That choice matters. Your routine is saved as ended early.')+panel(`<h3>Gentle · Quick</h3><p>Neck · Upper & mid back</p><div class="small">Completed, skipped, and unfinished steps stay distinct in your history.</div>`,true)+button('Done','today-done')+button('View session','session','quiet'));
 add('feedback','06 · Feedback & completion','Neck feedback',top('last-step')+headQuestion('Neck',1,2,'How did your neck feel afterward?','Optional. Your response adds context to your history; it does not measure recovery.')+answerList('feedback','How did your neck feel afterward?',[['Better','','feedback-back'],['About the same','','feedback-back'],['Worse','','feedback-back']],'Save response')+button('Skip response','feedback-back','quiet'));
 add('feedback-back','06 · Feedback & completion','Upper-back feedback',top('feedback')+headQuestion('Upper & mid back',2,2,'How did your upper back feel afterward?','Optional. Answer just for this area.')+answerList('feedback-back','How did your upper back feel afterward?',[['Better','','saved'],['About the same','','saved'],['Worse','','saved']],'Save response')+button('Skip response','saved','quiet'));
-add('saved','06 · Feedback & completion','Routine saved',brand()+mark('check')+headEditorial('Routine saved','A little time.<br>Well considered.','Your session is now in your history.')+panel(`<div class="spread"><h3>Gentle · Quick</h3>${pill('Saved')}</div><p>Neck + upper & mid back</p><div class="divider"></div><div class="spread"><span class="small">Today’s participation</span><b>Recorded</b></div>`)+button('Done','today-done')+button('Start another check-in','checkin','quiet'));
+add('saved','06 · Feedback & completion','Routine saved',brand()+mark('check')+headEditorial('Routine saved','A little time.<br>Well considered.','Your session is now in your history.')+panel(`<div class="spread"><h3>Gentle · Quick</h3>${pill('Saved')}</div><p>Neck · Upper & mid back</p><div class="divider"></div><div class="spread"><span class="small">Today’s participation</span><b>Recorded</b></div>`)+button('Done','today-done')+button('View session','session','quiet'));
 add('saving','06 · Feedback & completion','Saving state',brand()+headEditorial('Finishing up','Saving your<br>routine…','Keep this screen open while we confirm it’s saved.')+`<div role="status" aria-live="polite"><span class="sr-only">Saving your routine.</span>`+panel(`<div class="skeleton" style="width:70%"></div><div class="skeleton"></div><div class="skeleton" style="width:50%"></div>`,true)+`</div><button class="btn" disabled>Saving…</button><div class="fine">This is not a success confirmation yet.</div>`);
 add('save-error','06 · Feedback & completion','Save failure',brand()+mark('cloud-off')+headNotice('Not saved yet','We couldn’t<br>confirm the save.','Your routine is not marked as saved. Try again when your connection is available.')+notice('Local copy preserved on this device','Retry now or return to Today while Kineo keeps this session ready to save.','cloud-off')+button('Try saving again','saved')+button('Get support','support','quiet'));
-add('history','07 · History','History overview',headEditorial('','History')+'<section class="consistency rhythm-summary" aria-label="This week"><p><strong>1 of 3 days this week</strong></p><p class="small">Completed routines, eligible pauses, and stops count equally.</p></section><section class="history-timeline" aria-label="Dated history"><h2 class="history-group"><time datetime="2026-10-13">Today, 13 October</time></h2><article class="history-entry"><div class="event-time">9:41</div><div><h3>Gentle routine completed</h3><p>Quick · Neck and upper & mid back</p><button type="button" class="textlink" data-go="session">View session</button></div></article><article class="history-entry"><div class="event-time">9:35</div><div><h3>Neck check-in</h3><p>Better than usual · Limited movement</p><button type="button" class="textlink" data-go="area-history">View area history</button></div></article><h2 class="history-group"><time datetime="2026-10-12">Yesterday, 12 October</time></h2><article class="history-entry"><div class="event-time">18:12</div><div><h3>Chose to stop early</h3><p>Balanced · Quick</p><p class="small">No after-routine response</p></div></article></section><p class="fine tail">Events appear together as history. Kineo does not claim one caused another.</p>'+areaBrowseGrid(),'history');
+add('history','07 · History','History overview',headEditorial('','History')+'<section class="consistency rhythm-summary" aria-label="This week"><p><strong>1 of 3 days this week</strong></p><p class="small">Completed routines, eligible pauses, and stops count equally.</p></section><section class="history-timeline" aria-label="Dated history"><h2 class="history-group"><time datetime="2026-10-13">Today, 13 October</time></h2><article class="history-entry"><div class="event-time">9:41</div><div><h3>Gentle routine completed</h3><p>Quick · Neck · Upper & mid back</p><button type="button" class="textlink" data-go="session">View session</button></div></article><article class="history-entry"><div class="event-time">9:35</div><div><h3>Neck check-in</h3><p>Better than usual · Limited movement</p><button type="button" class="textlink" data-go="area-history">View area history</button></div></article><h2 class="history-group"><time datetime="2026-10-12">Yesterday, 12 October</time></h2><article class="history-entry"><div class="event-time">18:12</div><div><h3>Chose to stop early</h3><p>Balanced · Quick</p><p class="small">No after-routine response</p></div></article></section><p class="fine tail">Events appear together as history. Kineo does not claim one caused another.</p>'+areaBrowseGrid(),'history');
 add('area-history','07 · History','Neck history',areaHistoryScreen('Neck'),'history');
 add('back-history','07 · History','Upper-back history',areaHistoryScreen('Upper & mid back'),'history');
-add('session','07 · History','Session detail',top('history','Today · 9:41')+headEditorial('Session record','Gentle.<br>At your pace.')+`<div class="keyline">${pill('Quick')}${pill('Completed','check')}</div>`+panel(`<span class="plan-level">Included areas</span><h3>Neck + upper & mid back</h3><p>Routine and response are saved separately.</p>`,true)+section('Step record')+row('Neck mobility','Completed','','check')+row('Upper-back mobility','Completed','','check')+row('Final neck movement','Completed','','check')+section('Your responses')+row('Neck','Better','','message-circle')+row('Upper & mid back','About the same','','message-circle')+`<div class="fine">Illustrative completed session. An ended-early session retains its actual unfinished and skipped steps.</div>`,'history');
+add('session','07 · History','Session detail',top('history','Today · 9:41')+headEditorial('Session record · Today, 9:41','Gentle routine.')+`<div class="keyline">${pill('Quick')}${pill('Completed','check')}</div>`+panel(`<span class="plan-level">Included areas</span><h3>Neck · Upper & mid back</h3><p>Routine and response are saved separately.</p>`,true)+section('Step record')+row('Neck mobility','Completed','','check')+row('Upper-back mobility','Completed','','check')+row('Final neck movement','Completed','','check')+section('Your responses')+row('Neck','Better','','message-circle')+row('Upper & mid back','About the same','','message-circle')+`<div class="fine">Illustrative completed session. An ended-early session retains its actual unfinished and skipped steps.</div>`,'history');
 add('empty-history','07 · History','Empty history',brand()+headEditorial('Your history','Start with<br>one check-in.')+mark('notebook-pen')+`<p>Your choices will appear here after you take part. There’s no score to catch up with.</p>`+'<section class="consistency rhythm-summary" aria-label="How participation is counted"><p class="small">Completed routines, eligible pauses, and stops count equally.</p></section>'+panel(`<h3>What you’ll see</h3>`+check('Check-ins by area')+check('Completed routines and intentional stops')+check('Optional after-routine responses'),true)+button('Go to Today','today'),'history');
 add('you','08 · You & preferences','You overview',brand()+headEditorial('Your space','Make it<br>work for you.')+section('Your routine')+row('Focus areas','Neck + upper & mid back','change-areas','area')+row('Weekly intention','3 days','edit-goal','calendar-days')+section('Preferences')+row('Appearance','Use device setting','appearance','sun-moon')+row('Reminders','Off','reminders','bell')+section('Account & data')+row('Account security','Signed in with email','security','lock-keyhole')+row('Privacy & your data','Export, reset, or delete','data','shield-check')+section('About Kineo')+row('Safety & support','','support','circle-help')+row('About this guidance','Content and app information','content-info','badge-info'),'you');
 add('change-areas','08 · You & preferences','Change areas',top('you')+headQuestion('Your routine','Choose your<br>focus areas.','One main area and an optional second area.')+areaSelectionList()+notice('History stays with its area','Changing your areas does not erase history or remove a current safety restriction.','history')+'<button type="button" class="btn" data-save-areas data-go="you">Save areas</button>');
@@ -1267,14 +1293,88 @@ function createPacingController(clock,onChange){
 }
 const pacingStages={player:{total:60,remaining:42,next:'transition'},'player-back':{total:120,remaining:97,next:'last-step'},'alternative-active':{total:60,remaining:60,next:'transition'}};
 const formatTimer=seconds=>{const s=Math.ceil(Math.max(0,seconds));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');};
-let liveTimer=null,pausedTimer=null,routineReturn='player';
-function stopLiveTimer(){if(liveTimer)liveTimer.stop();liveTimer=null;}
+let liveTimer=null,pausedTimer=null,liveDialCollapse=null;
+function stopLiveTimer(){if(liveTimer)liveTimer.stop();liveTimer=null;const exit=liveDialCollapse;liveDialCollapse=null;exit?.cancel();}
+// Completion is occasional state indication: register it, fold the instrument, then elevate the result.
+const completedDialStages=new WeakSet();
+function collapseDial(frame,withHold=true){
+ const pacing=frame.querySelector('.pacing-state'),dialStage=frame.querySelector('[data-timer-dial-stage]');
+ pacing?.classList.add('is-complete');
+ if(!dialStage||dialStage.classList.contains('is-collapsing'))return;
+ const primary=frame.querySelector('.action-zone .btn');
+ dialStage.setAttribute('aria-hidden','true');dialStage.inert=true;
+ if(dialStage.contains?.(document.activeElement))primary?.focus?.({preventScroll:true});
+ const finish=()=>{
+  dialStage.classList.remove('is-collapsing');dialStage.classList.add('is-collapsed');
+  for(const property of ['transition','max-height','opacity','transform','margin-bottom'])dialStage.style.removeProperty(property);
+  syncScrollEdges();
+ };
+ if(dialStage.classList.contains('is-collapsed')||root.dataset.export==='true'||board||effectiveReduced()||root.dataset.input==='keyboard'||typeof dialStage.animate!=='function'){finish();return;}
+ liveDialCollapse?.cancel();
+ const animations=new Set();let cancelled=false;
+ const group={cancel(){
+  if(cancelled)return;cancelled=true;
+  for(const animation of animations){animation.onfinish=null;animation.oncancel=null;motionAnimations.delete(animation);animation.cancel();}
+  animations.clear();if(liveDialCollapse===group)liveDialCollapse=null;finish();
+ }};
+ liveDialCollapse=group;
+ const play=(element,keyframes,options,onfinish)=>{
+  if(typeof element?.animate!=='function')return;
+  const animation=element.animate(keyframes,options);animations.add(animation);motionAnimations.add(animation);
+  animation.onfinish=()=>{
+   if(cancelled)return;animation.onfinish=null;animation.oncancel=null;
+   onfinish?.();animations.delete(animation);motionAnimations.delete(animation);animation.cancel();
+   if(!animations.size&&liveDialCollapse===group)liveDialCollapse=null;
+  };
+  animation.oncancel=()=>group.cancel();
+ };
+ const duration=(name,fallback)=>parseFloat(motionValue(name,fallback));
+ const hold=withHold?duration('--kineo-dur-complete-hold','280ms'):0;
+ const foldDuration=duration('--kineo-dur-complete-fold','520ms');
+ const stagger=duration('--kineo-dur-complete-stagger','55ms');
+ const foldEase=motionValue('--kineo-ease-complete-fold','cubic-bezier(0.22, 1, 0.36, 1)');
+ const riseEase=motionValue('--kineo-ease-complete-rise','cubic-bezier(0.16, 1, 0.3, 1)');
+ // Explicit presentation values keep the dial visible throughout the pulse and delayed fold.
+ dialStage.style.transition='none';dialStage.style.maxHeight='156px';dialStage.style.opacity='1';
+ dialStage.style.transform='scale(1) translateY(0px)';dialStage.style.marginBottom='12px';
+ dialStage.classList.add('is-collapsing');
+ if(withHold)play(frame.querySelector('.timer-instrument'),[
+  {transform:'scale(1)'},{transform:'scale(1.05)',offset:.45},{transform:'scale(1)'}
+ ],{duration:hold,easing:foldEase});
+ play(dialStage,[
+  {opacity:1,transform:'scale(1) translateY(0px)',maxHeight:'156px',marginBottom:'12px',offset:0},
+  {opacity:.65,transform:'scale(0.92) translateY(-10px)',maxHeight:'120px',marginBottom:'8px',offset:.35},
+  {opacity:0,transform:'scale(0.78) translateY(-26px)',maxHeight:'0px',marginBottom:'0px',offset:1}
+ ],{delay:withHold?Math.max(0,hold-20):0,duration:foldDuration,easing:foldEase,fill:'forwards'},finish);
+ ['[data-timer-sub]','.routine-caption','.routine-controls'].forEach((selector,i)=>play(frame.querySelector(selector),[
+  {opacity:.25,transform:'translateY(36px) scale(0.94)'},
+  {opacity:1,transform:'translateY(0px) scale(1)'}
+ ],{delay:hold+i*stagger,duration:foldDuration,easing:riseEase,fill:'backwards'}));
+ play(frame.querySelector('[data-timer-sub]'),[
+  {boxShadow:'0 0 0 0px rgba(199, 243, 106, 0)'},
+  {boxShadow:'0 0 0 6px rgba(199, 243, 106, 0.38)'},
+  {boxShadow:'0 0 0 0px rgba(199, 243, 106, 0)'}
+ ],{delay:hold,duration:duration('--kineo-dur-complete-glow','640ms'),easing:riseEase});
+}
 function mountLiveTimer(saved=null){
  if(root.dataset.export==='true')return;
  stopLiveTimer();
- if(board||!Object.hasOwn(pacingStages,selected)||typeof window.requestAnimationFrame!=='function'||typeof document.createElement!=='function')return;
+ if(board||typeof window.requestAnimationFrame!=='function'||typeof document.createElement!=='function')return;
+ const completedEntry=selected==='player-done'||selected==='last-step';
+ if(!Object.hasOwn(pacingStages,selected)&&!completedEntry)return;
  const frame=stage.querySelector('.screen-'+selected);if(!frame?.nodeType)return;
- const svg=frame.querySelector('.timer-instrument'),arc=svg.querySelector('.timer-progress'),node=svg.querySelector('.timer-node'),label=svg.querySelector('.timer-label'),dialContext=svg.querySelector('.timer-context'),sub=frame.querySelector('[data-timer-sub]');
+ if(completedEntry){
+  const dialStage=frame.querySelector('[data-timer-dial-stage]');
+  if(dialStage&&!completedDialStages.has(dialStage)){
+   completedDialStages.add(dialStage);
+   if(!effectiveReduced()&&root.dataset.input!=='keyboard'&&typeof dialStage.animate==='function'){
+    dialStage.classList.remove('is-collapsed');dialStage.removeAttribute('aria-hidden');dialStage.inert=false;
+   }
+   collapseDial(frame,true);
+  }
+  return;
+ }
+ const svg=frame.querySelector('.timer-instrument'),arc=svg.querySelector('.timer-progress'),node=svg.querySelector('.timer-node'),label=svg.querySelector('.timer-label'),sub=frame.querySelector('[data-timer-sub]');
  const primary=frame.querySelector('.action-zone .btn'),toggle=frame.querySelector('[data-timer-toggle]'),complete=frame.querySelector('[data-timer-complete]'),announcement=frame.querySelector('[data-timer-announcement]'),guidance=frame.querySelector('.routine-caption');
  svg.setAttribute('aria-live','off');let readout='',statusText='',announced=false,lastReducedSecond=-1,lastTick=-1;
  const ticks=Array.from(svg.querySelectorAll('.timer-ticks path'));
@@ -1290,18 +1390,17 @@ function mountLiveTimer(saved=null){
   const caption=state.complete?'Step complete':state.paused?'Paused · resume when ready':'In progress · '+(state.total/60)+' min step';
   if(readoutChanged||caption!==statusText)svg.setAttribute('aria-label',text+' — '+caption);
   if(caption!==statusText){sub.textContent=caption;toggle.textContent=state.paused?'Resume timer':'Pause timer';toggle.disabled=state.complete;complete.disabled=state.complete;statusText=caption;}
-  const dialContextText=state.complete?'Done · Your pace':'Your pace';
-  if(dialContext&&dialContext.textContent!==dialContextText)dialContext.textContent=dialContextText;
-  const guidanceText=state.complete?'The timer ended. Continue when you choose.':'Take your time. Continue when the timer ends.';
+  svg.querySelector('.timer-ticks')?.setAttribute('opacity',state.complete?'.24':'1');
+  const guidanceText=state.complete?'Continue when you choose.':'Take your time. Continue when the timer ends.';
   if(guidance&&guidance.textContent!==guidanceText)guidance.textContent=guidanceText;
   if(state.complete){primary.disabled=false;primary.textContent='Continue';primary.dataset.go=state.next;if(!announced){
    const controls=frame.querySelector('.routine-controls');
-   if(controls){controls.setAttribute('aria-label','Completed movement options');controls.querySelectorAll('button[data-go]').forEach((button,i)=>{
-    button.textContent=['Repeat step','Alternative','Pause'][i];button.setAttribute('aria-label',['Repeat step','Alternative','Pause routine'][i]);button.dataset.go=[state.id,'alternative','paused'][i];
-    if(i===0)button.dataset.repeatStep='';else delete button.dataset.repeatStep;
-   });}
+   if(controls){
+    controls.classList.add('is-complete');controls.setAttribute('aria-label','Completed movement options');
+    controls.innerHTML=completedRoutineButtons(state.id);
+   }
    const dial=frame.querySelector('[data-timer-preview-complete]');if(dial)dial.disabled=true;
-   announcement.textContent='Timer complete. Continue when you choose.';entrance(frame.querySelector('.pacing-state'),2,180,.92);announced=true;
+   announcement.textContent='Timer complete. Continue when you choose.';collapseDial(frame,true);announced=true;
   }}
  });
  liveTimer=controller;
@@ -1327,7 +1426,7 @@ function phone(s){
    player:{step:1,title:'Neck mobility',label:'00:42'},
    'player-back':{step:3,title:'Upper-back mobility',label:'01:37'},
    'alternative-active':{step:1,title:'Alternative movement',label:'01:00'},
-   'player-done':{step:1,title:'Neck mobility',label:'00:00'},
+   'player-done':{step:1,title:'Neck mobility',label:'Step complete'},
    transition:{step:2,title:'Upper-back mobility',label:'Ready'},
    'last-step':{step:routineSample.steps,title:'Sequence complete',label:'Done'}
   }[routineReturn];
@@ -1336,6 +1435,7 @@ function phone(s){
    .replace('Step 1 of','Step '+pausedStage.step+' of').replace('Neck mobility',pausedStage.title);
   if(!pausedTimer)html=html.replace('Time remaining','Pacing state');
  }
+ if(s.id==='alternative')html=html.replaceAll('data-go="player"','data-go="'+alternativeReturn+'"');
  if(s.id==='safety-check')html=html.replace('Neck · Pause and check',safetyContext.area+' · Pause and check').replace('data-next="checkin-second"','data-next="'+safetyContext.resumeTo+'"');
  if(s.id==='withheld')html=html.replace('Your neck answer','Your '+safetyContext.area.toLowerCase()+' answer');
  if(s.id==='change-areas')html=html.replace(/<fieldset class="answer-list area-selection"[\s\S]*?<p class="selection-status"[\s\S]*?<\/p>/,areaSelectionList());
@@ -1377,6 +1477,10 @@ function go(id,options={}){
  if(options.source?.isConnected===false || (options.event?.detail||0)>1)return false;
  if(options.from && options.from!==selected && !board)return false;
  const previous=selected;
+ if(['alternative','alternative-active'].includes(id)){
+  if(['player','player-back','player-done'].includes(selected))alternativeReturn=selected;
+  pacingStages['alternative-active'].next=alternativeReturn==='player-back'?'last-step':'transition';
+ }
  if(id==='safety-check'){
   safetyContext=options.safety?{...options.safety}:{area:'Neck',resumeTo:'checkin-second'};
   delete answerMemory['safety-check'];
