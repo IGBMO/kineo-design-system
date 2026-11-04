@@ -1,0 +1,229 @@
+{
+  "createdAt": "2026-11-04T04:44:43.001Z",
+  "result": "PASS — exported-file and rendered-evidence integrity; not consumer/device sign-off",
+  "renderedAudits": 2952,
+  "firstFoldChecks": 66,
+  "axeAudits": 492,
+  "axeViolations": 0,
+  "axeIncomplete": 42,
+  "actual320pxRoutes": 82,
+  "mainPNGs": 164,
+  "comparisonPNGs": 36,
+  "stableCaptures": 200,
+  "sourceSHA256": "edb4d5c07bb4e029121870a18ab793b718fbd2ab79f075b6353546c8a4aaa2ca",
+  "stylesheetSHA256": "4254321c357550817f81c85f4981cc67ec522e41a8146bf2be89d89a930b9bed",
+  "production": {
+    "files": 338,
+    "digest": "86315c4d862f6ecc61fa8866c410774c213114f5674af4142905399dc9de15c1",
+    "status": " M apps/mobile/src/ui/theme/tokens.ts\n?? docs/reviews/V1_1_DESIGN_CRITIQUE_AND_SPEC.md\n"
+  },
+  "regressions": [
+    {
+      "pass": "3a",
+      "result": {
+        "screens": 82,
+        "routes": "valid",
+        "directions": "all three wired and persisted; keyboard and form-input guards pass",
+        "appearances": "all three wired",
+        "deviceChrome": "both modes wired",
+        "contrast": "core text, CTA and safety pairs >= 4.5 across six palettes",
+        "uniqueSvgDrawings": 17,
+        "css": "embedded copy matches",
+        "proofs": "/Users/chiemerieonyeanusi/Documents/Codex/2026-09-22/ok/outputs/kineo-pass3a-proofs",
+        "limitation": "Source and SVG checks only. Full browser layout not verified."
+      }
+    },
+    {
+      "pass": "3b",
+      "result": {
+        "screens": 82,
+        "tests": "Routes, native-radio state, explicit continuation, unchanged levels across duration switches, numbered sequences, routine footer isolation, history/data hierarchy, embedded CSS synchronization",
+        "answerLabelMeasure": "294px at 402px master (source calculation)",
+        "notVerified": [
+          "Rendered 402×874 fit",
+          "320/375px, 200% zoom, RTL and German stress tests",
+          "Screen reader output",
+          "Browser motion and focus behavior"
+        ],
+        "result": "Source/state checks passed"
+      }
+    },
+    {
+      "pass": "3c",
+      "result": {
+        "result": "PASS",
+        "screens": 82,
+        "singleSelectGroups": 15,
+        "routineStages": 6,
+        "routeReferences": 301,
+        "compositionChecks": 1476,
+        "css": "Exact embedded/standalone match; no legacy style block",
+        "stateChecks": [
+          "Unanswered, disabled, selected, changed, continued and revisited",
+          "Goal default, save and discard",
+          "Theme default, draft, save, toolbar sync and discard",
+          "Area limit, rejection, empty guard, role reassignment, save and discard",
+          "Reminder explicit continuation and evening preview",
+          "Routine 5/7 steps and Gentle/Balanced context"
+        ],
+        "notVerified": [
+          "Browser viewport/layout/scroll/focus rendering",
+          "Assistive technology, zoom, RTL/localization and rendered contrast",
+          "Pass 4 motion choreography",
+          "Pass 5 82-screen stress testing and 164-screen PNG export",
+          "Production domain engine, accounts, persistence and notifications"
+        ]
+      }
+    },
+    {
+      "pass": "4",
+      "result": {
+        "result": "PASS",
+        "screens": 82,
+        "motionTokens": 9,
+        "productionFilesUnchanged": 338,
+        "tests": [
+          "Motion toggle, persistence and restored preference",
+          "Static routine fixtures unchanged",
+          "Four contextual safety triggers and direct-call Neck fallback",
+          "Stale/double-click guard; immediate fresh intent",
+          "Ten flow progress states",
+          "Clock drift, pause/resume, natural completion, fast-forward and stale-frame cancellation",
+          "Mounted timer DOM updates, continuation unlock, navigation/skip/pause/stop/hidden cleanup",
+          "In-place duration thumb and metadata; retained shell/status/progress node",
+          "Preview dial fast-forward; persistent Today/History/You dock and three button nodes, indices 0/1/2"
+        ],
+        "limitations": [
+          "DOM-contract doubles are not browser rendering",
+          "No frame-rate, focus, RTL, blur, VoiceOver or touch feel sign-off",
+          "RN blueprint not built on device"
+        ]
+      }
+    },
+    {
+      "pass": "5",
+      "result": {
+        "result": "PASS — source/state/math only",
+        "screens": 82,
+        "collections": 10,
+        "compositions": 2952,
+        "contrastPairs": 150,
+        "minText": 5.202282658883192,
+        "minUI": 5.202282658883192,
+        "declaredTabContrastPairs": 12,
+        "minDeclaredTabContrast": 5.357428981955692,
+        "production": {
+          "files": 338,
+          "digest": "86315c4d862f6ecc61fa8866c410774c213114f5674af4142905399dc9de15c1",
+          "status": " M apps/mobile/src/ui/theme/tokens.ts\n?? docs/reviews/V1_1_DESIGN_CRITIQUE_AND_SPEC.md\n"
+        },
+        "contrast": "Use --json for all ratios",
+        "tabContrast": [
+          {
+            "direction": "tactile",
+            "theme": "light",
+            "state": "inactive",
+            "fg": "#52675C",
+            "bg": "#EDF2EB",
+            "ratio": 5.357428981955692
+          },
+          {
+            "direction": "tactile",
+            "theme": "light",
+            "state": "active",
+            "fg": "#1D463B",
+            "bg": "#FFFFFF",
+            "ratio": 10.545032082505214
+          },
+          {
+            "direction": "tactile",
+            "theme": "dark",
+            "state": "inactive",
+            "fg": "#B8C9BC",
+            "bg": "#13201A",
+            "ratio": 9.701244101393502
+          },
+          {
+            "direction": "tactile",
+            "theme": "dark",
+            "state": "active",
+            "fg": "#DCE9DC",
+            "bg": "#1F3329",
+            "ratio": 10.699602650509938
+          },
+          {
+            "direction": "editorial",
+            "theme": "light",
+            "state": "inactive",
+            "fg": "#576557",
+            "bg": "#F7F4ED",
+            "ratio": 5.615764036934444
+          },
+          {
+            "direction": "editorial",
+            "theme": "light",
+            "state": "active",
+            "fg": "#24372D",
+            "bg": "#F7F4ED",
+            "ratio": 11.521155731015353
+          },
+          {
+            "direction": "editorial",
+            "theme": "dark",
+            "state": "inactive",
+            "fg": "#BFC8B9",
+            "bg": "#171C18",
+            "ratio": 10.016707962589276
+          },
+          {
+            "direction": "editorial",
+            "theme": "dark",
+            "state": "active",
+            "fg": "#F3F0E6",
+            "bg": "#171C18",
+            "ratio": 15.14951163155122
+          },
+          {
+            "direction": "sculptural",
+            "theme": "light",
+            "state": "inactive",
+            "fg": "#435B46",
+            "bg": "#E3ECE0",
+            "ratio": 6.141500950569017
+          },
+          {
+            "direction": "sculptural",
+            "theme": "light",
+            "state": "active",
+            "fg": "#142A21",
+            "bg": "#FFFFFF",
+            "ratio": 15.18557500748209
+          },
+          {
+            "direction": "sculptural",
+            "theme": "dark",
+            "state": "inactive",
+            "fg": "#B9CCB6",
+            "bg": "#23392B",
+            "ratio": 7.315847023072801
+          },
+          {
+            "direction": "sculptural",
+            "theme": "dark",
+            "state": "active",
+            "fg": "#F1F6EB",
+            "bg": "#192A22",
+            "ratio": 13.701513680426311
+          }
+        ],
+        "notVerified": [
+          "Browser overflow, computed targets and rendered compositing",
+          "Axe incomplete count after the Pass 5K tab structure change",
+          "Keyboard/VoiceOver/device behavior",
+          "PNG export and dimensions",
+          "Visual scores and motion feel"
+        ]
+      }
+    }
+  ]
+}

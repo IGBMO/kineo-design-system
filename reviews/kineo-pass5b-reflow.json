@@ -1,0 +1,576 @@
+[
+  {
+    "id": "welcome",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "adult",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "underage",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "account",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "email",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "signin",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "signin-error",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "forgot",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "reset-sent",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "privacy",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "areas",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "second",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "goal",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "boundary",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "product-preview",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "today",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "ready",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "plan",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "standard",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "balanced",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "why",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "preview",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "today-paused",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "today-done",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "checkin",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "movement",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "checkin-second",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "second-movement",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "checkin-help",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "safety-check",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "withheld",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "recheck",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "rest",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "rest-saved",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "player",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "player-done",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "transition",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "player-back",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "last-step",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "paused",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "alternative",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "alternative-active",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "skip",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "stop",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "end",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "ended",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "feedback",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "feedback-back",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "saved",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "saving",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "save-error",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "history",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "area-history",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "back-history",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "session",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "empty-history",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "you",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "change-areas",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "edit-goal",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "appearance",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "reminders",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "reminder-time",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "reminder-permission",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "reminder-on",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "reminder-blocked",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "security",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "password",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "password-done",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "data",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "export",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "export-ready",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "reset",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "reset-done",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "delete",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "deleted",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "signout",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "support",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "content-info",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "offline",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "loading",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "unavailable",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  },
+  {
+    "id": "active-locked",
+    "viewport": 320,
+    "pageWidth": 320,
+    "contentWidth": 320,
+    "scrollWidth": 320
+  }
+]

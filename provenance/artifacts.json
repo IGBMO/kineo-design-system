@@ -127,6 +127,12 @@
       "message": "feat(routine): choreograph completion and clarify controls",
       "date": "2026-11-03T18:13:15-06:00",
       "anchor": "outputs/kineo-pass5y-visual-scores.json"
+    },
+    {
+      "number": 22,
+      "message": "docs(portfolio): publish final design system and verification evidence",
+      "date": "2026-11-03T22:45:14-06:00",
+      "anchor": "outputs/kineo-pass5-review.md"
     }
   ],
   "artifacts": [
@@ -1542,6 +1548,1212 @@
       "modifiedAt": "2026-11-03T18:13:15.450605-06:00",
       "mtimeNs": "1793751195450605505",
       "sha256": "df8a0b98098e5b42f4214c9e28cfbb8e1c4627048bcd864e4be34960fc345e22"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-v1.1-canvas.html",
+      "destination": "canvas/kineo-v1.1-canvas.html",
+      "bytes": 201353,
+      "modifiedAt": "2026-11-03T22:26:14.461187-06:00",
+      "mtimeNs": "1793766374461186599",
+      "sha256": "edb4d5c07bb4e029121870a18ab793b718fbd2ab79f075b6353546c8a4aaa2ca"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-tokens.css",
+      "destination": "canvas/kineo-tokens.css",
+      "bytes": 90655,
+      "modifiedAt": "2026-11-03T22:25:33.514102-06:00",
+      "mtimeNs": "1793766333514102455",
+      "sha256": "4254321c357550817f81c85f4981cc67ec522e41a8146bf2be89d89a930b9bed"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/verify-kineo-pass3b.cjs",
+      "destination": "verifiers/verify-kineo-pass3b.cjs",
+      "bytes": 15840,
+      "modifiedAt": "2026-11-03T22:27:20.746441-06:00",
+      "mtimeNs": "1793766440746441266",
+      "sha256": "9fa6476995c3eade4b7874848482e9a63c1ad3fb9f6a8908c5ea6eba526bd274"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/verify-kineo-pass3c.cjs",
+      "destination": "verifiers/verify-kineo-pass3c.cjs",
+      "bytes": 15167,
+      "modifiedAt": "2026-11-03T22:27:20.768234-06:00",
+      "mtimeNs": "1793766440768234117",
+      "sha256": "30dba039fe6e97556c54e723fd873e12f1cd7d00837e9a75203cf40ce05961ee"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/verify-kineo-pass4.cjs",
+      "destination": "verifiers/verify-kineo-pass4.cjs",
+      "bytes": 28805,
+      "modifiedAt": "2026-11-03T22:26:44.743822-06:00",
+      "mtimeNs": "1793766404743821679",
+      "sha256": "d7bfcb4865af4bbedeb22569d478363908a34c71148f776f1ae6e2c1cc33af38"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/verify-kineo-pass5b.cjs",
+      "destination": "verifiers/verify-kineo-pass5b.cjs",
+      "bytes": 4893,
+      "modifiedAt": "2026-11-03T17:44:29.423815-06:00",
+      "mtimeNs": "1793749469423814439",
+      "sha256": "1f125e1031b1062e94a7918db8960646c529037862395bf674fec826a27a7271"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/serve-kineo-pass5b.cjs",
+      "destination": "scripts/serve-kineo-pass5b.cjs",
+      "bytes": 4505,
+      "modifiedAt": "2026-11-03T22:32:09.763666-06:00",
+      "mtimeNs": "1793766729763665619",
+      "sha256": "9cac1b6ecd8491832fee51d4a210b214dd764ac15fef3987563e8e506f58c5c0"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5b-browser.js",
+      "destination": "scripts/kineo-pass5b-browser.js",
+      "bytes": 5103,
+      "modifiedAt": "2026-10-28T16:14:51.233099-05:00",
+      "mtimeNs": "1793222091233098881",
+      "sha256": "77d59d486f1d342c01951cb33108328e68584b3a08e68292884e514a294169d1"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5za-browser.js",
+      "destination": "scripts/kineo-pass5za-browser.js",
+      "bytes": 5168,
+      "modifiedAt": "2026-11-03T22:36:32.375765-06:00",
+      "mtimeNs": "1793766992375764810",
+      "sha256": "67466472b0c740b19c65aea19639e5fccc783a79a0159e6d23eeac31efa33549"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-review.md",
+      "destination": "reviews/kineo-pass5-review.md",
+      "bytes": 98713,
+      "modifiedAt": "2026-11-03T22:45:14.373942-06:00",
+      "mtimeNs": "1793767514373942123",
+      "sha256": "e77ef7516540977a8df044747d34019c6fad1aa2c1b67a17c26c3be52e41cf78"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5za-visual-scores.json",
+      "destination": "reviews/kineo-pass5za-visual-scores.json",
+      "bytes": 18698,
+      "modifiedAt": "2026-11-03T22:42:40.615754-06:00",
+      "mtimeNs": "1793767360615753871",
+      "sha256": "5f63f2ca6af47c94585210230bee911bc8bd0ea4badf28b6dec708cf74eadc68"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5za-blind-review-a.md",
+      "destination": "reviews/kineo-pass5za-blind-review-a.md",
+      "bytes": 10092,
+      "modifiedAt": "2026-11-03T22:42:17.738566-06:00",
+      "mtimeNs": "1793767337738566513",
+      "sha256": "bfda6c81a36a7a37b8d41836b795c1e52298f193f665f2fd04bb9cc58c9a8667"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5za-blind-review-b.md",
+      "destination": "reviews/kineo-pass5za-blind-review-b.md",
+      "bytes": 9926,
+      "modifiedAt": "2026-11-03T22:41:49.305254-06:00",
+      "mtimeNs": "1793767309305253572",
+      "sha256": "572dfcdcf8a395f9cd2cb469e074c2d44e7836ea0e3467771c40476bd33a0624"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5b-verification.json",
+      "destination": "reviews/kineo-pass5b-verification.json",
+      "bytes": 7968,
+      "modifiedAt": "2026-11-03T22:44:43.035506-06:00",
+      "mtimeNs": "1793767483035506390",
+      "sha256": "346fdd0b44c369804f97320fe0ef041bb0248f92acb1081429524b769222dd00"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5f-clearance.json",
+      "destination": "reviews/kineo-pass5f-clearance.json",
+      "bytes": 33254,
+      "modifiedAt": "2026-11-03T22:39:04.878742-06:00",
+      "mtimeNs": "1793767144878741566",
+      "sha256": "4e087c5ed38b481036acb8fc52e49dcce70f784f8c9c32c1950c11c6c4523970"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5b-reflow.json",
+      "destination": "reviews/kineo-pass5b-reflow.json",
+      "bytes": 10057,
+      "modifiedAt": "2026-11-03T22:44:27.950839-06:00",
+      "mtimeNs": "1793767467950839149",
+      "sha256": "5208d9744c7b52be3b8516f579e6405bff21e3a92c3dce7b30384372232d19fc"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5b-axe-results.json",
+      "destination": "reviews/kineo-pass5b-axe-results.json",
+      "bytes": 206328,
+      "modifiedAt": "2026-11-03T22:44:09.462368-06:00",
+      "mtimeNs": "1793767449462368332",
+      "sha256": "edd001368539f519bf7163e7432e99f9dcc206b63c6602c0a513598348e3870b"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/pass5za-final-before-after.jpg",
+      "destination": "proofs/pass5za-final-before-after.jpg",
+      "bytes": 564003,
+      "modifiedAt": "2026-11-03T22:39:10.080224-06:00",
+      "mtimeNs": "1793767150080224309",
+      "sha256": "df88eab62c6f263fb4805f9c4304a06e935b8238415d4b838cb4ff445ab1d849"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-01.jpg",
+      "destination": "proofs/inspection-01.jpg",
+      "bytes": 280452,
+      "modifiedAt": "2026-11-03T22:43:27.466910-06:00",
+      "mtimeNs": "1793767407466909952",
+      "sha256": "eefbd2e14740828bfb4a3bdf15cbccbad69f9d1d855bc6643394f068df5eb966"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-02.jpg",
+      "destination": "proofs/inspection-02.jpg",
+      "bytes": 233910,
+      "modifiedAt": "2026-11-03T22:43:27.544098-06:00",
+      "mtimeNs": "1793767407544098095",
+      "sha256": "f7334cf4ecc110b9ce36f683f99a6ecaee8bc5ce764ef6a2f86201ab77315a3e"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-03.jpg",
+      "destination": "proofs/inspection-03.jpg",
+      "bytes": 312780,
+      "modifiedAt": "2026-11-03T22:43:27.593377-06:00",
+      "mtimeNs": "1793767407593377160",
+      "sha256": "09dc2dcf2c227961bebdf00f8aa878abd285e04e7cded0a13654b1d228fb7382"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-04.jpg",
+      "destination": "proofs/inspection-04.jpg",
+      "bytes": 256361,
+      "modifiedAt": "2026-11-03T22:43:27.640230-06:00",
+      "mtimeNs": "1793767407640230056",
+      "sha256": "28b99b7a9f7bd24d9b2418bb899f88dbecd96b7b7668c40a124824b6b127b691"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-05.jpg",
+      "destination": "proofs/inspection-05.jpg",
+      "bytes": 253630,
+      "modifiedAt": "2026-11-03T22:43:27.688192-06:00",
+      "mtimeNs": "1793767407688192369",
+      "sha256": "9d18ef8a396c87b281867dd141d712fa34a0290f391ddfa521ffda49e801603b"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-06.jpg",
+      "destination": "proofs/inspection-06.jpg",
+      "bytes": 283590,
+      "modifiedAt": "2026-11-03T22:43:27.736763-06:00",
+      "mtimeNs": "1793767407736763225",
+      "sha256": "13fe8c57da9ce2ec38a8d887b27d69badcc6f70fa34f20548ed4d05c2f22e8f9"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-07.jpg",
+      "destination": "proofs/inspection-07.jpg",
+      "bytes": 259968,
+      "modifiedAt": "2026-11-03T22:43:27.787297-06:00",
+      "mtimeNs": "1793767407787297500",
+      "sha256": "4b2e31dce4d805ad417a0c98b6c39d9ceaf3cc8a309eb37e1233cbfcf6d18984"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-08.jpg",
+      "destination": "proofs/inspection-08.jpg",
+      "bytes": 258956,
+      "modifiedAt": "2026-11-03T22:43:27.836822-06:00",
+      "mtimeNs": "1793767407836822357",
+      "sha256": "6bd2e99f07b5241b75b06813aef728e4b3eb58445f1913312d1dbb8a4c31b52f"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-09.jpg",
+      "destination": "proofs/inspection-09.jpg",
+      "bytes": 255466,
+      "modifiedAt": "2026-11-03T22:43:27.887268-06:00",
+      "mtimeNs": "1793767407887268299",
+      "sha256": "e1b39cb21a12fc2678cd1775a34eac33ced205e1cdd4aa8c44ca70c3740a2f8e"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-10.jpg",
+      "destination": "proofs/inspection-10.jpg",
+      "bytes": 257750,
+      "modifiedAt": "2026-11-03T22:43:27.937544-06:00",
+      "mtimeNs": "1793767407937543865",
+      "sha256": "74d2d0dbb41ee2ccc0fa469e9210c927841e776793c6b69adc1daccee2b7fe5a"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-11.jpg",
+      "destination": "proofs/inspection-11.jpg",
+      "bytes": 265996,
+      "modifiedAt": "2026-11-03T22:43:27.988706-06:00",
+      "mtimeNs": "1793767407988705766",
+      "sha256": "bd8c113752378a7bb2c2fa85e264aca9fa73998d31e408e7bd9f6acd3d671c9a"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass5-variant-proofs/inspection-12.jpg",
+      "destination": "proofs/inspection-12.jpg",
+      "bytes": 184885,
+      "modifiedAt": "2026-11-03T22:43:28.026757-06:00",
+      "mtimeNs": "1793767408026756691",
+      "sha256": "f0b54fc4dd94b776ec77a4c300f810c160499f845c231bab88cf02e7c69db9fa"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/contour-dark.png",
+      "destination": "proofs/kineo-pass3a-proofs/contour-dark.png",
+      "bytes": 23664,
+      "modifiedAt": "2026-11-03T22:44:42.573547-06:00",
+      "mtimeNs": "1793767482573547197",
+      "sha256": "72c3eb2cd441a0d8b1a73d24921e04f124020c10503d40f85f7d6d78484efaac"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/contour-light.png",
+      "destination": "proofs/kineo-pass3a-proofs/contour-light.png",
+      "bytes": 23293,
+      "modifiedAt": "2026-11-03T22:44:42.555277-06:00",
+      "mtimeNs": "1793767482555277256",
+      "sha256": "a5c75a260fefb65bea4840be412d522ce6265abf27b9cf714714f31e44f8ebbc"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/editorial-dark.png",
+      "destination": "proofs/kineo-pass3a-proofs/editorial-dark.png",
+      "bytes": 113766,
+      "modifiedAt": "2026-11-03T22:44:42.499047-06:00",
+      "mtimeNs": "1793767482499046723",
+      "sha256": "2fd4bda125eee2be2daffff6ac9163a052bf2a48729516d847fec2b1411838d3"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/editorial-dark.svg",
+      "destination": "proofs/kineo-pass3a-proofs/editorial-dark.svg",
+      "bytes": 13174,
+      "modifiedAt": "2026-11-03T22:44:42.487702-06:00",
+      "mtimeNs": "1793767482487701667",
+      "sha256": "37745b54f291e982dba8d867e3b7d6c4cf1b2de5633188382c0519480c09a84d"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/editorial-light.png",
+      "destination": "proofs/kineo-pass3a-proofs/editorial-light.png",
+      "bytes": 116978,
+      "modifiedAt": "2026-11-03T22:44:42.487292-06:00",
+      "mtimeNs": "1793767482487291958",
+      "sha256": "92298031f3364ddac4adfc8d0d472f894e4e5a47b496d8ab85f579ff4d4fbe29"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/editorial-light.svg",
+      "destination": "proofs/kineo-pass3a-proofs/editorial-light.svg",
+      "bytes": 13175,
+      "modifiedAt": "2026-11-03T22:44:42.461738-06:00",
+      "mtimeNs": "1793767482461737924",
+      "sha256": "30405938674bc21567d6b23d595f85712ca13ebe12acc7af5daa73ee040616f3"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/sculptural-dark.png",
+      "destination": "proofs/kineo-pass3a-proofs/sculptural-dark.png",
+      "bytes": 116703,
+      "modifiedAt": "2026-11-03T22:44:42.536400-06:00",
+      "mtimeNs": "1793767482536400356",
+      "sha256": "fdc3544fff1bbd23b1fb2c507ba155feeb8c1987a9fd3df9f8c12e39a77e586c"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/sculptural-dark.svg",
+      "destination": "proofs/kineo-pass3a-proofs/sculptural-dark.svg",
+      "bytes": 13175,
+      "modifiedAt": "2026-11-03T22:44:42.524894-06:00",
+      "mtimeNs": "1793767482524893508",
+      "sha256": "e4ef32466228391291e4a4c296ca1187deba04b2471a1b7c3f409e01345d6cd3"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/sculptural-light.png",
+      "destination": "proofs/kineo-pass3a-proofs/sculptural-light.png",
+      "bytes": 118486,
+      "modifiedAt": "2026-11-03T22:44:42.524513-06:00",
+      "mtimeNs": "1793767482524513132",
+      "sha256": "a54a1f24d4324b934c4151bd9b2a6a84dd1806d47c75b2475148c1035586dccd"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/sculptural-light.svg",
+      "destination": "proofs/kineo-pass3a-proofs/sculptural-light.svg",
+      "bytes": 13176,
+      "modifiedAt": "2026-11-03T22:44:42.499671-06:00",
+      "mtimeNs": "1793767482499670933",
+      "sha256": "3690bef2c1ec05e6a92dfc921a1f6e25ef9e37f3d48497f4d7fde069995e4c4e"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/stages-dark.png",
+      "destination": "proofs/kineo-pass3a-proofs/stages-dark.png",
+      "bytes": 60839,
+      "modifiedAt": "2026-11-03T22:44:42.571091-06:00",
+      "mtimeNs": "1793767482571091193",
+      "sha256": "9ca7406eb28e68bf6bab4665db7428f13c13de05f87088cef886944e6f561b60"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/stages-light.png",
+      "destination": "proofs/kineo-pass3a-proofs/stages-light.png",
+      "bytes": 66598,
+      "modifiedAt": "2026-11-03T22:44:42.552284-06:00",
+      "mtimeNs": "1793767482552284044",
+      "sha256": "e228795e53b67582e7d689c06203f26c3a4824212aaf1b0600242e92bc3c0d2c"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/tactile-dark.png",
+      "destination": "proofs/kineo-pass3a-proofs/tactile-dark.png",
+      "bytes": 113801,
+      "modifiedAt": "2026-11-03T22:44:42.461203-06:00",
+      "mtimeNs": "1793767482461202882",
+      "sha256": "cb7e89a7a89137b3f6398a7014dfcb1acf9c47b88d1b2e3080ad00169924b966"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/tactile-dark.svg",
+      "destination": "proofs/kineo-pass3a-proofs/tactile-dark.svg",
+      "bytes": 13172,
+      "modifiedAt": "2026-11-03T22:44:42.436016-06:00",
+      "mtimeNs": "1793767482436015765",
+      "sha256": "71f7a598886aede7e57148a69f7418d20595f4d4d01480821f883234807948e9"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/tactile-light.png",
+      "destination": "proofs/kineo-pass3a-proofs/tactile-light.png",
+      "bytes": 114398,
+      "modifiedAt": "2026-11-03T22:44:42.435488-06:00",
+      "mtimeNs": "1793767482435487973",
+      "sha256": "90fd4f823aa42e82ca328561a0c67f8edcd2fa9a587c823bcdafb6ab4fe9cc4a"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-pass3a-proofs/tactile-light.svg",
+      "destination": "proofs/kineo-pass3a-proofs/tactile-light.svg",
+      "bytes": 13173,
+      "modifiedAt": "2026-11-03T22:44:42.396962-06:00",
+      "mtimeNs": "1793767482396962297",
+      "sha256": "40024bb0f8e98507b2638d3137e2679729a4cae14451a661048d2696b29dd556"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/01.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/01.webp",
+      "bytes": 31650,
+      "modifiedAt": "2026-10-13T18:12:54.625678-05:00",
+      "mtimeNs": "1791933174625678311",
+      "sha256": "216cb044871f74092cf7ca51d49692ba17d2c8fc24dff8ab73a579e938f39292"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/02.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/02.webp",
+      "bytes": 49734,
+      "modifiedAt": "2026-10-13T18:12:54.580371-05:00",
+      "mtimeNs": "1791933174580370829",
+      "sha256": "41acfe988d4948a6ee48c7025b9d294bddc5d8ecb6d03f93056f5b1eb95fba14"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/03.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/03.webp",
+      "bytes": 85158,
+      "modifiedAt": "2026-10-13T18:12:54.547626-05:00",
+      "mtimeNs": "1791933174547626033",
+      "sha256": "283d04aca5a13527514cade4adeb07d449380b2d5d84183a692c1eff2b08d074"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/04.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/04.webp",
+      "bytes": 53994,
+      "modifiedAt": "2026-10-13T18:12:54.665626-05:00",
+      "mtimeNs": "1791933174665626159",
+      "sha256": "51ba570fc16d6a80905fd9fdd6c4172b9af1e6c4d0f3b70efa412ce2eb659616"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/05.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/05.webp",
+      "bytes": 59700,
+      "modifiedAt": "2026-10-13T18:12:54.645897-05:00",
+      "mtimeNs": "1791933174645896631",
+      "sha256": "4edbdb73ce3db46d808240c852e6b311de6fefea14a6d0393ddae73464d72509"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/06.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/06.webp",
+      "bytes": 65868,
+      "modifiedAt": "2026-10-13T18:12:54.590537-05:00",
+      "mtimeNs": "1791933174590537052",
+      "sha256": "58c16096acd89ae04847ad5bf1d4e7721a9ab5fdc764e02d5e5b061267a10412"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/07.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/07.webp",
+      "bytes": 66972,
+      "modifiedAt": "2026-10-13T18:12:54.600884-05:00",
+      "mtimeNs": "1791933174600883609",
+      "sha256": "a32cae3260ba5961391edf740a8cc4ac8f0dd6789a5ac9addc2307c6409674f7"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/08.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/08.webp",
+      "bytes": 49634,
+      "modifiedAt": "2026-10-13T18:12:54.518291-05:00",
+      "mtimeNs": "1791933174518291407",
+      "sha256": "018d43bf919273f89cc1eba6795a829ba2a8e435d1baed9f79cead1dd2d1474b"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/09.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/09.webp",
+      "bytes": 60970,
+      "modifiedAt": "2026-10-13T18:12:54.997106-05:00",
+      "mtimeNs": "1791933174997106007",
+      "sha256": "d3b345b77b65d3475ec012473ae70511138944fc1d17109e37aa33d2cb528f92"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/10.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/10.webp",
+      "bytes": 61690,
+      "modifiedAt": "2026-10-13T18:12:54.954357-05:00",
+      "mtimeNs": "1791933174954357446",
+      "sha256": "ae3f73cc0a5e33b3052a542dc856dc142e2d09fafdb45f6123296591b62e2005"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/11.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/11.webp",
+      "bytes": 50478,
+      "modifiedAt": "2026-10-13T18:12:54.910226-05:00",
+      "mtimeNs": "1791933174910226216",
+      "sha256": "44c00af4ddf5201b007c27680f4f95f5c7da1d835a1c63ed75b67254f2b92ecd"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/12.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/12.webp",
+      "bytes": 58242,
+      "modifiedAt": "2026-10-13T18:12:54.904719-05:00",
+      "mtimeNs": "1791933174904718667",
+      "sha256": "6dd44701236fb4d62de58d319d83edfa3c18d24991c1842f544c9fed1df9d2d1"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/13.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/13.webp",
+      "bytes": 96266,
+      "modifiedAt": "2026-10-13T18:12:54.965271-05:00",
+      "mtimeNs": "1791933174965270420",
+      "sha256": "c6c3c530ceeaf69b375289451811547f4c5deba4cf7041ee51e2d3c508d3e9ab"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/14.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/14.webp",
+      "bytes": 63720,
+      "modifiedAt": "2026-10-13T18:12:55.041979-05:00",
+      "mtimeNs": "1791933175041979237",
+      "sha256": "a33de37df697616cf5cd468ba68dd98d82db8f87fc120538540922328bdf568f"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/15.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/15.webp",
+      "bytes": 74648,
+      "modifiedAt": "2026-10-13T18:12:55.041997-05:00",
+      "mtimeNs": "1791933175041997279",
+      "sha256": "735ef944de83d6586fa5c460549137d5560c9b5af61ce54f8f221e6d88f7f740"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/16.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/16.webp",
+      "bytes": 75602,
+      "modifiedAt": "2026-10-13T18:12:55.291169-05:00",
+      "mtimeNs": "1791933175291169384",
+      "sha256": "3eec7fb837372b49f67133eac112ec432210fd28acfd7a8fe9b14a9547cee4ec"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/17.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/17.webp",
+      "bytes": 58808,
+      "modifiedAt": "2026-10-13T18:12:55.339266-05:00",
+      "mtimeNs": "1791933175339266036",
+      "sha256": "042c74d0937bee61103ec8d8b480448bec93dcdb1052186264f3c547d5796645"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/18.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/18.webp",
+      "bytes": 59608,
+      "modifiedAt": "2026-10-13T18:12:55.291190-05:00",
+      "mtimeNs": "1791933175291190134",
+      "sha256": "19fe5b97be2637ee99b21dc964518f438204ba63116a645bc4037a976876086b"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/19.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/19.webp",
+      "bytes": 59302,
+      "modifiedAt": "2026-10-13T18:12:55.374889-05:00",
+      "mtimeNs": "1791933175374889170",
+      "sha256": "f8170e5c1e62ec403148bdbdb2731515965b42889aaa789467a9f2f75c5fd9af"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/20.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/20.webp",
+      "bytes": 59966,
+      "modifiedAt": "2026-10-13T18:12:55.409581-05:00",
+      "mtimeNs": "1791933175409580594",
+      "sha256": "f19f228a77a2639f419dec7667d46fdcf28f6d49356d3ee1d855331040cb14a4"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/21.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/21.webp",
+      "bytes": 62396,
+      "modifiedAt": "2026-10-13T18:12:55.409511-05:00",
+      "mtimeNs": "1791933175409511136",
+      "sha256": "3d13de0ceb639ac4694bf42139f8e9c3999c7032919f93d0e2eec06272774f06"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/22.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/22.webp",
+      "bytes": 43290,
+      "modifiedAt": "2026-10-13T18:12:55.407634-05:00",
+      "mtimeNs": "1791933175407633758",
+      "sha256": "8aabdaecde205aab0e2fd5e6400b209ea0c5b2aa8652fd89d87270c5281dec2e"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/23.webp",
+      "destination": "research/sequences/3e8ee58d-6206-4422-971e-1a82f3710e73/23.webp",
+      "bytes": 47636,
+      "modifiedAt": "2026-10-13T18:12:55.404498-05:00",
+      "mtimeNs": "1791933175404497795",
+      "sha256": "23ef33fa05facbd0309ec9587474cbadf2bd93ad184c3d734ab832aee7ddae14"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/01.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/01.webp",
+      "bytes": 114704,
+      "modifiedAt": "2026-10-13T18:13:00.594244-05:00",
+      "mtimeNs": "1791933180594243609",
+      "sha256": "93c58bbd527ad34122336a8be489c1ee1e19d082dc162d385772b6294293b9ae"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/02.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/02.webp",
+      "bytes": 80250,
+      "modifiedAt": "2026-10-13T18:13:00.353537-05:00",
+      "mtimeNs": "1791933180353536932",
+      "sha256": "a3e294e5022a9dc9595029ffdd49501db01010d062e4c3a81995e5a03862a2dd"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/03.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/03.webp",
+      "bytes": 64782,
+      "modifiedAt": "2026-10-13T18:13:00.800679-05:00",
+      "mtimeNs": "1791933180800679069",
+      "sha256": "508c58bb3001d965568dc5ce57b239ea92796a05db6192fa94baceed22795c9e"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/04.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/04.webp",
+      "bytes": 70684,
+      "modifiedAt": "2026-10-13T18:13:00.427732-05:00",
+      "mtimeNs": "1791933180427732121",
+      "sha256": "85fca7a2f4dd991ec8a9728d421433a8fae3984fcfc08b2adc6d8ef41451ecb7"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/05.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/05.webp",
+      "bytes": 68372,
+      "modifiedAt": "2026-10-13T18:13:00.801814-05:00",
+      "mtimeNs": "1791933180801814238",
+      "sha256": "95edef70870015740d3c018575fc538b10448f1c024341e545072bf7a1a8b6dd"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/06.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/06.webp",
+      "bytes": 54744,
+      "modifiedAt": "2026-10-13T18:13:00.643678-05:00",
+      "mtimeNs": "1791933180643678471",
+      "sha256": "2a0bfc1e6bf2b610c3a402f903cf548cf3cee08fbd0829511e70e7e0679d19af"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/07.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/07.webp",
+      "bytes": 55670,
+      "modifiedAt": "2026-10-13T18:13:01.164983-05:00",
+      "mtimeNs": "1791933181164982755",
+      "sha256": "6d8dda03b90e876628cc121956b77ec7f2c0a80103836f31f68ce74976dadd43"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/08.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/08.webp",
+      "bytes": 64032,
+      "modifiedAt": "2026-10-13T18:13:01.172349-05:00",
+      "mtimeNs": "1791933181172348933",
+      "sha256": "00ed4c61ac9104d8e4fff62f433150e0bf31a7c12c7916811635df2cdfe12814"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/09.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/09.webp",
+      "bytes": 100438,
+      "modifiedAt": "2026-10-13T18:13:01.223908-05:00",
+      "mtimeNs": "1791933181223907756",
+      "sha256": "dadb37bc5f575a4e186523e439d6552704d8e1a3eca4dfc140f8a373f383c2ca"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/10.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/10.webp",
+      "bytes": 97044,
+      "modifiedAt": "2026-10-13T18:13:01.248512-05:00",
+      "mtimeNs": "1791933181248511499",
+      "sha256": "8ea4b4f34357fdbdbf173ae61be4042641be9c9b242e3af873927a677f19758d"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/11.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/11.webp",
+      "bytes": 168118,
+      "modifiedAt": "2026-10-13T18:13:01.515161-05:00",
+      "mtimeNs": "1791933181515161171",
+      "sha256": "55d692e3e9c5ee6b4cbc03469c03c95f535ec0fbf6bfe59d83c67c840d8f104e"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/12.webp",
+      "destination": "research/sequences/6729580f-83c5-4374-a43f-36a9946bab06/12.webp",
+      "bytes": 101096,
+      "modifiedAt": "2026-10-13T18:13:01.720560-05:00",
+      "mtimeNs": "1791933181720559631",
+      "sha256": "7879b081ae001fd0b52a65005d53027915bb0b040d88c1bdc51187605efd780c"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6ca9f8c5-9491-4230-91da-5a7c894ad0a6/01.webp",
+      "destination": "research/sequences/6ca9f8c5-9491-4230-91da-5a7c894ad0a6/01.webp",
+      "bytes": 106146,
+      "modifiedAt": "2026-10-13T18:12:59.671447-05:00",
+      "mtimeNs": "1791933179671446502",
+      "sha256": "64566eaa13685e7a41a71b84edf06fd643454813d88fef0395d19e7f2ac6f7ef"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6ca9f8c5-9491-4230-91da-5a7c894ad0a6/02.webp",
+      "destination": "research/sequences/6ca9f8c5-9491-4230-91da-5a7c894ad0a6/02.webp",
+      "bytes": 76094,
+      "modifiedAt": "2026-10-13T18:12:55.912857-05:00",
+      "mtimeNs": "1791933175912856895",
+      "sha256": "fad43eb3be7d1b9b8c32a31d1494ab8968648b5460ace6a128d5def0945b0458"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6ca9f8c5-9491-4230-91da-5a7c894ad0a6/03.webp",
+      "destination": "research/sequences/6ca9f8c5-9491-4230-91da-5a7c894ad0a6/03.webp",
+      "bytes": 85936,
+      "modifiedAt": "2026-10-13T18:12:57.053854-05:00",
+      "mtimeNs": "1791933177053854188",
+      "sha256": "9cb72a8f6a3bf25a08c8a83155029c5054da250207ea07c2240be35740375444"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6ca9f8c5-9491-4230-91da-5a7c894ad0a6/04.webp",
+      "destination": "research/sequences/6ca9f8c5-9491-4230-91da-5a7c894ad0a6/04.webp",
+      "bytes": 83272,
+      "modifiedAt": "2026-10-13T18:12:56.159214-05:00",
+      "mtimeNs": "1791933176159214205",
+      "sha256": "4ada780b6c742c249fbcf9a839909047e3b51171472bda9bf8b385b34a7424be"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/6ca9f8c5-9491-4230-91da-5a7c894ad0a6/05.webp",
+      "destination": "research/sequences/6ca9f8c5-9491-4230-91da-5a7c894ad0a6/05.webp",
+      "bytes": 89256,
+      "modifiedAt": "2026-10-13T18:12:56.642095-05:00",
+      "mtimeNs": "1791933176642095184",
+      "sha256": "cc07f588ae91a1fb1d77bb47d365d5383ee547f13f8dd7284496613fc9d9fc17"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/72d84f09-ce52-4acc-ba89-ac97539cc5ac/01.webp",
+      "destination": "research/sequences/72d84f09-ce52-4acc-ba89-ac97539cc5ac/01.webp",
+      "bytes": 135494,
+      "modifiedAt": "2026-10-13T18:13:02.076246-05:00",
+      "mtimeNs": "1791933182076245513",
+      "sha256": "480ba81f6aeaa547b55815b3d7f8a38dd62be098de62703090008a8086c10390"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/72d84f09-ce52-4acc-ba89-ac97539cc5ac/02.webp",
+      "destination": "research/sequences/72d84f09-ce52-4acc-ba89-ac97539cc5ac/02.webp",
+      "bytes": 71366,
+      "modifiedAt": "2026-10-13T18:13:02.579406-05:00",
+      "mtimeNs": "1791933182579406521",
+      "sha256": "40e669fa2063929b33f0c6df213d2d54350c9a6e4affd556c53ae1b1d15b8731"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/7f154414-508e-4e87-b6f0-b0f32670744b/01.webp",
+      "destination": "research/sequences/7f154414-508e-4e87-b6f0-b0f32670744b/01.webp",
+      "bytes": 81484,
+      "modifiedAt": "2026-10-13T18:13:02.786740-05:00",
+      "mtimeNs": "1791933182786740067",
+      "sha256": "4a10f8646d1d9bb603e3348814a8c140bc2f1225f7161f88d0ddb7d64a1c0239"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/7f154414-508e-4e87-b6f0-b0f32670744b/02.webp",
+      "destination": "research/sequences/7f154414-508e-4e87-b6f0-b0f32670744b/02.webp",
+      "bytes": 127270,
+      "modifiedAt": "2026-10-13T18:13:02.878834-05:00",
+      "mtimeNs": "1791933182878834156",
+      "sha256": "cb1ad13b12399ab8dff29bca837800d0ea970c0121f5c4f5e4ed8715a669fb2f"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/01.webp",
+      "destination": "research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/01.webp",
+      "bytes": 75440,
+      "modifiedAt": "2026-10-13T18:12:56.363632-05:00",
+      "mtimeNs": "1791933176363632537",
+      "sha256": "b7758b4a008fa7a9234ab4742820ec5b7ec6a86c7ebe1c31e9b7394b589bbe52"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/02.webp",
+      "destination": "research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/02.webp",
+      "bytes": 87774,
+      "modifiedAt": "2026-10-13T18:12:55.973585-05:00",
+      "mtimeNs": "1791933175973585232",
+      "sha256": "f15db8e88214c03dbbb8031a4879144cfd095cd861591f056a868438e813a366"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/03.webp",
+      "destination": "research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/03.webp",
+      "bytes": 78404,
+      "modifiedAt": "2026-10-13T18:12:56.377471-05:00",
+      "mtimeNs": "1791933176377470974",
+      "sha256": "7281e3f4beab6b699de02f113e5b5cb484738e4d573591b5d258b4fdd93b6880"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/04.webp",
+      "destination": "research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/04.webp",
+      "bytes": 71712,
+      "modifiedAt": "2026-10-13T18:12:59.975238-05:00",
+      "mtimeNs": "1791933179975237851",
+      "sha256": "f42f3da43d68fe1e0a3f183372672dbe42393d8d13989748a8307c2f2faa9f96"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/05.webp",
+      "destination": "research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/05.webp",
+      "bytes": 101220,
+      "modifiedAt": "2026-10-13T18:12:59.973966-05:00",
+      "mtimeNs": "1791933179973965641",
+      "sha256": "c4987e33d1f169c26b1af400fe70542c782a9ac7e12d0d3724699cb0c360a308"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/06.webp",
+      "destination": "research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/06.webp",
+      "bytes": 100942,
+      "modifiedAt": "2026-10-13T18:12:59.651259-05:00",
+      "mtimeNs": "1791933179651258848",
+      "sha256": "ccba2ad0531aa8ba0a1480cb9a4cda17844110ece2edf9c4e58f2803ad8f0a6d"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/07.webp",
+      "destination": "research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/07.webp",
+      "bytes": 87162,
+      "modifiedAt": "2026-10-13T18:12:59.606698-05:00",
+      "mtimeNs": "1791933179606697784",
+      "sha256": "73e00d1fa284677073e6a1a2c6385849f7aee78acc9ad9ec41b9532d44f4ce73"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/08.webp",
+      "destination": "research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/08.webp",
+      "bytes": 87426,
+      "modifiedAt": "2026-10-13T18:12:59.606611-05:00",
+      "mtimeNs": "1791933179606611284",
+      "sha256": "0c1dd3a4822e77cfac44d97477e885d610f76388194d8d9ede5c2f8fcdb5dd42"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/09.webp",
+      "destination": "research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/09.webp",
+      "bytes": 99408,
+      "modifiedAt": "2026-10-13T18:12:59.651170-05:00",
+      "mtimeNs": "1791933179651170556",
+      "sha256": "64b29ac21cbdd11e32b7f8aafe623b4496763eb917405e63504e01d8cfc97c17"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/10.webp",
+      "destination": "research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/10.webp",
+      "bytes": 75534,
+      "modifiedAt": "2026-10-13T18:13:01.818640-05:00",
+      "mtimeNs": "1791933181818639645",
+      "sha256": "21eb5caae5652f48d1d1661f867ed72b458bec3dcb234718cbc23625e665f84e"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/11.webp",
+      "destination": "research/sequences/8a2adddf-43b7-442d-b9d4-d8f56e1b51da/11.webp",
+      "bytes": 68888,
+      "modifiedAt": "2026-10-13T18:13:00.268033-05:00",
+      "mtimeNs": "1791933180268032519",
+      "sha256": "bfedc2b080306d1956545bb9cfb675811548ee706fe125f22808a0d435101460"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Alan-d9064d80-1.jpg",
+      "destination": "research/sequences/Alan-d9064d80-1.jpg",
+      "bytes": 341102,
+      "modifiedAt": "2026-10-13T18:13:57.077467-05:00",
+      "mtimeNs": "1791933237077466776",
+      "sha256": "6adeaf26b330c55fd98c3826b7b8190dd0c996ae449eafad43d1cfd48de16604"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Bevel-6ca9f8c5-1.jpg",
+      "destination": "research/sequences/Bevel-6ca9f8c5-1.jpg",
+      "bytes": 449257,
+      "modifiedAt": "2026-10-13T18:13:56.245302-05:00",
+      "mtimeNs": "1791933236245301673",
+      "sha256": "594f4dfa2e1c619fa3e5380869dba5a679b4aa3e442aa51b15bb4705c3db5780"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Bevel-6ca9f8c5-2.jpg",
+      "destination": "research/sequences/Bevel-6ca9f8c5-2.jpg",
+      "bytes": 150348,
+      "modifiedAt": "2026-10-13T18:13:56.271273-05:00",
+      "mtimeNs": "1791933236271272918",
+      "sha256": "a6bceac071cd15f25404c3e84221b192b463b8f6388b98031694037e22baadad"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Future-Pro-6729580f-1.jpg",
+      "destination": "research/sequences/Future-Pro-6729580f-1.jpg",
+      "bytes": 428748,
+      "modifiedAt": "2026-10-13T18:13:56.598171-05:00",
+      "mtimeNs": "1791933236598171384",
+      "sha256": "5b6c29b68f5b1515e0765a23b614747f2260e3a55a2821bf3342e3b5a935fa5e"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Future-Pro-6729580f-2.jpg",
+      "destination": "research/sequences/Future-Pro-6729580f-2.jpg",
+      "bytes": 337346,
+      "modifiedAt": "2026-10-13T18:13:56.677780-05:00",
+      "mtimeNs": "1791933236677779748",
+      "sha256": "48c06bb88ca177f41c2f070c1501659bdf0e9d7be692e079ee1f8e86725a063b"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Future-Pro-6729580f-3.jpg",
+      "destination": "research/sequences/Future-Pro-6729580f-3.jpg",
+      "bytes": 480619,
+      "modifiedAt": "2026-10-13T18:13:56.766748-05:00",
+      "mtimeNs": "1791933236766748124",
+      "sha256": "cacd98a32a1c71d77202471a8fc93e2aac8368c638f0c8acf60ef33b7fb63c40"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Google-Health-(Fitbit)-cd36ada8-1.jpg",
+      "destination": "research/sequences/Google-Health-(Fitbit)-cd36ada8-1.jpg",
+      "bytes": 528350,
+      "modifiedAt": "2026-10-13T18:13:56.856537-05:00",
+      "mtimeNs": "1791933236856537002",
+      "sha256": "94dbad442065e5a83ceb97489181bd8387d6b1b73c4cad576287fc7333d57cea"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Jomo-72d84f09-1.jpg",
+      "destination": "research/sequences/Jomo-72d84f09-1.jpg",
+      "bytes": 245445,
+      "modifiedAt": "2026-10-13T18:13:56.994186-05:00",
+      "mtimeNs": "1791933236994185782",
+      "sha256": "63fb9b72e2e8048f077504cbeba93b6a12990337051af88d7f576f8af1c11446"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Oura-3e8ee58d-1.jpg",
+      "destination": "research/sequences/Oura-3e8ee58d-1.jpg",
+      "bytes": 303394,
+      "modifiedAt": "2026-10-13T18:13:55.777517-05:00",
+      "mtimeNs": "1791933235777517256",
+      "sha256": "84bb0ebf1dd80da212a9b3512a47520646ce783b7fa3223bc83bfbfa9d983e16"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Oura-3e8ee58d-2.jpg",
+      "destination": "research/sequences/Oura-3e8ee58d-2.jpg",
+      "bytes": 347445,
+      "modifiedAt": "2026-10-13T18:13:55.859474-05:00",
+      "mtimeNs": "1791933235859473748",
+      "sha256": "25c8936c3bfa759e1aff3d6818f5232fb60813cb526713b32d96bec3531a7fd9"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Oura-3e8ee58d-3.jpg",
+      "destination": "research/sequences/Oura-3e8ee58d-3.jpg",
+      "bytes": 338099,
+      "modifiedAt": "2026-10-13T18:13:55.936666-05:00",
+      "mtimeNs": "1791933235936665775",
+      "sha256": "7e7f7a75fea26840ceb2312308dcc0570e936dd02f3678897029fc113ca00a5a"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Oura-3e8ee58d-4.jpg",
+      "destination": "research/sequences/Oura-3e8ee58d-4.jpg",
+      "bytes": 396833,
+      "modifiedAt": "2026-10-13T18:13:56.017884-05:00",
+      "mtimeNs": "1791933236017884224",
+      "sha256": "53150faed2e4e9fa5763b103a8ae5fd1dd655d2db250d0396cff8803122a408e"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Oura-3e8ee58d-5.jpg",
+      "destination": "research/sequences/Oura-3e8ee58d-5.jpg",
+      "bytes": 341833,
+      "modifiedAt": "2026-10-13T18:13:56.095564-05:00",
+      "mtimeNs": "1791933236095564418",
+      "sha256": "ee37f278d2e3b10373dfbdf329535304796f70fdcc0e3567fa9b3eb9239dad3d"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Oura-3e8ee58d-6.jpg",
+      "destination": "research/sequences/Oura-3e8ee58d-6.jpg",
+      "bytes": 245015,
+      "modifiedAt": "2026-10-13T18:13:56.154678-05:00",
+      "mtimeNs": "1791933236154678335",
+      "sha256": "1a8728c7352d57563c2d8972a8dfa820af01ed66d64d90ec2151b3aadcba72a3"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Oura-7f154414-1.jpg",
+      "destination": "research/sequences/Oura-7f154414-1.jpg",
+      "bytes": 289033,
+      "modifiedAt": "2026-10-13T18:13:57.123845-05:00",
+      "mtimeNs": "1791933237123844925",
+      "sha256": "675f9961530af92c44c778645542d5933872ce57ccc01896d6fba09b6149afff"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Ultrahuman-f0231534-1.jpg",
+      "destination": "research/sequences/Ultrahuman-f0231534-1.jpg",
+      "bytes": 456898,
+      "modifiedAt": "2026-10-13T18:13:56.946783-05:00",
+      "mtimeNs": "1791933236946783214",
+      "sha256": "6548a780238b4f00d3eeb15048c149b8ae7837275cbd61ceebdff739059c7107"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Withings-Health-Mate-8a2adddf-1.jpg",
+      "destination": "research/sequences/Withings-Health-Mate-8a2adddf-1.jpg",
+      "bytes": 431560,
+      "modifiedAt": "2026-10-13T18:13:56.358781-05:00",
+      "mtimeNs": "1791933236358781335",
+      "sha256": "b8951a40a2d81ff2b3446a1b384370037be62a01aaf6a5326ca3d99b653ee911"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Withings-Health-Mate-8a2adddf-2.jpg",
+      "destination": "research/sequences/Withings-Health-Mate-8a2adddf-2.jpg",
+      "bytes": 462748,
+      "modifiedAt": "2026-10-13T18:13:56.444829-05:00",
+      "mtimeNs": "1791933236444828499",
+      "sha256": "aaba386e555b207936d7ffa6f4fa1d3c0fc3b1c7987ee1b9c08cfe5ecb744939"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/Withings-Health-Mate-8a2adddf-3.jpg",
+      "destination": "research/sequences/Withings-Health-Mate-8a2adddf-3.jpg",
+      "bytes": 358390,
+      "modifiedAt": "2026-10-13T18:13:56.508995-05:00",
+      "mtimeNs": "1791933236508994674",
+      "sha256": "8f9e2ab3b133d53842cdee71788dd337ce400411d8275571272a1db5b831bda8"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/cd36ada8-b844-477a-986e-15662081beb8/01.webp",
+      "destination": "research/sequences/cd36ada8-b844-477a-986e-15662081beb8/01.webp",
+      "bytes": 88444,
+      "modifiedAt": "2026-10-13T18:13:55.451912-05:00",
+      "mtimeNs": "1791933235451911709",
+      "sha256": "d2b4b2fc54f86ae1f5f760c395b1f04943d8760ab1b4883d546606d8e43f536b"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/cd36ada8-b844-477a-986e-15662081beb8/02.webp",
+      "destination": "research/sequences/cd36ada8-b844-477a-986e-15662081beb8/02.webp",
+      "bytes": 102344,
+      "modifiedAt": "2026-10-13T18:13:55.603074-05:00",
+      "mtimeNs": "1791933235603074341",
+      "sha256": "ffbfc21697c633c7160e3105ba69ddf8b543e69829dda452fd17cb62c4491451"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/cd36ada8-b844-477a-986e-15662081beb8/03.webp",
+      "destination": "research/sequences/cd36ada8-b844-477a-986e-15662081beb8/03.webp",
+      "bytes": 97336,
+      "modifiedAt": "2026-10-13T18:13:55.535682-05:00",
+      "mtimeNs": "1791933235535682120",
+      "sha256": "971c06eda60af1325b1dde0eae59c644d74c0b6c9663aeece74ea9afb2c7e1b0"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/cd36ada8-b844-477a-986e-15662081beb8/04.webp",
+      "destination": "research/sequences/cd36ada8-b844-477a-986e-15662081beb8/04.webp",
+      "bytes": 151786,
+      "modifiedAt": "2026-10-13T18:13:55.653521-05:00",
+      "mtimeNs": "1791933235653521413",
+      "sha256": "cf5de15a2483497eff60d9201cb0905e0139a5ef5677d2ee9ec2f89cb7491631"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/d9064d80-e088-45d4-8e88-7cecf8f6e254/01.webp",
+      "destination": "research/sequences/d9064d80-e088-45d4-8e88-7cecf8f6e254/01.webp",
+      "bytes": 87102,
+      "modifiedAt": "2026-10-13T18:13:03.195652-05:00",
+      "mtimeNs": "1791933183195652150",
+      "sha256": "c78816e988676bb947da1c311940e89087123eb727e2291a8c00cea02e4040b3"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/d9064d80-e088-45d4-8e88-7cecf8f6e254/02.webp",
+      "destination": "research/sequences/d9064d80-e088-45d4-8e88-7cecf8f6e254/02.webp",
+      "bytes": 27022,
+      "modifiedAt": "2026-10-13T18:13:02.679926-05:00",
+      "mtimeNs": "1791933182679926165",
+      "sha256": "e01f37355489c60e1b75f302c2c85638c9c38114ced8e5428e48bf1bc3f4c223"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/d9064d80-e088-45d4-8e88-7cecf8f6e254/03.webp",
+      "destination": "research/sequences/d9064d80-e088-45d4-8e88-7cecf8f6e254/03.webp",
+      "bytes": 85490,
+      "modifiedAt": "2026-10-13T18:13:02.841733-05:00",
+      "mtimeNs": "1791933182841733228",
+      "sha256": "d4980396646ce6cbffc19924bd7c032b9b9a54bca5280c15aaaa020be841dec8"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/d9064d80-e088-45d4-8e88-7cecf8f6e254/04.webp",
+      "destination": "research/sequences/d9064d80-e088-45d4-8e88-7cecf8f6e254/04.webp",
+      "bytes": 102728,
+      "modifiedAt": "2026-10-13T18:13:02.861288-05:00",
+      "mtimeNs": "1791933182861287631",
+      "sha256": "da8519d16662072962178e9df44f0fa3e619740eaadd815fd0a58684240e9f33"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/f0231534-ab16-49e4-a14b-dddf820e4487/01.webp",
+      "destination": "research/sequences/f0231534-ab16-49e4-a14b-dddf820e4487/01.webp",
+      "bytes": 91296,
+      "modifiedAt": "2026-10-13T18:13:01.621501-05:00",
+      "mtimeNs": "1791933181621500989",
+      "sha256": "3d3a9ad6890211b6201c7fb2a34d210ef0fb5768d4a22317f5d1478baed2bb63"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/f0231534-ab16-49e4-a14b-dddf820e4487/02.webp",
+      "destination": "research/sequences/f0231534-ab16-49e4-a14b-dddf820e4487/02.webp",
+      "bytes": 91650,
+      "modifiedAt": "2026-10-13T18:13:01.946266-05:00",
+      "mtimeNs": "1791933181946266452",
+      "sha256": "763bae0d26e0e759d81afbf22a7ddb0fad1ea3f342ae3bf32509caa7ff9a5e80"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/f0231534-ab16-49e4-a14b-dddf820e4487/03.webp",
+      "destination": "research/sequences/f0231534-ab16-49e4-a14b-dddf820e4487/03.webp",
+      "bytes": 88854,
+      "modifiedAt": "2026-10-13T18:13:01.997068-05:00",
+      "mtimeNs": "1791933181997068358",
+      "sha256": "de67af9faff1c3e148501d0ab0ee5f908d47f07efca454e89e460184cee1ce7a"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/f0231534-ab16-49e4-a14b-dddf820e4487/04.webp",
+      "destination": "research/sequences/f0231534-ab16-49e4-a14b-dddf820e4487/04.webp",
+      "bytes": 72274,
+      "modifiedAt": "2026-10-13T18:13:01.991691-05:00",
+      "mtimeNs": "1791933181991691017",
+      "sha256": "28284f7da53e0a84e50430767214d5ecfbd16a5e357ae956e15b8d601386663c"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/sequences/manifest.json",
+      "destination": "research/sequences/manifest.json",
+      "bytes": 4563,
+      "modifiedAt": "2026-10-13T18:13:57.124080-05:00",
+      "mtimeNs": "1791933237124080175",
+      "sha256": "dcd444d9073a22e23660ca2df27708e3db16a3d7668d589bb9f803e808bc696d"
+    },
+    {
+      "commit": 22,
+      "source": "outputs/kineo-research/inventory.json",
+      "destination": "research/inventory.json",
+      "bytes": 452974,
+      "modifiedAt": "2026-10-13T12:50:34.642801-05:00",
+      "mtimeNs": "1791913834642801097",
+      "sha256": "253e150d61932a746426be8c3721812ddb180d2f2bfb67e7ea155e2ff0b425ea"
     }
   ]
 }
