@@ -10,9 +10,11 @@ The interface centers on a short check-in, an explainable plan, and the freedom 
 
 ## Design evolution
 
-![Kineo routine, transition, alternative and saved-state comparisons](proofs/pass5za-final-before-after.jpg)
+![Five Kineo screens from the v1.0 prototype above the corresponding v1.1 designs, including the dark-mode Routine Player](proofs/kineo-v1-to-v1.1-before-after.jpg)
 
-The comparison follows six product states: a completed movement, a running upper-back movement, a transition, the final movement, an active alternative, and a saved routine. The final treatment brings clearer pacing hierarchy, quiet status badges, purposeful controls, consistent media provenance, and a distinct confirmation color.
+The v1.1 redesign gives Welcome a clearer brand identity, makes the check-in easier to find on Today, and uses spacing to clarify the Gentle Quick Plan’s sequence. Semantic light and dark tokens carry the system into the Dark-mode Routine Player, while tactile controls and distinct anatomical emblems make Focus Area choices easy to distinguish.
+
+[Late-stage polish comparison (Pass 5T → Pass 5ZA)](proofs/pass5za-final-before-after.jpg)
 
 Movement media frames are exercise-video placeholders. Their temporary silhouettes support layout exploration; they are not final exercise instruction or reviewed production media.
 
@@ -76,7 +78,7 @@ npm run verify
 
 The portable verifier checks:
 
-- All 22 commits, owner identity, matching author/committer dates, and chronological ordering.
+- All 22 foundational milestones, including owner identity, matching author and committer dates, commit messages, and chronological order.
 - SHA-256 integrity of source artifact versions and the current copied files.
 - Embedded CSS parity, screen routes, native choice semantics, state transitions, and motion-controller contracts.
 - **2,952 source stress compositions** and **162 declared contrast checks**; the minimum declared text ratio is **5.2023:1**.
